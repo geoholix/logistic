@@ -1,0 +1,670 @@
+/* Knowledge graph — mengikuti design system Esri Indonesia (Calcite, sudut tegas, biru #0079c2) */
+:root {
+  --calcite-color-brand: #0079c2;
+  --calcite-color-brand-hover: #00619b;
+  --calcite-color-brand-press: #004575;
+  --ink: var(--calcite-color-text-1);
+  --muted: var(--calcite-color-text-3);
+  --line: var(--calcite-color-border-3);
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+/* ── Header ─────────────────────────────────────────────── */
+.steps {
+  display: flex;
+  height: 100%;
+  align-items: stretch;
+}
+.steps a {
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  font-size: 13px;
+  color: var(--calcite-color-text-2);
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+.steps a:hover {
+  color: var(--ink);
+  background: var(--calcite-color-foreground-2);
+}
+.steps a[aria-current="page"] {
+  color: var(--calcite-color-brand);
+  font-weight: 600;
+  border-bottom-color: var(--calcite-color-brand);
+}
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-inline: 12px;
+}
+
+/* ── Panel kiri ─────────────────────────────────────────── */
+#side-panel {
+  --calcite-shell-panel-width: 360px;
+  --calcite-shell-panel-min-width: 320px;
+}
+.panel-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 14px 16px 12px;
+}
+.eyebrow {
+  align-self: flex-start;
+  padding: 2px 8px;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #000;
+  background: #34ac46;
+}
+.panel-title {
+  margin-top: 6px;
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--calcite-color-brand);
+}
+
+.pattern {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.pattern .node {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  font-size: 12px;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  background: var(--calcite-color-foreground-1);
+}
+.pattern .dot,
+.counts .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex: none;
+}
+.pattern .edge {
+  font-size: 10.5px;
+  letter-spacing: 0.02em;
+}
+
+.area-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.counts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+.count-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  background: var(--calcite-color-foreground-1);
+}
+.count-tile .n {
+  font-size: 20px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--calcite-color-brand-press);
+}
+.count-tile .t {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  color: var(--calcite-color-text-2);
+}
+.muted {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+#cypher {
+  margin-bottom: 8px;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 12px;
+}
+
+/* ── Tengah ─────────────────────────────────────────────── */
+#workspace {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 0;
+  background: var(--calcite-color-background);
+}
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--line);
+  background: var(--calcite-color-foreground-1);
+}
+.layout-pick {
+  --calcite-label-margin-bottom: 0;
+}
+
+.panes {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  min-height: 0;
+  background: var(--line);
+}
+#workspace[data-layout="map"] .panes,
+#workspace[data-layout="chart"] .panes {
+  grid-template-columns: 1fr;
+}
+#workspace[data-layout="map"] .pane-chart,
+#workspace[data-layout="chart"] .pane-map {
+  display: none;
+}
+.pane {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  background: var(--calcite-color-background);
+}
+.pane > arcgis-map,
+.pane > arcgis-link-chart {
+  position: absolute;
+  inset: 0;
+}
+.pane-tag {
+  position: absolute;
+  z-index: 2;
+  top: 12px;
+  left: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  font-size: 12px;
+  color: var(--ink);
+  background: var(--calcite-color-foreground-1);
+  border: 1px solid var(--line);
+  pointer-events: none;
+}
+
+.chart-empty {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 24px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+  background: var(--calcite-color-background);
+}
+.chart-empty strong {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.chart-empty calcite-icon {
+  color: var(--calcite-color-brand);
+}
+.chart-empty[hidden] {
+  display: none;
+}
+
+/* ── Panel kanan ────────────────────────────────────────── */
+#assistant-panel {
+  --calcite-shell-panel-width: 400px;
+}
+
+@media (max-width: 1100px) {
+  .panes {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+  .steps {
+    display: none;
+  }
+}
+
+/* ── Panel link chart: status · graph · detail ─────────────── */
+.pane-chart {
+  display: flex;
+  flex-direction: column;
+}
+.chart-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--line);
+  background: var(--calcite-color-foreground-1);
+  font-size: 12px;
+}
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--calcite-color-text-2);
+  min-width: 0;
+}
+.status .status-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.status .live {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex: none;
+  background: var(--calcite-color-text-3);
+}
+.status[data-kind="brand"] .live { background: #35ac46; }
+.status[data-kind="warning"] .live { background: #edd317; }
+.status[data-kind="danger"] .live { background: #d83020; }
+.chart-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.chart-area {
+  position: relative;
+  flex: 1 1 58%;
+  min-height: 180px;
+}
+.chart-area > arcgis-link-chart {
+  position: absolute;
+  inset: 0;
+}
+.chart-note {
+  position: absolute;
+  z-index: 2;
+  left: 10px;
+  bottom: 8px;
+  padding: 2px 6px;
+  font-size: 10.5px;
+  color: var(--muted);
+  background: color-mix(in srgb, var(--calcite-color-foreground-1) 85%, transparent);
+}
+.chart-detail {
+  flex: 0 1 42%;
+  min-height: 120px;
+  overflow: auto;
+  padding: 10px 12px 12px;
+  border-top: 1px solid var(--line);
+  background: var(--calcite-color-foreground-1);
+}
+.detail-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 28px;
+  margin-bottom: 8px;
+}
+.detail-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
+  gap: 6px;
+}
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  background: var(--calcite-color-foreground-2);
+}
+.stat-card .k {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.stat-card .v {
+  font-size: 15px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.stat-card.bump {
+  animation: stat-bump 0.7s ease-out;
+}
+@keyframes stat-bump {
+  0% { border-color: var(--calcite-color-brand); box-shadow: 0 0 0 2px color-mix(in srgb, var(--calcite-color-brand) 30%, transparent); }
+  100% { border-color: var(--line); box-shadow: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stat-card.bump { animation: none; }
+}
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex: none;
+}
+.rel-section {
+  margin-top: 12px;
+}
+.rel-section[hidden] {
+  display: none;
+}
+.section-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.rel-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11.5px;
+  table-layout: fixed;
+}
+.rel-table th {
+  padding: 5px 8px;
+  text-align: left;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: var(--calcite-color-foreground-2);
+}
+.rel-table td {
+  padding: 5px 8px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.rel-table td.rel {
+  color: var(--calcite-color-text-2);
+  font-size: 10.5px;
+}
+.rel-table .ent-type {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--muted);
+}
+.rel-more {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--muted);
+}
+.chart-detail .muted {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* ── Riwayat query dari asisten ────────────────────────────── */
+.agent-queries {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 12px;
+}
+.agent-queries[hidden] {
+  display: none;
+}
+
+/* ── Grafik di dalam percakapan asisten (satu seri) ───────── */
+:root {
+  --chart-series: #0079c2; /* divalidasi: kontras ≥ 3:1 di permukaan terang */
+  --chart-axis: var(--calcite-color-border-2);
+  --chart-grid: var(--calcite-color-border-3);
+}
+.calcite-mode-dark {
+  --chart-series: #4fa3e0; /* langkah terang untuk permukaan gelap, divalidasi */
+}
+.kg-chart {
+  position: relative;
+  margin: 4px 0 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  background: var(--calcite-color-foreground-1);
+}
+.kg-chart figcaption {
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.kg-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.kg-chart .mark {
+  fill: var(--chart-series);
+  transition: opacity 0.15s;
+}
+.kg-chart .mark.dim {
+  opacity: 0.35;
+}
+.kg-chart .line {
+  fill: none;
+  stroke: var(--chart-series);
+  stroke-width: 2;
+}
+.kg-chart .dot {
+  stroke: var(--calcite-color-foreground-1);
+  stroke-width: 2;
+}
+.kg-chart .axis {
+  stroke: var(--chart-axis);
+}
+.kg-chart .grid {
+  stroke: var(--chart-grid);
+  stroke-dasharray: 2 3;
+}
+.kg-chart .lbl,
+.kg-chart .tick {
+  font-size: 10.5px;
+  fill: var(--calcite-color-text-2);
+}
+.kg-chart .val {
+  font-size: 10.5px;
+  font-variant-numeric: tabular-nums;
+  fill: var(--ink);
+}
+.kg-chart details {
+  margin-top: 6px;
+  font-size: 11.5px;
+  color: var(--calcite-color-text-2);
+}
+.kg-chart table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 4px;
+}
+.kg-chart td {
+  padding: 2px 0;
+  border-bottom: 1px solid var(--chart-grid);
+}
+.kg-chart td:last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.kg-chart-tip {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  padding: 3px 8px;
+  font-size: 11.5px;
+  color: var(--calcite-color-text-inverse);
+  background: var(--calcite-color-inverse);
+  pointer-events: none;
+}
+.kg-chart-tip[hidden] {
+  display: none;
+}
+
+/* Pertanyaan lanjutan di bawah jawaban asisten */
+.kg-followups {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 6px 0 10px;
+}
+.kg-followups-head {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--calcite-color-text-3);
+}
+.kg-followups button {
+  max-width: 100%;
+  padding: 6px 10px;
+  border: 1px solid var(--calcite-color-brand);
+  border-radius: 14px;
+  background: var(--calcite-color-foreground-1);
+  color: var(--calcite-color-brand);
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.35;
+  text-align: left;
+  cursor: pointer;
+}
+.kg-followups button:hover,
+.kg-followups button:focus-visible {
+  background: var(--calcite-color-brand);
+  color: var(--calcite-color-text-inverse);
+  outline: none;
+}
+
+/* ── Multimodal Logistics Explorer additions (base styles from the Economic Explorer boilerplate) ── */
+#side-panel { --calcite-shell-panel-width: 400px; }
+.svc { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--calcite-color-text-2); margin-right: 8px; }
+.svc::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--calcite-color-border-1); }
+.svc[data-ok="yes"]::before { background: #34ac46; }
+.svc[data-ok="no"]::before { background: #da4d1e; }
+.od-row { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; }
+.od-row calcite-input { flex: 1; }
+.od-o { color: #34ac46; }
+.od-d { color: #da4d1e; }
+.section-label { display: block; margin: 10px 0 6px; font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.mode-chips { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 8px; margin-bottom: 12px; }
+.mode-chips calcite-label { --calcite-label-margin-bottom: 0; }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+.small { font-size: 12px; }
+.muted { color: var(--muted); }
+#route-msg { display: block; margin-top: 6px; }
+.res-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.res-table th { text-align: left; font-weight: 500; color: var(--muted); padding: 4px; border-bottom: 1px solid var(--line); }
+.res-table td { padding: 6px 4px; border-bottom: 1px solid var(--line); vertical-align: top; font-variant-numeric: tabular-nums; }
+.res-table td small { color: var(--muted); }
+.res-table tr[data-mode] { cursor: pointer; }
+.res-table tr[data-mode]:hover { background: var(--calcite-color-foreground-2); }
+.res-table tr.sel { background: var(--calcite-color-foreground-3); box-shadow: inset 3px 0 0 var(--calcite-color-brand); }
+.res-table td.best { color: #34ac46; font-weight: 600; }
+.res-table tr.err td { color: #da4d1e; }
+.legs { margin-top: 12px; }
+.leg { display: grid; grid-template-columns: 54px 1fr auto; gap: 8px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 12px; }
+.leg.transfer { opacity: 0.75; }
+.leg-mode { text-align: center; font-size: 10px; font-weight: 600; color: #000; padding: 2px 0; }
+.leg-num { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* Knowledge graph ↔ route planner */
+.node-route-actions { grid-column: 1 / -1; display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 4px; }
+.corridor { margin-top: 12px; }
+.corridor-item { cursor: pointer; }
+.corridor-item:hover, .corridor-item:focus { background: var(--calcite-color-foreground-2); outline: none; }
+
+/* Place search with suggestions */
+.od-row .scope { flex: 0 0 92px; }
+.od-row calcite-autocomplete { flex: 1 1 auto; min-width: 0; }
+.od-x { color: #ff3b30; }
+
+/* Parameterised graph questions */
+.preset-params { display: grid; gap: 6px; margin-top: 8px; }
+.preset-params:empty { display: none; }
+.preset-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+
+/* Multi-stop */
+#ms-type-desc { display: block; margin-top: 6px; }
+.ms-graph-row { display: grid; grid-template-columns: 1fr 1fr 64px auto; gap: 4px; align-items: center; margin-bottom: 6px; }
+.ms-stop-head { display: flex; justify-content: space-between; align-items: center; }
+.ms-stop-list { max-height: 220px; overflow-y: auto; display: grid; gap: 2px; }
+.ms-stop { display: grid; grid-template-columns: 22px 1fr auto; align-items: center; gap: 6px; font-size: 12px; padding: 2px 0; border-bottom: 1px solid var(--calcite-color-border-3); }
+.ms-n { font-variant-numeric: tabular-nums; color: var(--calcite-color-text-3); text-align: right; }
+.ms-name small { color: var(--calcite-color-text-3); }
+.ms-opt { display: grid; gap: 4px; margin-bottom: 8px; }
+.ms-opt calcite-input-number { width: 90px; }
+.ms-order { margin: 4px 0 8px 18px; padding: 0; font-size: 12px; max-height: 220px; overflow-y: auto; }
+#ms-results .stat-grid { margin-bottom: 8px; }
+
+/* Multiple destinations */
+.dest-list { display: grid; gap: 4px; }
+.dest-n { display: inline-grid; place-items: center; flex: 0 0 16px; width: 16px; height: 16px; border-radius: 50%; background: #da4d1e; color: #fff; font-size: 10px; font-weight: 600; }
+.dest-tools { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin: 2px 0 6px; }
+.dest-tools calcite-select { flex: 1 1 auto; max-width: 210px; }
+.res-table tr.grp td { padding-top: 8px; font-weight: 600; border-bottom: 1px solid var(--calcite-color-border-2); }
+.res-table tr.grp .dest-n { margin-right: 4px; vertical-align: -3px; }
+
+/* Explain with AI in the result summary */
+.detail-actions { display: flex; gap: 4px; align-items: center; }

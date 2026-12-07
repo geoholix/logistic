@@ -1,0 +1,66 @@
+from_type,from_key,to_type,to_key
+RailFreightService,RFS:JAKG-SBI,Commodity,Container
+RailFreightService,RFS:JAKG-SBI,Commodity,Coal
+RailFreightService,RFS:NMO-KLM,Commodity,Cement
+RailFreightService,RFS:NMO-KLM,Commodity,General logistics
+RailFreightService,RFS:NMO-BBN,Commodity,Cement
+RailFreightService,RFS:NMO-BBN,Commodity,General logistics
+RailFreightService,RFS:NMO-BW,Commodity,Cement
+RailFreightService,RFS:NMO-BW,Commodity,General logistics
+RailFreightService,RFS:NMO-CSA,Commodity,Cement
+RailFreightService,RFS:NMO-CSA,Commodity,General logistics
+RailFreightService,RFS:MRI-SBI,Commodity,Consumables
+RailFreightService,RFS:JAKK-SB,Commodity,Consumables
+RailFreightService,RFS:GMR-SGU,Commodity,Consumables
+RailFreightService,RFS:JAKK-MI,Commodity,Consumables
+RailFreightService,RFS:PSE-ML,Commodity,Consumables
+RailFreightService,RFS:PSE-PWT,Commodity,Consumables
+RailFreightService,RFS:MRI-SLO,Commodity,Consumables
+RailFreightService,RFS:AWN-BBN,Commodity,Cement
+RailFreightService,RFS:AWN-BBN,Commodity,General logistics
+RailFreightService,RFS:AWN-PWT,Commodity,Cement
+RailFreightService,RFS:AWN-PWT,Commodity,General logistics
+RailFreightService,RFS:BD-ML,Commodity,Consumables
+RailFreightService,RFS:BD-SB,Commodity,Consumables
+RailFreightService,RFS:BET-MLK,Commodity,Fuel
+RailFreightService,RFS:BET-MN,Commodity,Fuel
+RailFreightService,RFS:BET-JAKG,Commodity,Container
+RailFreightService,RFS:BW-LPN,Commodity,Consumables
+RailFreightService,RFS:BW-SGU,Commodity,Consumables
+RailFreightService,RFS:CP-RWL,Commodity,Fuel
+RailFreightService,RFS:CP-CE,Commodity,Fertilizer
+RailFreightService,RFS:TMB-KPT,Commodity,Coal
+RailFreightService,RFS:TJH-KPT,Commodity,Clinker
+RailFreightService,RFS:CP-MGW,Commodity,Fertilizer
+RailFreightService,RFS:CP-PPK,Commodity,Fertilizer
+RailFreightService,RFS:JAKK-SLO,Commodity,Consumables
+RailFreightService,RFS:JR-PWT,Commodity,Consumables
+RailFreightService,RFS:KAC-SGU,Commodity,Consumables
+RailFreightService,RFS:KD-THD,Commodity,Consumables
+RailFreightService,RFS:KIS-BLW,Commodity,Crude palm oil
+RailFreightService,RFS:KPT-BTA,Commodity,Fuel
+RailFreightService,RFS:KPT-LLG,Commodity,Fuel
+RailFreightService,RFS:KPT-LT,Commodity,Fuel
+RailFreightService,RFS:CP-GB,Commodity,Fertilizer
+RailFreightService,RFS:TMB-TJH,Commodity,Coal
+RailFreightService,RFS:LBU-KIS,Commodity,Fuel
+RailFreightService,RFS:SB-GMR,Commodity,Consumables
+RailFreightService,RFS:PHA-BLW,Commodity,Crude palm oil
+RailFreightService,RFS:BD-SBI,Commodity,Consumables
+RailFreightService,RFS:LBU-SIR,Commodity,Fuel
+RailFreightService,RFS:LPN-PSE,Commodity,Consumables
+RailFreightService,RFS:MA-TG,Commodity,Fuel
+RailFreightService,RFS:PUR-BLW,Commodity,Crude palm oil
+RailFreightService,RFS:PRA-BLW,Commodity,Crude palm oil
+RailFreightService,RFS:MDN-RAP,Commodity,Consumables
+RailFreightService,RFS:PSE-YK,Commodity,Consumables
+RailFreightService,RFS:PSE-SK,Commodity,Consumables
+RailFreightService,RFS:MDN-TNB,Commodity,Consumables
+RailFreightService,RFS:SBJ-BLW,Commodity,Crude palm oil
+RailFreightService,RFS:SB-BW,Commodity,Consumables
+RailFreightService,RFS:TBI-BLW,Commodity,Crude palm oil
+RailFreightService,RFS:SB-KAC,Commodity,Consumables
+RailFreightService,RFS:SLO-PSE,Commodity,Consumables
+RailFreightService,RFS:RAP-BLW,Commodity,Crude palm oil
+RailFreightService,RFS:RWL-MN,Commodity,Fuel
+RailFreightService,RFS:SCT-KPT,Commodity,Coal

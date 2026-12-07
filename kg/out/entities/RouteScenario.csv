@@ -1,0 +1,7 @@
+kg_key,name,origin,destination,tonnage,chain,feasible,km,hours,cost_rp_per_ton,cost_rp_total,note
+SCN:LampungTengah-Denpasar:T1,T1 Truck + Ferry,Lampung Tengah,Denpasar,20,ROAD > FERRY > ROAD > FERRY > ROAD,True,1430.3,42.9,852405,17048100,"Assumed tariffs (config/cost_parameters.csv), not calibrated"
+SCN:LampungTengah-Denpasar:T2,T2 Truck + Rail (+Ferry),Lampung Tengah,Denpasar,20,ROAD > FERRY > ROAD > RAIL > ROAD > FERRY > ROAD,True,1427.6,52.8,807582,16151630,"Assumed tariffs (config/cost_parameters.csv), not calibrated"
+SCN:LampungTengah-Denpasar:T3,T3 Short Sea Shipping,Lampung Tengah,Denpasar,20,ROAD > SEA > ROAD,True,1383.5,109.0,582621,11652428,"Assumed tariffs (config/cost_parameters.csv), not calibrated"
+SCN:LampungTengah-Denpasar:T4,T4 Truck + Air (fastest),Lampung Tengah,Denpasar,20,ROAD > AIR > ROAD,True,1237.7,15.9,22425429,448508574,"Assumed tariffs (config/cost_parameters.csv), not calibrated"
+SCN:LampungTengah-Denpasar:T5,T5 Cheapest overall,Lampung Tengah,Denpasar,20,ROAD > SEA > ROAD,True,1383.5,109.0,582621,11652428,"Assumed tariffs (config/cost_parameters.csv), not calibrated"
+SCN:LampungTengah-Denpasar:T6,T6 Fastest overall,Lampung Tengah,Denpasar,20,ROAD > AIR > ROAD,True,1237.7,15.9,22425429,448508574,"Assumed tariffs (config/cost_parameters.csv), not calibrated"

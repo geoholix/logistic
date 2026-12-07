@@ -1,0 +1,1495 @@
+from_type,from_key,to_type,to_key
+SpecialTerminal,TERSUS:TERSUS_PT.1,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.2,Organization,GUNAWAN SANTOSO
+SpecialTerminal,TERSUS:TERSUS_PT.3,Organization,GUNAWAN SANTOSO
+SpecialTerminal,TERSUS:TERSUS_PT.4,Organization,ELIA MASSA MANIK
+SpecialTerminal,TERSUS:TERSUS_PT.5,Organization,ELIA MASSA MANIK
+SpecialTerminal,TERSUS:TERSUS_PT.6,Organization,GUNAWAN SANTOSO
+SpecialTerminal,TERSUS:TERSUS_PT.7,Organization,BACHTIAR KARIM
+SpecialTerminal,TERSUS:TERSUS_PT.9,Organization,TEDY
+SpecialTerminal,TERSUS:TERSUS_PT.11,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.14,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.15,Organization,ETTY ROMPIS
+SpecialTerminal,TERSUS:TERSUS_PT.16,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.17,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.18,Organization,SOFYAN BACHIM
+SpecialTerminal,TERSUS:TERSUS_PT.19,Organization,BACHTIAR KARIM
+SpecialTerminal,TERSUS:TERSUS_PT.20,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.21,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.22,Organization,BACHTIAR KARIM
+SpecialTerminal,TERSUS:TERSUS_PT.23,Organization,BACHTIAR KARIM
+SpecialTerminal,TERSUS:TERSUS_PT.24,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.25,Organization,UMAR DJUBER
+SpecialTerminal,TERSUS:TERSUS_PT.31,Organization,KWEE PETRONELLA HONEY E.S
+SpecialTerminal,TERSUS:TERSUS_PT.33,Organization,BENNY TAROREH
+SpecialTerminal,TERSUS:TERSUS_PT.34,Organization,ARNES SIMANJUNTAK
+SpecialTerminal,TERSUS:TERSUS_PT.36,Organization,MUTMAINA
+SpecialTerminal,TERSUS:TERSUS_PT.38,Organization,NAHARUDDIN
+SpecialTerminal,TERSUS:TERSUS_PT.39,Organization,BURHANUDDIN BASO TIKA
+SpecialTerminal,TERSUS:TERSUS_PT.40,Organization,HI. HASAN KADIR JUFRI
+SpecialTerminal,TERSUS:TERSUS_PT.43,Organization,POPPY MULJADI
+SpecialTerminal,TERSUS:TERSUS_PT.44,Organization,HENDRI SAKSTI
+SpecialTerminal,TERSUS:TERSUS_PT.45,Organization,H.HASAN KADIR JUFRI
+SpecialTerminal,TERSUS:TERSUS_PT.49,Organization,DWI SOEJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.51,Organization,M.RISWAN GUNAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.54,Organization,MAHMUD
+SpecialTerminal,TERSUS:TERSUS_PT.55,Organization,RUSMADI
+SpecialTerminal,TERSUS:TERSUS_PT.56,Organization,RECKY WENTINUSA
+SpecialTerminal,TERSUS:TERSUS_PT.57,Organization,WILFRED I.A SINGKALI
+SpecialTerminal,TERSUS:TERSUS_PT.58,Organization,LESMANA KARTASUMITRA
+SpecialTerminal,TERSUS:TERSUS_PT.59,Organization,DWI SOETJIPTA
+SpecialTerminal,TERSUS:TERSUS_PT.60,Organization,MUHAMMAD AKSA MAHMUD
+SpecialTerminal,TERSUS:TERSUS_PT.63,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.64,Organization,SUTRISNO WIJAYA
+SpecialTerminal,TERSUS:TERSUS_PT.65,Organization,LM.SUMARLIN.B.SE
+SpecialTerminal,TERSUS:TERSUS_PT.66,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.67,Organization,GINARSA TANDINEGARA
+SpecialTerminal,TERSUS:TERSUS_PT.68,Organization,H.MUHBIB
+SpecialTerminal,TERSUS:TERSUS_PT.69,Organization,ALI WIBISONO
+SpecialTerminal,TERSUS:TERSUS_PT.70,Organization,ANGGRAINI PRATIWI
+SpecialTerminal,TERSUS:TERSUS_PT.71,Organization,ELISABETH MINCE THIE
+SpecialTerminal,TERSUS:TERSUS_PT.72,Organization,DAVID WIRAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.74,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.75,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.76,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.77,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.78,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.79,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.81,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.82,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.83,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.84,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.85,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.90,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.93,Organization,KEPALA SKK MIGAS
+SpecialTerminal,TERSUS:TERSUS_PT.97,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.98,Organization,SAPTARI HOEDAJA
+SpecialTerminal,TERSUS:TERSUS_PT.99,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.100,Organization,ARI SAPTARI HUDAJA
+SpecialTerminal,TERSUS:TERSUS_PT.102,Organization,DEDY MURSIANA
+SpecialTerminal,TERSUS:TERSUS_PT.103,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.105,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.107,Organization,HERRY HAIRUDIN BASTARI
+SpecialTerminal,TERSUS:TERSUS_PT.108,Organization,KIMIN TANOTO
+SpecialTerminal,TERSUS:TERSUS_PT.114,Organization,ERIK
+SpecialTerminal,TERSUS:TERSUS_PT.115,Organization,IWAN DJUANDA
+SpecialTerminal,TERSUS:TERSUS_PT.119,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.126,Organization,WILLIAM LESMANA
+SpecialTerminal,TERSUS:TERSUS_PT.127,Organization,PONGSAK THONGAMPAI
+SpecialTerminal,TERSUS:TERSUS_PT.129,Organization,DARMIN
+SpecialTerminal,TERSUS:TERSUS_PT.131,Organization,DENNY MAULASA
+SpecialTerminal,TERSUS:TERSUS_PT.133,Organization,IWAN DJUANDA
+SpecialTerminal,TERSUS:TERSUS_PT.135,Organization,IWAN DJUANDA
+SpecialTerminal,TERSUS:TERSUS_PT.136,Organization,DR.AGUNG DEWA CHANDRA
+SpecialTerminal,TERSUS:TERSUS_PT.138,Organization,EAMON JOHN GINLEY
+SpecialTerminal,TERSUS:TERSUS_PT.141,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.143,Organization,H.BUSTANI JUHRI
+SpecialTerminal,TERSUS:TERSUS_PT.144,Organization,CHARISTIAN KARTAWIJAYA
+SpecialTerminal,TERSUS:TERSUS_PT.145,Organization,HIMAWAN PRASODJO
+SpecialTerminal,TERSUS:TERSUS_PT.146,Organization,PK.VENUGOPAL KRISHNA PODUVAL
+SpecialTerminal,TERSUS:TERSUS_PT.148,Organization,INDRADI KUSUMA
+SpecialTerminal,TERSUS:TERSUS_PT.149,Organization,SUBHASH CHAND SETHI
+SpecialTerminal,TERSUS:TERSUS_PT.150,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.151,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.156,Organization,CHARISTIAN KARTAWIJAYA
+SpecialTerminal,TERSUS:TERSUS_PT.158,Organization,ARI MUJIONO
+SpecialTerminal,TERSUS:TERSUS_PT.159,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.160,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.163,Organization,P;.
+SpecialTerminal,TERSUS:TERSUS_PT.164,Organization,BILL TRIANDONO KUNDIMANG
+SpecialTerminal,TERSUS:TERSUS_PT.165,Organization,ERLINA
+SpecialTerminal,TERSUS:TERSUS_PT.166,Organization,CHARISTIAN KARTAWIJAYA
+SpecialTerminal,TERSUS:TERSUS_PT.170,Organization,DR.AGUNG DEWA CHANDRA
+SpecialTerminal,TERSUS:TERSUS_PT.173,Organization,WILLIAM LESMANA
+SpecialTerminal,TERSUS:TERSUS_PT.174,Organization,NORIO YAMAZAKI
+SpecialTerminal,TERSUS:TERSUS_PT.175,Organization,"JL. ADISUCIPTO KM 53 SUNGAI RAYA , PONTIANAK"
+SpecialTerminal,TERSUS:TERSUS_PT.176,Organization,AAS ASIKIN IDAT
+SpecialTerminal,TERSUS:TERSUS_PT.177,Organization,EDY SUROSO
+SpecialTerminal,TERSUS:TERSUS_PT.178,Organization,SOEBIANTO HIDAYAT
+SpecialTerminal,TERSUS:TERSUS_PT.179,Organization,STEVE YAPTO YEH
+SpecialTerminal,TERSUS:TERSUS_PT.181,Organization,LIU XIAOYA
+SpecialTerminal,TERSUS:TERSUS_PT.182,Organization,PASCHASIUS HOSTI PRASETIADJI
+SpecialTerminal,TERSUS:TERSUS_PT.183,Organization,ERLINA
+SpecialTerminal,TERSUS:TERSUS_PT.186,Organization,DATO' DOKTOR LOW TUCK KWONG
+SpecialTerminal,TERSUS:TERSUS_PT.188,Organization,LUKMAN
+SpecialTerminal,TERSUS:TERSUS_PT.189,Organization,DIDI HARSA TANAJA
+SpecialTerminal,TERSUS:TERSUS_PT.191,Organization,JAMAL ABDUL NASSER
+SpecialTerminal,TERSUS:TERSUS_PT.194,Organization,DJOJO BOENTORO
+SpecialTerminal,TERSUS:TERSUS_PT.195,Organization,"ENDRI ERAWAN ST,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.196,Organization,HERMANTO
+SpecialTerminal,TERSUS:TERSUS_PT.198,Organization,BASTIAN PURNAMA
+SpecialTerminal,TERSUS:TERSUS_PT.199,Organization,EDDIE WF CHIN
+SpecialTerminal,TERSUS:TERSUS_PT.201,Organization,EDDIE WF CHIN
+SpecialTerminal,TERSUS:TERSUS_PT.202,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.203,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.206,Organization,TAY YAO NAN
+SpecialTerminal,TERSUS:TERSUS_PT.212,Organization,HARTOYO
+SpecialTerminal,TERSUS:TERSUS_PT.213,Organization,GUNTUR
+SpecialTerminal,TERSUS:TERSUS_PT.214,Organization,HADI SUNARTO
+SpecialTerminal,TERSUS:TERSUS_PT.215,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.216,Organization,LIU XIAOYA
+SpecialTerminal,TERSUS:TERSUS_PT.218,Organization,LIU XIAOYA
+SpecialTerminal,TERSUS:TERSUS_PT.219,Organization,LIU XIAOYA
+SpecialTerminal,TERSUS:TERSUS_PT.220,Organization,LIU XIAOYA
+SpecialTerminal,TERSUS:TERSUS_PT.221,Organization,LIU XIAOYA
+SpecialTerminal,TERSUS:TERSUS_PT.222,Organization,LIU XIAOYA
+SpecialTerminal,TERSUS:TERSUS_PT.223,Organization,"ENDRI ERAWAN ST,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.224,Organization,EKO WARMAN BUDI SANTOSO
+SpecialTerminal,TERSUS:TERSUS_PT.225,Organization,H.BUSTANI JUHRI
+SpecialTerminal,TERSUS:TERSUS_PT.226,Organization,DEDI ERIADY
+SpecialTerminal,TERSUS:TERSUS_PT.227,Organization,DATO' DOKTOR LOW TUCK KWONG
+SpecialTerminal,TERSUS:TERSUS_PT.228,Organization,"ENDRI ERAWAN ST,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.229,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.233,Organization,DIDI HARSA TANAJA
+SpecialTerminal,TERSUS:TERSUS_PT.234,Organization,FIRDAUS AKMAL
+SpecialTerminal,TERSUS:TERSUS_PT.237,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.238,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.240,Organization,XU GANG
+SpecialTerminal,TERSUS:TERSUS_PT.241,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.243,Organization,SOFYAN BASIR
+SpecialTerminal,TERSUS:TERSUS_PT.244,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.246,Organization,EKO WARMAN BUDI SANTOSO
+SpecialTerminal,TERSUS:TERSUS_PT.247,Organization,LIU XIAOYA
+SpecialTerminal,TERSUS:TERSUS_PT.249,Organization,DR.AGUNG DEWA CHANDRA
+SpecialTerminal,TERSUS:TERSUS_PT.251,Organization,JAYANTU SARI
+SpecialTerminal,TERSUS:TERSUS_PT.254,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.255,Organization,AHMAD GUNUNG
+SpecialTerminal,TERSUS:TERSUS_PT.256,Organization,EDI SANTI
+SpecialTerminal,TERSUS:TERSUS_PT.257,Organization,PILAS PUNTAKOSOL
+SpecialTerminal,TERSUS:TERSUS_PT.262,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.265,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.270,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.272,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.273,Organization,ALWI ALJDUFRI
+SpecialTerminal,TERSUS:TERSUS_PT.274,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.276,Organization,LINAU KURNIAHU
+SpecialTerminal,TERSUS:TERSUS_PT.277,Organization,TRISNO CHANDRA
+SpecialTerminal,TERSUS:TERSUS_PT.279,Organization,H.A UNGGUL ATTAS
+SpecialTerminal,TERSUS:TERSUS_PT.280,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.282,Organization,"IR.TATO MIRAZA SE,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.283,Organization,"IR.TATO MIRAZA SE,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.284,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.285,Organization,ROSSELLY M
+SpecialTerminal,TERSUS:TERSUS_PT.289,Organization,YAYAN RUDIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.292,Organization,TONY WENAS
+SpecialTerminal,TERSUS:TERSUS_PT.294,Organization,TRISNO CHANDRA
+SpecialTerminal,TERSUS:TERSUS_PT.295,Organization,HENGKI WIBOWO
+SpecialTerminal,TERSUS:TERSUS_PT.296,Organization,PK.VENUGOPAL KRISHNA PODUVAL
+SpecialTerminal,TERSUS:TERSUS_PT.297,Organization,TONY WENAS
+SpecialTerminal,TERSUS:TERSUS_PT.298,Organization,INDRA WIJAYA
+SpecialTerminal,TERSUS:TERSUS_PT.299,Organization,ACHMAD YANI
+SpecialTerminal,TERSUS:TERSUS_PT.300,Organization,"IR.TATO MIRAZA SE,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.301,Organization,RULLI MAULANA
+SpecialTerminal,TERSUS:TERSUS_PT.302,Organization,ARIS BUDIRAHARJO
+SpecialTerminal,TERSUS:TERSUS_PT.303,Organization,ALWINSYAH LUBIS
+SpecialTerminal,TERSUS:TERSUS_PT.304,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.308,Organization,"IR.TATO MIRAZA SE,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.309,Organization,ERIC LEE BALDWIN
+SpecialTerminal,TERSUS:TERSUS_PT.312,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.315,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.318,Organization,GAUTAMA HARTARTO
+SpecialTerminal,TERSUS:TERSUS_PT.319,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.320,Organization,TONY WENAS
+SpecialTerminal,TERSUS:TERSUS_PT.330,Organization,KANG DUCK JAI
+SpecialTerminal,TERSUS:TERSUS_PT.331,Organization,SOFYAN BASIR
+SpecialTerminal,TERSUS:TERSUS_PT.332,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.333,Organization,SOFYAN BASIR
+SpecialTerminal,TERSUS:TERSUS_PT.334,Organization,SUKRISNO
+SpecialTerminal,TERSUS:TERSUS_PT.335,Organization,SARDJONO SOEMARDJO
+SpecialTerminal,TERSUS:TERSUS_PT.336,Organization,SARDJONO SOEMARDJO
+SpecialTerminal,TERSUS:TERSUS_PT.337,Organization,PK.VENUGOPAL KRISHNA PODUVAL
+SpecialTerminal,TERSUS:TERSUS_PT.339,Organization,PARK DONG SOO
+SpecialTerminal,TERSUS:TERSUS_PT.342,Organization,ANDRY SETIAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.343,Organization,PK.VENUGOPAL KRISHNA PODUVAL
+SpecialTerminal,TERSUS:TERSUS_PT.344,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.345,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.347,Organization,JAJANG SUHERLAN
+SpecialTerminal,TERSUS:TERSUS_PT.348,Organization,SOEWANTO
+SpecialTerminal,TERSUS:TERSUS_PT.350,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.351,Organization,LIU XUN
+SpecialTerminal,TERSUS:TERSUS_PT.352,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.354,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.355,Organization,RM.SULAIMAN
+SpecialTerminal,TERSUS:TERSUS_PT.356,Organization,KISMUN
+SpecialTerminal,TERSUS:TERSUS_PT.360,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.361,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.362,Organization,TAY KAH ANN PETER
+SpecialTerminal,TERSUS:TERSUS_PT.363,Organization,GARIBALDI THOHIR
+SpecialTerminal,TERSUS:TERSUS_PT.364,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.365,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.366,Organization,SOENARDI WINARTO
+SpecialTerminal,TERSUS:TERSUS_PT.368,Organization,EDDY
+SpecialTerminal,TERSUS:TERSUS_PT.369,Organization,BERT R.LATUMAHINA
+SpecialTerminal,TERSUS:TERSUS_PT.371,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.373,Organization,SOENARDI WINARTO
+SpecialTerminal,TERSUS:TERSUS_PT.374,Organization,ANTHONI SALIM
+SpecialTerminal,TERSUS:TERSUS_PT.376,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.377,Organization,A SENG
+SpecialTerminal,TERSUS:TERSUS_PT.378,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.379,Organization,MARIO C SURUNG GULTOM
+SpecialTerminal,TERSUS:TERSUS_PT.381,Organization,WILLY EKO WIENARNO
+SpecialTerminal,TERSUS:TERSUS_PT.382,Organization,RUSDIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.383,Organization,DAVID GEORGE ROBINSON
+SpecialTerminal,TERSUS:TERSUS_PT.384,Organization,HENDARTO
+SpecialTerminal,TERSUS:TERSUS_PT.385,Organization,SIMON KARUNTU
+SpecialTerminal,TERSUS:TERSUS_PT.386,Organization,WIWIK MASLUHA
+SpecialTerminal,TERSUS:TERSUS_PT.389,Organization,ANG CHING KIT
+SpecialTerminal,TERSUS:TERSUS_PT.391,Organization,PAI KENG PHENG
+SpecialTerminal,TERSUS:TERSUS_PT.392,Organization,HARMANTO
+SpecialTerminal,TERSUS:TERSUS_PT.393,Organization,HILMAN RISAN
+SpecialTerminal,TERSUS:TERSUS_PT.394,Organization,JONO
+SpecialTerminal,TERSUS:TERSUS_PT.396,Organization,SHEN JIANPING
+SpecialTerminal,TERSUS:TERSUS_PT.397,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.398,Organization,CHANDRA HERRY
+SpecialTerminal,TERSUS:TERSUS_PT.399,Organization,RUDIYANTO
+SpecialTerminal,TERSUS:TERSUS_PT.400,Organization,KOHTHIAM KENG JOHN
+SpecialTerminal,TERSUS:TERSUS_PT.403,Organization,VIENDY SULISTYO
+SpecialTerminal,TERSUS:TERSUS_PT.404,Organization,DAVID GEORGE ROBINSON
+SpecialTerminal,TERSUS:TERSUS_PT.406,Organization,DODY JHON
+SpecialTerminal,TERSUS:TERSUS_PT.407,Organization,MASLINA SIMANJUNTAK
+SpecialTerminal,TERSUS:TERSUS_PT.408,Organization,NELY LAYANTO
+SpecialTerminal,TERSUS:TERSUS_PT.410,Organization,U LAI
+SpecialTerminal,TERSUS:TERSUS_PT.411,Organization,PHILIPPE RAYMOND ANDRE HUTSE
+SpecialTerminal,TERSUS:TERSUS_PT.412,Organization,YUNIZAR BASUKI SATRIO
+SpecialTerminal,TERSUS:TERSUS_PT.413,Organization,SANG LONG AL SAMAD
+SpecialTerminal,TERSUS:TERSUS_PT.415,Organization,TAUFIK
+SpecialTerminal,TERSUS:TERSUS_PT.417,Organization,SIMIN WIJAYA
+SpecialTerminal,TERSUS:TERSUS_PT.420,Organization,SOEGIMAN.SH
+SpecialTerminal,TERSUS:TERSUS_PT.421,Organization,DAVID JHON HILL
+SpecialTerminal,TERSUS:TERSUS_PT.422,Organization,MARGAMULIA ARIFIN
+SpecialTerminal,TERSUS:TERSUS_PT.423,Organization,BASMAN
+SpecialTerminal,TERSUS:TERSUS_PT.425,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.428,Organization,TJUN JONG
+SpecialTerminal,TERSUS:TERSUS_PT.430,Organization,FLEMMING ERNST DREIAGER
+SpecialTerminal,TERSUS:TERSUS_PT.431,Organization,WIDYA KASUMA LAURENZI
+SpecialTerminal,TERSUS:TERSUS_PT.432,Organization,MUHAMMAD SUBHAN AKSA
+SpecialTerminal,TERSUS:TERSUS_PT.433,Organization,HENDRIK EDDY PURNOMO
+SpecialTerminal,TERSUS:TERSUS_PT.434,Organization,LIM SIEW KOON
+SpecialTerminal,TERSUS:TERSUS_PT.435,Organization,JACOBUS HARTATO
+SpecialTerminal,TERSUS:TERSUS_PT.436,Organization,KAZUO SHIGA
+SpecialTerminal,TERSUS:TERSUS_PT.438,Organization,SULIH SALOMO
+SpecialTerminal,TERSUS:TERSUS_PT.444,Organization,TAN SER GIAM
+SpecialTerminal,TERSUS:TERSUS_PT.446,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.447,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.449,Organization,M.BUDIMAN
+SpecialTerminal,TERSUS:TERSUS_PT.450,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.451,Organization,NG WEE HAN
+SpecialTerminal,TERSUS:TERSUS_PT.452,Organization,CHUA MENG HUA
+SpecialTerminal,TERSUS:TERSUS_PT.454,Organization,AMIN DELIMA
+SpecialTerminal,TERSUS:TERSUS_PT.455,Organization,KAREL PATIPEILOHY
+SpecialTerminal,TERSUS:TERSUS_PT.457,Organization,ANG AH NUI
+SpecialTerminal,TERSUS:TERSUS_PT.460,Organization,ZIKRI
+SpecialTerminal,TERSUS:TERSUS_PT.461,Organization,YAW CHEE SIEW
+SpecialTerminal,TERSUS:TERSUS_PT.462,Organization,ANDI LYNN
+SpecialTerminal,TERSUS:TERSUS_PT.463,Organization,SURIANA
+SpecialTerminal,TERSUS:TERSUS_PT.465,Organization,WIWIK MASLUHA
+SpecialTerminal,TERSUS:TERSUS_PT.466,Organization,H. KOESNO PA
+SpecialTerminal,TERSUS:TERSUS_PT.467,Organization,NARIMAN
+SpecialTerminal,TERSUS:TERSUS_PT.468,Organization,ABDI SYED WAHEED ZAFAR
+SpecialTerminal,TERSUS:TERSUS_PT.469,Organization,TEE KIM LENG
+SpecialTerminal,TERSUS:TERSUS_PT.472,Organization,PARK DONG SOO
+SpecialTerminal,TERSUS:TERSUS_PT.475,Organization,IWAN IRAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.476,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.477,Organization,HERMAN SUPARMAN
+SpecialTerminal,TERSUS:TERSUS_PT.480,Organization,MUHAMMAD YUSUF CHAIRUDIN ABDULLAH
+SpecialTerminal,TERSUS:TERSUS_PT.481,Organization,DAVID GEORGE ROBINSON
+SpecialTerminal,TERSUS:TERSUS_PT.482,Organization,DAVID GEORGE ROBINSON
+SpecialTerminal,TERSUS:TERSUS_PT.484,Organization,BANG HAWANA
+SpecialTerminal,TERSUS:TERSUS_PT.486,Organization,SURIANI
+SpecialTerminal,TERSUS:TERSUS_PT.487,Organization,SUDARMAN
+SpecialTerminal,TERSUS:TERSUS_PT.488,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.489,Organization,WIWIK MASLUHA
+SpecialTerminal,TERSUS:TERSUS_PT.490,Organization,WIWIK MASLUHA
+SpecialTerminal,TERSUS:TERSUS_PT.491,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.492,Organization,SUYANTO LISTIOHADI
+SpecialTerminal,TERSUS:TERSUS_PT.495,Organization,PIPIN KUSNADI
+SpecialTerminal,TERSUS:TERSUS_PT.496,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.497,Organization,LIU XUN
+SpecialTerminal,TERSUS:TERSUS_PT.498,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.499,Organization,JUDDY ARIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.500,Organization,JAYANTU SARI
+SpecialTerminal,TERSUS:TERSUS_PT.501,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.502,Organization,ROY DARMAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.503,Organization,SUNARTOMO
+SpecialTerminal,TERSUS:TERSUS_PT.504,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.505,Organization,YANSEN ADIWINATA
+SpecialTerminal,TERSUS:TERSUS_PT.506,Organization,BENNY LIM
+SpecialTerminal,TERSUS:TERSUS_PT.507,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.508,Organization,ANTHONI SALIM
+SpecialTerminal,TERSUS:TERSUS_PT.509,Organization,PARK SI YONG
+SpecialTerminal,TERSUS:TERSUS_PT.512,Organization,ASAN SOFIAN
+SpecialTerminal,TERSUS:TERSUS_PT.514,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.515,Organization,LIMA LIMANDAR
+SpecialTerminal,TERSUS:TERSUS_PT.516,Organization,RAJA ABDUL GANI
+SpecialTerminal,TERSUS:TERSUS_PT.517,Organization,"JL.TRUNOJOYO BLOK MI/135 MELAWAI KEBAYORAN BARU,JAKARTA PUSAT"
+SpecialTerminal,TERSUS:TERSUS_PT.518,Organization,HENRY THE
+SpecialTerminal,TERSUS:TERSUS_PT.519,Organization,NG SUN OH
+SpecialTerminal,TERSUS:TERSUS_PT.520,Organization,LUCY TJAHJADI
+SpecialTerminal,TERSUS:TERSUS_PT.521,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.523,Organization,MICHAEL KRISTIAN WILUAN
+SpecialTerminal,TERSUS:TERSUS_PT.525,Organization,MULYAWAN TJANDRA
+SpecialTerminal,TERSUS:TERSUS_PT.526,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.527,Organization,YOHANES EDELBURTUS DARE
+SpecialTerminal,TERSUS:TERSUS_PT.528,Organization,YAYAN RUDIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.529,Organization,BUDIARTO ABADI
+SpecialTerminal,TERSUS:TERSUS_PT.530,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.531,Organization,VERYANTHO UPPY SOEGIJANTHO
+SpecialTerminal,TERSUS:TERSUS_PT.534,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.535,Organization,BUDIYANTO
+SpecialTerminal,TERSUS:TERSUS_PT.536,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.538,Organization,JEMMY TUMEWU
+SpecialTerminal,TERSUS:TERSUS_PT.539,Organization,ROBBY IRFAN RAFIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.540,Organization,SUHERMAN
+SpecialTerminal,TERSUS:TERSUS_PT.542,Organization,SUHERMAN
+SpecialTerminal,TERSUS:TERSUS_PT.543,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.544,Organization,ROBBY IRFAN RAFIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.545,Organization,SHCHYGROV OLEKSANDR
+SpecialTerminal,TERSUS:TERSUS_PT.558,Organization,KIM DAI-SOO
+SpecialTerminal,TERSUS:TERSUS_PT.546,Organization,ROBBY IRFAN RAFIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.547,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.548,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.549,Organization,HERRY FERDINAN
+SpecialTerminal,TERSUS:TERSUS_PT.550,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.551,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.552,Organization,SUBAGYO.SH
+SpecialTerminal,TERSUS:TERSUS_PT.553,Organization,TJOKRO PUTRO WIBOWO
+SpecialTerminal,TERSUS:TERSUS_PT.554,Organization,HENRI SAKSTI
+SpecialTerminal,TERSUS:TERSUS_PT.555,Organization,GARY CAHYADI
+SpecialTerminal,TERSUS:TERSUS_PT.556,Organization,BAMBANG WIJARNAKO
+SpecialTerminal,TERSUS:TERSUS_PT.557,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1289,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.559,Organization,EDDY GUNAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.560,Organization,ROBBY IRFAN RAFIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.561,Organization,AHMAD GUNUNG
+SpecialTerminal,TERSUS:TERSUS_PT.562,Organization,YANSEN ADIWINATA
+SpecialTerminal,TERSUS:TERSUS_PT.563,Organization,HARIANTO TANAMOELJONO
+SpecialTerminal,TERSUS:TERSUS_PT.564,Organization,MUNADI ARIFIN
+SpecialTerminal,TERSUS:TERSUS_PT.565,Organization,MUNADI ARIFIN
+SpecialTerminal,TERSUS:TERSUS_PT.566,Organization,BACHTIAR KARIM
+SpecialTerminal,TERSUS:TERSUS_PT.567,Organization,BAMBANG SUTEJO
+SpecialTerminal,TERSUS:TERSUS_PT.568,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.569,Organization,SALAH AHMED HS
+SpecialTerminal,TERSUS:TERSUS_PT.570,Organization,ALBERT KWEK
+SpecialTerminal,TERSUS:TERSUS_PT.573,Organization,ING GIANTO WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.574,Organization,ENTRIS RAHMAYANTO
+SpecialTerminal,TERSUS:TERSUS_PT.575,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.576,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.577,Organization,YAP HENG LEE
+SpecialTerminal,TERSUS:TERSUS_PT.578,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.579,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.581,Organization,DJANADI BIMO PRAKOSO
+SpecialTerminal,TERSUS:TERSUS_PT.1290,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.584,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.586,Organization,HARIANTO TANAMOELJONO
+SpecialTerminal,TERSUS:TERSUS_PT.587,Organization,EDHI SANTOSO
+SpecialTerminal,TERSUS:TERSUS_PT.588,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.590,Organization,TIMOTHEUS ARIFIN CAHYONO
+SpecialTerminal,TERSUS:TERSUS_PT.591,Organization,NURHIDAYAT
+SpecialTerminal,TERSUS:TERSUS_PT.592,Organization,SUTARLI
+SpecialTerminal,TERSUS:TERSUS_PT.594,Organization,GUSRIZAL
+SpecialTerminal,TERSUS:TERSUS_PT.595,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.596,Organization,LION SANJAYA
+SpecialTerminal,TERSUS:TERSUS_PT.597,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.598,Organization,INDRA WIJAYA
+SpecialTerminal,TERSUS:TERSUS_PT.600,Organization,LAU SWEE JOO
+SpecialTerminal,TERSUS:TERSUS_PT.602,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.604,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.607,Organization,CIHO BANGUN DARMAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.608,Organization,GULBERSON SIMARE MARE
+SpecialTerminal,TERSUS:TERSUS_PT.609,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.610,Organization,ARSAL ISMAIL
+SpecialTerminal,TERSUS:TERSUS_PT.611,Organization,HUI KIRTIADI
+SpecialTerminal,TERSUS:TERSUS_PT.612,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.614,Organization,RASYID QURNUEN
+SpecialTerminal,TERSUS:TERSUS_PT.615,Organization,M.BUDIMAN
+SpecialTerminal,TERSUS:TERSUS_PT.616,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.618,Organization,HARI SOESANTO
+SpecialTerminal,TERSUS:TERSUS_PT.619,Organization,IR.H.A.ANDI UNGGUL ATTAS
+SpecialTerminal,TERSUS:TERSUS_PT.620,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.621,Organization,IR.ABDUL AZIZ NOOR
+SpecialTerminal,TERSUS:TERSUS_PT.622,Organization,HANIFAH HUSEIN
+SpecialTerminal,TERSUS:TERSUS_PT.625,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.627,Organization,FUGANTO WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.628,Organization,MUKHLIS BENTARA
+SpecialTerminal,TERSUS:TERSUS_PT.629,Organization,FUGANTO WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.631,Organization,IR.KURNIAWANTO SETIADI
+SpecialTerminal,TERSUS:TERSUS_PT.632,Organization,CALIM SUKMANTORO
+SpecialTerminal,TERSUS:TERSUS_PT.633,Organization,SAMUEL GORDON ATKINSON
+SpecialTerminal,TERSUS:TERSUS_PT.634,Organization,H. BAKHRIAL
+SpecialTerminal,TERSUS:TERSUS_PT.635,Organization,HAMID MINA
+SpecialTerminal,TERSUS:TERSUS_PT.636,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.638,Organization,ENNY LUKITANING DIAH
+SpecialTerminal,TERSUS:TERSUS_PT.639,Organization,SURJA
+SpecialTerminal,TERSUS:TERSUS_PT.640,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.641,Organization,H. KOESNO PA
+SpecialTerminal,TERSUS:TERSUS_PT.642,Organization,EDDY HARTANTO
+SpecialTerminal,TERSUS:TERSUS_PT.643,Organization,LEE KAH HIN
+SpecialTerminal,TERSUS:TERSUS_PT.645,Organization,TJIO BUDI HEMANTO
+SpecialTerminal,TERSUS:TERSUS_PT.647,Organization,SETIYO NUSWANTORO
+SpecialTerminal,TERSUS:TERSUS_PT.648,Organization,KRESNA EKO SAPUTRO
+SpecialTerminal,TERSUS:TERSUS_PT.649,Organization,HEFFY HARTONO
+SpecialTerminal,TERSUS:TERSUS_PT.650,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.651,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.652,Organization,RAHEJA KIRTIPAL SINGH
+SpecialTerminal,TERSUS:TERSUS_PT.653,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.654,Organization,RASYID QURNUEN
+SpecialTerminal,TERSUS:TERSUS_PT.655,Organization,RASYID QURNUEN
+SpecialTerminal,TERSUS:TERSUS_PT.656,Organization,DJOHANSJAH RAMLIE
+SpecialTerminal,TERSUS:TERSUS_PT.657,Organization,YANSEN ADIWINATA
+SpecialTerminal,TERSUS:TERSUS_PT.658,Organization,T.ARIFIN CAHYONO
+SpecialTerminal,TERSUS:TERSUS_PT.659,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.660,Organization,GUNAWAN SUMANTRI
+SpecialTerminal,TERSUS:TERSUS_PT.661,Organization,TEGUH PATRIAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.662,Organization,XZ
+SpecialTerminal,TERSUS:TERSUS_PT.663,Organization,IR.HARWO
+SpecialTerminal,TERSUS:TERSUS_PT.664,Organization,H.ABIDINSYAH
+SpecialTerminal,TERSUS:TERSUS_PT.665,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.666,Organization,YAYAN RUDIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.667,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.668,Organization,NY.SUMITRA
+SpecialTerminal,TERSUS:TERSUS_PT.669,Organization,IMAN SOFIAN SURIAWINATA
+SpecialTerminal,TERSUS:TERSUS_PT.670,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.673,Organization,LAU SWEE JOO
+SpecialTerminal,TERSUS:TERSUS_PT.674,Organization,ADI WIJOYO
+SpecialTerminal,TERSUS:TERSUS_PT.675,Organization,LEO KARIM THONG
+SpecialTerminal,TERSUS:TERSUS_PT.676,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.677,Organization,SIMAN BAHAR
+SpecialTerminal,TERSUS:TERSUS_PT.679,Organization,HARI SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.681,Organization,AGOES PROJOSASMITO
+SpecialTerminal,TERSUS:TERSUS_PT.683,Organization,TONY NAULI BASA
+SpecialTerminal,TERSUS:TERSUS_PT.684,Organization,ALLEN SURYADIPURA WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.685,Organization,ALFIAN ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.686,Organization,BINGROSALTO LUMI TOBING
+SpecialTerminal,TERSUS:TERSUS_PT.687,Organization,ALLEN SURYADIPURA WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.688,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.689,Organization,ALFIAN ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.690,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.691,Organization,ALFIAN ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.692,Organization,ALFIAN ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.721,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.696,Organization,ALFIAN ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.698,Organization,ANSEN TUE
+SpecialTerminal,TERSUS:TERSUS_PT.699,Organization,KEPALA SKK MIGAS
+SpecialTerminal,TERSUS:TERSUS_PT.700,Organization,ELIA MASSA MANIK
+SpecialTerminal,TERSUS:TERSUS_PT.701,Organization,NOVRIATY H.SUBUEA
+SpecialTerminal,TERSUS:TERSUS_PT.702,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.703,Organization,ANDREW
+SpecialTerminal,TERSUS:TERSUS_PT.704,Organization,IR.SUNARTOMO
+SpecialTerminal,TERSUS:TERSUS_PT.705,Organization,KENT SURYA
+SpecialTerminal,TERSUS:TERSUS_PT.706,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.708,Organization,H.GUSTI IVA FACHRUDDIN
+SpecialTerminal,TERSUS:TERSUS_PT.709,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.710,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.711,Organization,YARMANTO
+SpecialTerminal,TERSUS:TERSUS_PT.712,Organization,TJIO BUDI HEMANTO
+SpecialTerminal,TERSUS:TERSUS_PT.713,Organization,OTJIM SUPRIATNA
+SpecialTerminal,TERSUS:TERSUS_PT.714,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.715,Organization,CHIA AH HOO
+SpecialTerminal,TERSUS:TERSUS_PT.716,Organization,SURJA
+SpecialTerminal,TERSUS:TERSUS_PT.718,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.719,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.720,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.722,Organization,MOHAMMAD REZA ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.723,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.724,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.725,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.727,Organization,KAMSEN SARAGIH
+SpecialTerminal,TERSUS:TERSUS_PT.728,Organization,LION SANJAYA
+SpecialTerminal,TERSUS:TERSUS_PT.729,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.731,Organization,MUHAMAD GUNTUR SYABAN
+SpecialTerminal,TERSUS:TERSUS_PT.732,Organization,ISKANDAR MUDA KAMIL
+SpecialTerminal,TERSUS:TERSUS_PT.733,Organization,SUKRISNO
+SpecialTerminal,TERSUS:TERSUS_PT.734,Organization,JO DAUD DHARSONO
+SpecialTerminal,TERSUS:TERSUS_PT.735,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.736,Organization,MUKHLIS BENTARA
+SpecialTerminal,TERSUS:TERSUS_PT.737,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.738,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.739,Organization,MUBARAK AHMAD
+SpecialTerminal,TERSUS:TERSUS_PT.740,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.741,Organization,ONG KEE CHAU
+SpecialTerminal,TERSUS:TERSUS_PT.743,Organization,SRI INDRIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.744,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.745,Organization,IWAN
+SpecialTerminal,TERSUS:TERSUS_PT.747,Organization,WEDY SULISTYO
+SpecialTerminal,TERSUS:TERSUS_PT.748,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.749,Organization,ALFIAN ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.750,Organization,KEPALA SKK MIGAS
+SpecialTerminal,TERSUS:TERSUS_PT.751,Organization,BINGROSALTO LUMI TOBING
+SpecialTerminal,TERSUS:TERSUS_PT.752,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.753,Organization,NICKE WIDYAWATI
+SpecialTerminal,TERSUS:TERSUS_PT.754,Organization,KEPALA SKK MIGAS
+SpecialTerminal,TERSUS:TERSUS_PT.755,Organization,NORBANI
+SpecialTerminal,TERSUS:TERSUS_PT.756,Organization,HAMID MINA
+SpecialTerminal,TERSUS:TERSUS_PT.757,Organization,NICOLAS DJAJUS KANTER
+SpecialTerminal,TERSUS:TERSUS_PT.758,Organization,EDISON
+SpecialTerminal,TERSUS:TERSUS_PT.759,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.760,Organization,GOH TEE MENG
+SpecialTerminal,TERSUS:TERSUS_PT.761,Organization,ALFIAN ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.762,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.763,Organization,HARI SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.764,Organization,BINGROSALTO LUMI TOBING
+SpecialTerminal,TERSUS:TERSUS_PT.765,Organization,DMITRY PRIVALOV
+SpecialTerminal,TERSUS:TERSUS_PT.766,Organization,SETIYO NUSWANTORO
+SpecialTerminal,TERSUS:TERSUS_PT.768,Organization,ACHMAD HADI FAUZAN
+SpecialTerminal,TERSUS:TERSUS_PT.769,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.770,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.771,Organization,H.IMRON NANUNG
+SpecialTerminal,TERSUS:TERSUS_PT.773,Organization,ALFIAN ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.774,Organization,SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.776,Organization,SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.779,Organization,LAN CHENG TING
+SpecialTerminal,TERSUS:TERSUS_PT.780,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.781,Organization,HAMID MINA
+SpecialTerminal,TERSUS:TERSUS_PT.782,Organization,LAN CHENG TING
+SpecialTerminal,TERSUS:TERSUS_PT.783,Organization,SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.784,Organization,SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.786,Organization,SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.787,Organization,LAN CHENG TING
+SpecialTerminal,TERSUS:TERSUS_PT.790,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.791,Organization,CAITER WINARSO
+SpecialTerminal,TERSUS:TERSUS_PT.792,Organization,HARI SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.793,Organization,KEPALA SKK MIGAS
+SpecialTerminal,TERSUS:TERSUS_PT.794,Organization,HARI SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.795,Organization,BINGROSALTO LUMI TOBING
+SpecialTerminal,TERSUS:TERSUS_PT.796,Organization,SUTARNO
+SpecialTerminal,TERSUS:TERSUS_PT.797,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.798,Organization,H. BAKHRIAL
+SpecialTerminal,TERSUS:TERSUS_PT.802,Organization,SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.803,Organization,HENDRI SAKSTI
+SpecialTerminal,TERSUS:TERSUS_PT.804,Organization,ALFIAN ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.805,Organization,HENDRI SAKSTI
+SpecialTerminal,TERSUS:TERSUS_PT.806,Organization,HARI SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.807,Organization,HARI SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.809,Organization,HAMID MINA
+SpecialTerminal,TERSUS:TERSUS_PT.810,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.811,Organization,SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.812,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.813,Organization,ANDI SUHDIN
+SpecialTerminal,TERSUS:TERSUS_PT.814,Organization,SAPTARI HOEDAJA
+SpecialTerminal,TERSUS:TERSUS_PT.815,Organization,HARI SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.816,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.817,Organization,APOLI NARIS ALFRED
+SpecialTerminal,TERSUS:TERSUS_PT.818,Organization,ASEP EDWIN FIRDAUS
+SpecialTerminal,TERSUS:TERSUS_PT.820,Organization,WELLY SWANDANA
+SpecialTerminal,TERSUS:TERSUS_PT.821,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.823,Organization,SOFYAN BASIR
+SpecialTerminal,TERSUS:TERSUS_PT.824,Organization,KEPALA SKK MIGAS
+SpecialTerminal,TERSUS:TERSUS_PT.825,Organization,JAYANTI SARI
+SpecialTerminal,TERSUS:TERSUS_PT.826,Organization,HARI SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.827,Organization,ADI RIAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.828,Organization,HENRY ANGKASA
+SpecialTerminal,TERSUS:TERSUS_PT.829,Organization,RASTO SUDIARTO
+SpecialTerminal,TERSUS:TERSUS_PT.830,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.831,Organization,KHOO TIAN YAM
+SpecialTerminal,TERSUS:TERSUS_PT.832,Organization,DIAN HERYANDI
+SpecialTerminal,TERSUS:TERSUS_PT.833,Organization,HERMAN PRAWIRA
+SpecialTerminal,TERSUS:TERSUS_PT.834,Organization,ZAKI AMIR
+SpecialTerminal,TERSUS:TERSUS_PT.835,Organization,TAUFIK SURYA DARMA
+SpecialTerminal,TERSUS:TERSUS_PT.836,Organization,ELIA MASSA MANIK
+SpecialTerminal,TERSUS:TERSUS_PT.837,Organization,HALIM SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.838,Organization,HARI SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.839,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.840,Organization,ABRAHAM BUSRO
+SpecialTerminal,TERSUS:TERSUS_PT.841,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.842,Organization,H. ABIDIN
+SpecialTerminal,TERSUS:TERSUS_PT.843,Organization,SAYIFUL BAHRI
+SpecialTerminal,TERSUS:TERSUS_PT.844,Organization,MUHAMMAD YAMIN
+SpecialTerminal,TERSUS:TERSUS_PT.846,Organization,LIAUW PAK DJIAN
+SpecialTerminal,TERSUS:TERSUS_PT.847,Organization,IRWAN SAMUDERA
+SpecialTerminal,TERSUS:TERSUS_PT.848,Organization,VERITAS SARANGGI
+SpecialTerminal,TERSUS:TERSUS_PT.849,Organization,DJUANDI RAFA'I
+SpecialTerminal,TERSUS:TERSUS_PT.850,Organization,SALIM LIMANTO
+SpecialTerminal,TERSUS:TERSUS_PT.851,Organization,HENGKI WIBOWO
+SpecialTerminal,TERSUS:TERSUS_PT.852,Organization,SULAIMAN RAHMAN SALEH
+SpecialTerminal,TERSUS:TERSUS_PT.853,Organization,HARMEN AMIROEDDIN
+SpecialTerminal,TERSUS:TERSUS_PT.855,Organization,YASUHIRO TAKAHASHI
+SpecialTerminal,TERSUS:TERSUS_PT.857,Organization,TOGAM GULTOM
+SpecialTerminal,TERSUS:TERSUS_PT.858,Organization,TONY SAPUTRA
+SpecialTerminal,TERSUS:TERSUS_PT.859,Organization,BINGROSALTO LUMI TOBING
+SpecialTerminal,TERSUS:TERSUS_PT.860,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.862,Organization,ANTHONY
+SpecialTerminal,TERSUS:TERSUS_PT.863,Organization,FUGANTO WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.864,Organization,JIA XIAOYU
+SpecialTerminal,TERSUS:TERSUS_PT.865,Organization,TONY SAPUTRA
+SpecialTerminal,TERSUS:TERSUS_PT.866,Organization,RUDDY TJANAKA
+SpecialTerminal,TERSUS:TERSUS_PT.867,Organization,DR.LIM HARIYANTO WIJAYA SARWONO
+SpecialTerminal,TERSUS:TERSUS_PT.868,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.869,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.870,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.873,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.877,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.878,Organization,SUCIPTO MARIDJAN
+SpecialTerminal,TERSUS:TERSUS_PT.881,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.882,Organization,SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.883,Organization,H. BAKHRIAL
+SpecialTerminal,TERSUS:TERSUS_PT.884,Organization,CAITER WINARSO
+SpecialTerminal,TERSUS:TERSUS_PT.885,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.887,Organization,BUDIMAN SUSANDI
+SpecialTerminal,TERSUS:TERSUS_PT.888,Organization,HARJUNI DAMAN
+SpecialTerminal,TERSUS:TERSUS_PT.889,Organization,BENNY SUTANTO
+SpecialTerminal,TERSUS:TERSUS_PT.890,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.891,Organization,TEDDY HARTONO SETIAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.892,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.893,Organization,TONNY IRIANSYAH
+SpecialTerminal,TERSUS:TERSUS_PT.894,Organization,HERY GIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.895,Organization,YESSI WIJAYA
+SpecialTerminal,TERSUS:TERSUS_PT.896,Organization,KEMAL DJAMIL SIREGAR
+SpecialTerminal,TERSUS:TERSUS_PT.897,Organization,MARDIYAH HAYATI
+SpecialTerminal,TERSUS:TERSUS_PT.898,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.899,Organization,MUHAMMAD ZAIN
+SpecialTerminal,TERSUS:TERSUS_PT.900,Organization,TOMMY GUNAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.901,Organization,KIM TJOAN
+SpecialTerminal,TERSUS:TERSUS_PT.903,Organization,RIANTO HAKIM
+SpecialTerminal,TERSUS:TERSUS_PT.904,Organization,HAMID MINA
+SpecialTerminal,TERSUS:TERSUS_PT.905,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.906,Organization,HENRY SOETIO
+SpecialTerminal,TERSUS:TERSUS_PT.907,Organization,JULIUS KUNTJORO
+SpecialTerminal,TERSUS:TERSUS_PT.908,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.910,Organization,IVY DJAYA SUSANTYO
+SpecialTerminal,TERSUS:TERSUS_PT.911,Organization,LAN CHENG TING
+SpecialTerminal,TERSUS:TERSUS_PT.912,Organization,DMITRY PRIVALOV
+SpecialTerminal,TERSUS:TERSUS_PT.913,Organization,KEMAL DJAMIL SIREGAR
+SpecialTerminal,TERSUS:TERSUS_PT.915,Organization,TADJUDIN HIDAJAT
+SpecialTerminal,TERSUS:TERSUS_PT.916,Organization,GEORGE HUTAMA RISWANTYO
+SpecialTerminal,TERSUS:TERSUS_PT.918,Organization,CHAIRUL HAMDANI NAWAWI
+SpecialTerminal,TERSUS:TERSUS_PT.919,Organization,BAIZURY BAYAZID
+SpecialTerminal,TERSUS:TERSUS_PT.921,Organization,KEMAL DJAMIL SIREGAR
+SpecialTerminal,TERSUS:TERSUS_PT.923,Organization,TADJUDIN HIDAJAT
+SpecialTerminal,TERSUS:TERSUS_PT.924,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.926,Organization,TADJUDIN HIDAJAT
+SpecialTerminal,TERSUS:TERSUS_PT.927,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.928,Organization,IVI SUMARNA SURYANA
+SpecialTerminal,TERSUS:TERSUS_PT.929,Organization,M. TAVIPUDIN
+SpecialTerminal,TERSUS:TERSUS_PT.930,Organization,KEPALA SKK MIGAS
+SpecialTerminal,TERSUS:TERSUS_PT.932,Organization,TADJUDIN HIDAJAT
+SpecialTerminal,TERSUS:TERSUS_PT.934,Organization,KAMALLUDDIN
+SpecialTerminal,TERSUS:TERSUS_PT.935,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.938,Organization,LEKSONO POERANTO
+SpecialTerminal,TERSUS:TERSUS_PT.943,Organization,TARUNA ADJI
+SpecialTerminal,TERSUS:TERSUS_PT.944,Organization,KAMALLUDDIN
+SpecialTerminal,TERSUS:TERSUS_PT.946,Organization,ANDI UCI ABDUL HAKIM
+SpecialTerminal,TERSUS:TERSUS_PT.948,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.949,Organization,KIKI ABDUL RACHMAN BENYAMIN
+SpecialTerminal,TERSUS:TERSUS_PT.951,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.952,Organization,RONNY RAMBITAN
+SpecialTerminal,TERSUS:TERSUS_PT.953,Organization,ADI HALIEM
+SpecialTerminal,TERSUS:TERSUS_PT.954,Organization,KIKI ABDUL RACHMAN BENYAMIN
+SpecialTerminal,TERSUS:TERSUS_PT.956,Organization,IR.TEDY BADRUJAMAN
+SpecialTerminal,TERSUS:TERSUS_PT.957,Organization,ABDI KHOLIK GINTING
+SpecialTerminal,TERSUS:TERSUS_PT.958,Organization,DMITRY PRIVALOV
+SpecialTerminal,TERSUS:TERSUS_PT.960,Organization,RIDWAN JAMALUDDIN
+SpecialTerminal,TERSUS:TERSUS_PT.961,Organization,HM.YUNUS KADIR
+SpecialTerminal,TERSUS:TERSUS_PT.962,Organization,GUNAWAN SANTOSO
+SpecialTerminal,TERSUS:TERSUS_PT.963,Organization,GUNAWAN SANTOSO
+SpecialTerminal,TERSUS:TERSUS_PT.965,Organization,SUTRISNO TIORONTO
+SpecialTerminal,TERSUS:TERSUS_PT.967,Organization,GUNAWAN SANTOSO
+SpecialTerminal,TERSUS:TERSUS_PT.968,Organization,DEDEN RAMDHAN
+SpecialTerminal,TERSUS:TERSUS_PT.969,Organization,ADI HALIEM
+SpecialTerminal,TERSUS:TERSUS_PT.971,Organization,SIHOL V BATUBARA
+SpecialTerminal,TERSUS:TERSUS_PT.972,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.973,Organization,GUNAWAN SANTOSO
+SpecialTerminal,TERSUS:TERSUS_PT.974,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.975,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.976,Organization,SIHOL V BATUBARA
+SpecialTerminal,TERSUS:TERSUS_PT.977,Organization,SUDJONO SADJIM
+SpecialTerminal,TERSUS:TERSUS_PT.978,Organization,THOMAS SUWARTO
+SpecialTerminal,TERSUS:TERSUS_PT.979,Organization,H. RUDIE
+SpecialTerminal,TERSUS:TERSUS_PT.980,Organization,ASLAM BASIR
+SpecialTerminal,TERSUS:TERSUS_PT.981,Organization,HANNY SUTANTO
+SpecialTerminal,TERSUS:TERSUS_PT.982,Organization,HO HIE PET
+SpecialTerminal,TERSUS:TERSUS_PT.983,Organization,IVI SUMARNA SURYANA
+SpecialTerminal,TERSUS:TERSUS_PT.984,Organization,PRASETIO SAPUTRO HALIM
+SpecialTerminal,TERSUS:TERSUS_PT.985,Organization,RIQQHIE
+SpecialTerminal,TERSUS:TERSUS_PT.986,Organization,H.WAWAN PRANATA
+SpecialTerminal,TERSUS:TERSUS_PT.987,Organization,SAPTARI HOEDAJA
+SpecialTerminal,TERSUS:TERSUS_PT.988,Organization,SAPTARI HOEDAJA
+SpecialTerminal,TERSUS:TERSUS_PT.989,Organization,MUHAMMAD BAHARUDDIN
+SpecialTerminal,TERSUS:TERSUS_PT.990,Organization,HENTHEN KUNTORO
+SpecialTerminal,TERSUS:TERSUS_PT.991,Organization,ZHU MINGDONG
+SpecialTerminal,TERSUS:TERSUS_PT.992,Organization,SIHOL V BATUBARA
+SpecialTerminal,TERSUS:TERSUS_PT.993,Organization,SAPTARI HOEDAJA
+SpecialTerminal,TERSUS:TERSUS_PT.994,Organization,MICHELIN HIDAYAT
+SpecialTerminal,TERSUS:TERSUS_PT.995,Organization,KEPALA DIVISI PENUNJANG OPERASI SATUAN KERJA KHUSUS PELAKSANA KEGIATAN HULU MINYAK DAN GAS BUMI (SKK MIGAS)
+SpecialTerminal,TERSUS:TERSUS_PT.996,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.997,Organization,H. NORHIN
+SpecialTerminal,TERSUS:TERSUS_PT.998,Organization,SOFYAN BASIR
+SpecialTerminal,TERSUS:TERSUS_PT.1000,Organization,TASMAN
+SpecialTerminal,TERSUS:TERSUS_PT.1001,Organization,ANDRI CAHYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1002,Organization,HENRY H. SITANGGANG
+SpecialTerminal,TERSUS:TERSUS_PT.1003,Organization,EDI PERMADI
+SpecialTerminal,TERSUS:TERSUS_PT.1004,Organization,HAJI SYARBAWI
+SpecialTerminal,TERSUS:TERSUS_PT.1005,Organization,H.SUNARTI
+SpecialTerminal,TERSUS:TERSUS_PT.1006,Organization,IRWAN TIRTARIYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1007,Organization,IRWAN TIRTARIYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1009,Organization,MUSA I.P.MANURUNG
+SpecialTerminal,TERSUS:TERSUS_PT.1010,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1011,Organization,JOSE SUMARDI
+SpecialTerminal,TERSUS:TERSUS_PT.1012,Organization,TJHIE SUGIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1013,Organization,"JL.TRUNOJOYO BLOK MI/135 MELAWAI KEBAYORAN BARU,JAKARTA PUSAT"
+SpecialTerminal,TERSUS:TERSUS_PT.1014,Organization,H.TAJUDDIN
+SpecialTerminal,TERSUS:TERSUS_PT.1015,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1016,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1019,Organization,LAU CONG KIONG
+SpecialTerminal,TERSUS:TERSUS_PT.1021,Organization,LM.SUMARLIN.B.SE
+SpecialTerminal,TERSUS:TERSUS_PT.1025,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1026,Organization,KEPALA SKK MIGAS
+SpecialTerminal,TERSUS:TERSUS_PT.1027,Organization,HAJI TATO MIRAZA
+SpecialTerminal,TERSUS:TERSUS_PT.1028,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1029,Organization,DJONI ROSADI
+SpecialTerminal,TERSUS:TERSUS_PT.1030,Organization,LAU CONG KIONG
+SpecialTerminal,TERSUS:TERSUS_PT.1031,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1033,Organization,VALENTINUS SUWANDI
+SpecialTerminal,TERSUS:TERSUS_PT.1034,Organization,ANTON TARIGAN
+SpecialTerminal,TERSUS:TERSUS_PT.1037,Organization,ANTON TARIGAN
+SpecialTerminal,TERSUS:TERSUS_PT.1038,Organization,YUNAN YUNUS KADIR
+SpecialTerminal,TERSUS:TERSUS_PT.1039,Organization,RIJAL JAMALUDDIN
+SpecialTerminal,TERSUS:TERSUS_PT.1040,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.1041,Organization,WOEN JHONNY OENSONO
+SpecialTerminal,TERSUS:TERSUS_PT.1042,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1043,Organization,WOEN JHONNY OENSONO
+SpecialTerminal,TERSUS:TERSUS_PT.1045,Organization,AHMAD NURSIWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1046,Organization,AHMAD NURSIWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1062,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1049,Organization,ANTON TARIGAN
+SpecialTerminal,TERSUS:TERSUS_PT.1052,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1057,Organization,RIJAL JAMALUDDIN
+SpecialTerminal,TERSUS:TERSUS_PT.1058,Organization,FRANCOIS GOULUT
+SpecialTerminal,TERSUS:TERSUS_PT.1059,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.1060,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1061,Organization,SURYATI MAKBUL
+SpecialTerminal,TERSUS:TERSUS_PT.1063,Organization,HENDRY CHAYADI BONG
+SpecialTerminal,TERSUS:TERSUS_PT.1064,Organization,AHMAD NURSIWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1065,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1066,Organization,AFLAN ZULFADLI
+SpecialTerminal,TERSUS:TERSUS_PT.1067,Organization,BUDI NURCAHYO TRIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1068,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1069,Organization,AHMAD NURSIAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1071,Organization,AHMAD NURSIAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1072,Organization,AHMAD NURSIAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1073,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1074,Organization,WIDARTA LIUNANDA
+SpecialTerminal,TERSUS:TERSUS_PT.1502,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1075,Organization,NISI SETYOBUDI
+SpecialTerminal,TERSUS:TERSUS_PT.1076,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1077,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1079,Organization,MUKTAR WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.1080,Organization,MUNADI ARIFIN
+SpecialTerminal,TERSUS:TERSUS_PT.1081,Organization,MUKTAR WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.1082,Organization,BAHARUDDIN NOOR
+SpecialTerminal,TERSUS:TERSUS_PT.1084,Organization,ERWIN AKSA
+SpecialTerminal,TERSUS:TERSUS_PT.1085,Organization,SOFYAN BASIR
+SpecialTerminal,TERSUS:TERSUS_PT.1088,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1091,Organization,IWAN AGUNG FIRSTANTARA
+SpecialTerminal,TERSUS:TERSUS_PT.1092,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1093,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1094,Organization,TAMMY MEIDHARMA
+SpecialTerminal,TERSUS:TERSUS_PT.1095,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1096,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1097,Organization,BANU PRADIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1098,Organization,ANTONY HUMBERT ROBERT
+SpecialTerminal,TERSUS:TERSUS_PT.1099,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.1100,Organization,SUSANTO PURNOMO
+SpecialTerminal,TERSUS:TERSUS_PT.1101,Organization,ANDREW KUKKUTAHLIE
+SpecialTerminal,TERSUS:TERSUS_PT.1102,Organization,ANDREW KUKKUTAHLIE
+SpecialTerminal,TERSUS:TERSUS_PT.1103,Organization,JOHANES JANI BUNJAMIN
+SpecialTerminal,TERSUS:TERSUS_PT.1104,Organization,ROBERT SEUNG
+SpecialTerminal,TERSUS:TERSUS_PT.1105,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1106,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1107,Organization,AGUS GUNAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1108,Organization,TAKASHI IRIE
+SpecialTerminal,TERSUS:TERSUS_PT.1109,Organization,SOFYAN BASIR
+SpecialTerminal,TERSUS:TERSUS_PT.1111,Organization,SUGIARTO PERWATA
+SpecialTerminal,TERSUS:TERSUS_PT.1260,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1112,Organization,WIDODO SETIADI
+SpecialTerminal,TERSUS:TERSUS_PT.1113,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1114,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1115,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1116,Organization,FAHMI MOCHTAR
+SpecialTerminal,TERSUS:TERSUS_PT.1117,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.1118,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.1119,Organization,"VINOBA CHANDRA S,HUT"
+SpecialTerminal,TERSUS:TERSUS_PT.1120,Organization,SOFYAN BASIR
+SpecialTerminal,TERSUS:TERSUS_PT.1121,Organization,SEO JEONG SIK
+SpecialTerminal,TERSUS:TERSUS_PT.1122,Organization,LEE WON JE
+SpecialTerminal,TERSUS:TERSUS_PT.1123,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1503,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1124,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1125,Organization,MUHAMMAD YAMIN YOSFIAH
+SpecialTerminal,TERSUS:TERSUS_PT.1127,Organization,EAMON JOHN GINLEY
+SpecialTerminal,TERSUS:TERSUS_PT.1128,Organization,EAMON JOHN GINLEY
+SpecialTerminal,TERSUS:TERSUS_PT.1135,Organization,ATENG SELAMAT TIMIN DAJAT
+SpecialTerminal,TERSUS:TERSUS_PT.1136,Organization,JANNUS O HUTAPEA
+SpecialTerminal,TERSUS:TERSUS_PT.1137,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.1138,Organization,ANITA PUJI UTAMI
+SpecialTerminal,TERSUS:TERSUS_PT.1139,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1140,Organization,IR.THOMAS RHEMUS PRAWIRO
+SpecialTerminal,TERSUS:TERSUS_PT.1141,Organization,IR.THOMAS RHEMUS PRAWIRO
+SpecialTerminal,TERSUS:TERSUS_PT.1142,Organization,RUSMIN ALI
+SpecialTerminal,TERSUS:TERSUS_PT.1143,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1144,Organization,LEE WON JE
+SpecialTerminal,TERSUS:TERSUS_PT.1145,Organization,USMAN PERDANAKUSUMA
+SpecialTerminal,TERSUS:TERSUS_PT.1146,Organization,ALI WAFA
+SpecialTerminal,TERSUS:TERSUS_PT.1147,Organization,SEUNG BEOM SOO
+SpecialTerminal,TERSUS:TERSUS_PT.1148,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1149,Organization,IR.MAFLITHA
+SpecialTerminal,TERSUS:TERSUS_PT.1150,Organization,SRIPENI INTEN CAHYANI
+SpecialTerminal,TERSUS:TERSUS_PT.1151,Organization,ELIA MASSA MANIK
+SpecialTerminal,TERSUS:TERSUS_PT.1152,Organization,KONG BYOUNG SUN
+SpecialTerminal,TERSUS:TERSUS_PT.1153,Organization,SOFYAN BASIR
+SpecialTerminal,TERSUS:TERSUS_PT.1154,Organization,MOHAMAD RASUL
+SpecialTerminal,TERSUS:TERSUS_PT.1156,Organization,KUICHIRO FUKUHARA
+SpecialTerminal,TERSUS:TERSUS_PT.1157,Organization,SAMIUDIN
+SpecialTerminal,TERSUS:TERSUS_PT.1158,Organization,JOACHIM STENDER
+SpecialTerminal,TERSUS:TERSUS_PT.1159,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1160,Organization,EFFENDY TIOS
+SpecialTerminal,TERSUS:TERSUS_PT.1161,Organization,TONNY AGUS MULYANTONO
+SpecialTerminal,TERSUS:TERSUS_PT.1163,Organization,CHENG ZHAOHUI
+SpecialTerminal,TERSUS:TERSUS_PT.1165,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1166,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1167,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1168,Organization,HJ.ACE ROBIN GEMAH RIPAH NINGSIH
+SpecialTerminal,TERSUS:TERSUS_PT.1170,Organization,IR.MAFLITHA
+SpecialTerminal,TERSUS:TERSUS_PT.1172,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1173,Organization,SOFYAN BASIR
+SpecialTerminal,TERSUS:TERSUS_PT.1174,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1175,Organization,GHANDI SRIWIDODO
+SpecialTerminal,TERSUS:TERSUS_PT.1176,Organization,IR.MAFLITHA
+SpecialTerminal,TERSUS:TERSUS_PT.1177,Organization,MARTIONO HADIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1178,Organization,DEDI SUKARSO YUWONO
+SpecialTerminal,TERSUS:TERSUS_PT.1179,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1180,Organization,SOFYAN BASIR
+SpecialTerminal,TERSUS:TERSUS_PT.1181,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1182,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1183,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1184,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1185,Organization,EKO NUNARTO
+SpecialTerminal,TERSUS:TERSUS_PT.1186,Organization,WINARDI SUNOTO
+SpecialTerminal,TERSUS:TERSUS_PT.1188,Organization,ERIK
+SpecialTerminal,TERSUS:TERSUS_PT.1190,Organization,ELIA MASSA MANIK
+SpecialTerminal,TERSUS:TERSUS_PT.1191,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1192,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1193,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.1194,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.1195,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.1196,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.1197,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1198,Organization,DARWO
+SpecialTerminal,TERSUS:TERSUS_PT.1199,Organization,ARVIYAN ARIFIN
+SpecialTerminal,TERSUS:TERSUS_PT.1200,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1201,Organization,SOFYAN BASIR
+SpecialTerminal,TERSUS:TERSUS_PT.1202,Organization,BENNY WENDRY
+SpecialTerminal,TERSUS:TERSUS_PT.1203,Organization,IR.PENNY BESTARI
+SpecialTerminal,TERSUS:TERSUS_PT.1204,Organization,FERRY MINGGUS
+SpecialTerminal,TERSUS:TERSUS_PT.1206,Organization,IR.PENNY BESTARI
+SpecialTerminal,TERSUS:TERSUS_PT.1207,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.1208,Organization,DIDI HARSA
+SpecialTerminal,TERSUS:TERSUS_PT.1209,Organization,HARJO PRANOTO LIESWANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1210,Organization,KIM SUN
+SpecialTerminal,TERSUS:TERSUS_PT.1211,Organization,ADIL DARMADI
+SpecialTerminal,TERSUS:TERSUS_PT.1212,Organization,HERDY
+SpecialTerminal,TERSUS:TERSUS_PT.1213,Organization,ERLINA
+SpecialTerminal,TERSUS:TERSUS_PT.1214,Organization,KIM SAI
+SpecialTerminal,TERSUS:TERSUS_PT.1215,Organization,ERLINA
+SpecialTerminal,TERSUS:TERSUS_PT.1216,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1217,Organization,DIDI HARSA
+SpecialTerminal,TERSUS:TERSUS_PT.1218,Organization,FERRY MINGGUS
+SpecialTerminal,TERSUS:TERSUS_PT.1219,Organization,BUDIARTO KARIM
+SpecialTerminal,TERSUS:TERSUS_PT.1220,Organization,ERNAWATI
+SpecialTerminal,TERSUS:TERSUS_PT.1221,Organization,IR.PENNY BESTARI
+SpecialTerminal,TERSUS:TERSUS_PT.1222,Organization,"JL. K.L.YOS SUDARSO KM. 7,8 RT / RW : - KELURAHAN : TANJUNG MULIA, KOTA MEDAN"
+SpecialTerminal,TERSUS:TERSUS_PT.1223,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1224,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1225,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1226,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1227,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1228,Organization,SOFYAN BASIR
+SpecialTerminal,TERSUS:TERSUS_PT.1230,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.1231,Organization,TAY YAO NAN
+SpecialTerminal,TERSUS:TERSUS_PT.1232,Organization,FERRY MINGGUS
+SpecialTerminal,TERSUS:TERSUS_PT.1233,Organization,TONY WENAS
+SpecialTerminal,TERSUS:TERSUS_PT.1234,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1235,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1236,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1237,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1238,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1239,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1240,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1241,Organization,ERLINA
+SpecialTerminal,TERSUS:TERSUS_PT.1242,Organization,TAY YAO NAN
+SpecialTerminal,TERSUS:TERSUS_PT.1243,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1244,Organization,SUJONO HADI
+SpecialTerminal,TERSUS:TERSUS_PT.1246,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1247,Organization,FERRY MINGGUS
+SpecialTerminal,TERSUS:TERSUS_PT.1248,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1249,Organization,IR.JAJANG SUHERLAN
+SpecialTerminal,TERSUS:TERSUS_PT.1250,Organization,ERNAWATI
+SpecialTerminal,TERSUS:TERSUS_PT.1251,Organization,HIZKIA CAVENDI
+SpecialTerminal,TERSUS:TERSUS_PT.1252,Organization,ADIL DARMADI
+SpecialTerminal,TERSUS:TERSUS_PT.1253,Organization,BAMBANG DWI CAHYO
+SpecialTerminal,TERSUS:TERSUS_PT.1254,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1255,Organization,HENDRI SAKSTI
+SpecialTerminal,TERSUS:TERSUS_PT.1256,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1257,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1258,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1259,Organization,SYAMSUDIN IBRAHIM
+SpecialTerminal,TERSUS:TERSUS_PT.1261,Organization,SYAIFUL BAHRI
+SpecialTerminal,TERSUS:TERSUS_PT.1262,Organization,DAVID PRATAMA
+SpecialTerminal,TERSUS:TERSUS_PT.1263,Organization,SANDY SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1264,Organization,DAVID PRATAMA
+SpecialTerminal,TERSUS:TERSUS_PT.1265,Organization,BUDIYANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1266,Organization,BUDIYANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1267,Organization,NG ENG KIAT
+SpecialTerminal,TERSUS:TERSUS_PT.1268,Organization,DJUJUN DARUSSALAM
+SpecialTerminal,TERSUS:TERSUS_PT.1270,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1272,Organization,MUHAMMAD RIDHO
+SpecialTerminal,TERSUS:TERSUS_PT.1273,Organization,ZIKIF ALWI SUWANDY LIE
+SpecialTerminal,TERSUS:TERSUS_PT.1274,Organization,BUDIYANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1275,Organization,BUDIYANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1277,Organization,BENNY HUNGGARA WIJAYA
+SpecialTerminal,TERSUS:TERSUS_PT.1278,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1279,Organization,SUMARTO
+SpecialTerminal,TERSUS:TERSUS_PT.1280,Organization,DAVID PRATAMA
+SpecialTerminal,TERSUS:TERSUS_PT.1282,Organization,HENDRI SAKSTI
+SpecialTerminal,TERSUS:TERSUS_PT.1283,Organization,ELLIA MASSA MANIK
+SpecialTerminal,TERSUS:TERSUS_PT.1284,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1285,Organization,SYAMSUDIN IBRAHIM
+SpecialTerminal,TERSUS:TERSUS_PT.1286,Organization,SOEPARDI
+SpecialTerminal,TERSUS:TERSUS_PT.1288,Organization,NG ENG KIAT
+SpecialTerminal,TERSUS:TERSUS_PT.1291,Organization,RUSLIE
+SpecialTerminal,TERSUS:TERSUS_PT.1292,Organization,BUDIYANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1293,Organization,BALASUBRAMANIA KARTHIKEYAN
+SpecialTerminal,TERSUS:TERSUS_PT.1294,Organization,EDDY GUNAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1295,Organization,SUMARTO
+SpecialTerminal,TERSUS:TERSUS_PT.1296,Organization,HERIYANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1297,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1298,Organization,SUGIRAN
+SpecialTerminal,TERSUS:TERSUS_PT.1299,Organization,ASENO HALIM
+SpecialTerminal,TERSUS:TERSUS_PT.1300,Organization,IR.JOHANES WIDJONARKO M.SI
+SpecialTerminal,TERSUS:TERSUS_PT.1301,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1302,Organization,LINA SUWARLY
+SpecialTerminal,TERSUS:TERSUS_PT.1303,Organization,BAHARUDIN
+SpecialTerminal,TERSUS:TERSUS_PT.1304,Organization,MILAWARMA
+SpecialTerminal,TERSUS:TERSUS_PT.1305,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1306,Organization,EDI SUKMORO
+SpecialTerminal,TERSUS:TERSUS_PT.1307,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1308,Organization,MUSTHOFA
+SpecialTerminal,TERSUS:TERSUS_PT.1309,Organization,PAMUDJI RAHARDJO
+SpecialTerminal,TERSUS:TERSUS_PT.1310,Organization,HENDRI SAKSTI
+SpecialTerminal,TERSUS:TERSUS_PT.1311,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1312,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1313,Organization,BENNY WENDRY
+SpecialTerminal,TERSUS:TERSUS_PT.1314,Organization,"CAO,YUESHENG"
+SpecialTerminal,TERSUS:TERSUS_PT.1315,Organization,MILAWARMA
+SpecialTerminal,TERSUS:TERSUS_PT.1317,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1319,Organization,EDY JONHERI
+SpecialTerminal,TERSUS:TERSUS_PT.1320,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1321,Organization,YUSMAN NGUI
+SpecialTerminal,TERSUS:TERSUS_PT.1322,Organization,EFFENDY SURYONO
+SpecialTerminal,TERSUS:TERSUS_PT.1323,Organization,DEVAN ASTIKA
+SpecialTerminal,TERSUS:TERSUS_PT.1324,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1325,Organization,EFFENDY SURYONO
+SpecialTerminal,TERSUS:TERSUS_PT.1326,Organization,ARIFFUDIN NOOR
+SpecialTerminal,TERSUS:TERSUS_PT.1327,Organization,ARIFIN TASMAAN
+SpecialTerminal,TERSUS:TERSUS_PT.1328,Organization,TASKIN
+SpecialTerminal,TERSUS:TERSUS_PT.1329,Organization,IRWAN RUDYANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1330,Organization,EFFENDY SURYONO
+SpecialTerminal,TERSUS:TERSUS_PT.1331,Organization,DEVAN ASTIKA
+SpecialTerminal,TERSUS:TERSUS_PT.1332,Organization,ELIA MASSA MANIK
+SpecialTerminal,TERSUS:TERSUS_PT.1333,Organization,SOFYAN BASIR
+SpecialTerminal,TERSUS:TERSUS_PT.1334,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1335,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1336,Organization,MOCHTAR RIZA PAHLEVI
+SpecialTerminal,TERSUS:TERSUS_PT.1338,Organization,MOCHTAR RIZA PAHLEVI
+SpecialTerminal,TERSUS:TERSUS_PT.1340,Organization,SUKRISNO
+SpecialTerminal,TERSUS:TERSUS_PT.1341,Organization,KARIM SUHAIMI
+SpecialTerminal,TERSUS:TERSUS_PT.1342,Organization,KHIM NGIAN
+SpecialTerminal,TERSUS:TERSUS_PT.1343,Organization,KHOO AH HOCK
+SpecialTerminal,TERSUS:TERSUS_PT.1344,Organization,SANTONY
+SpecialTerminal,TERSUS:TERSUS_PT.1345,Organization,BAMBANG PURWANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1348,Organization,HARTONO
+SpecialTerminal,TERSUS:TERSUS_PT.1349,Organization,TRISNO CHANDRA
+SpecialTerminal,TERSUS:TERSUS_PT.1350,Organization,LEON GIRTON
+SpecialTerminal,TERSUS:TERSUS_PT.1352,Organization,BAMBANG IRAWAN GINTING
+SpecialTerminal,TERSUS:TERSUS_PT.1353,Organization,DJANI SUTEDJA
+SpecialTerminal,TERSUS:TERSUS_PT.1354,Organization,HARTONO ASENG
+SpecialTerminal,TERSUS:TERSUS_PT.1356,Organization,IWAN VALIANT JOESOEF
+SpecialTerminal,TERSUS:TERSUS_PT.1357,Organization,IR.ADI
+SpecialTerminal,TERSUS:TERSUS_PT.1358,Organization,MICHE LOUIS HENRI MARIE
+SpecialTerminal,TERSUS:TERSUS_PT.1359,Organization,NG.THIAM POH
+SpecialTerminal,TERSUS:TERSUS_PT.1361,Organization,TRISNO CHANDRA
+SpecialTerminal,TERSUS:TERSUS_PT.1362,Organization,FRANS RICHARD LEONARD
+SpecialTerminal,TERSUS:TERSUS_PT.1363,Organization,GO DARMADI
+SpecialTerminal,TERSUS:TERSUS_PT.1364,Organization,PETER LAMBERT CORNELIS VAN WESSEL
+SpecialTerminal,TERSUS:TERSUS_PT.1365,Organization,WIYANSAND NURDIN
+SpecialTerminal,TERSUS:TERSUS_PT.1366,Organization,ABDUL KARIM
+SpecialTerminal,TERSUS:TERSUS_PT.1367,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1368,Organization,MICHE LOUIS HENRI MARIE
+SpecialTerminal,TERSUS:TERSUS_PT.1369,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1370,Organization,KHOO AH HOCK
+SpecialTerminal,TERSUS:TERSUS_PT.1371,Organization,MICHE LOUIS HENRI MARIE
+SpecialTerminal,TERSUS:TERSUS_PT.1372,Organization,KALIM HALIM
+SpecialTerminal,TERSUS:TERSUS_PT.1373,Organization,HENDRY YULIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1376,Organization,YULIUS SANTOSA
+SpecialTerminal,TERSUS:TERSUS_PT.1377,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1378,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1379,Organization,FRANCISCUS WELIRANG
+SpecialTerminal,TERSUS:TERSUS_PT.1380,Organization,TONY AGUS MULYANTONO
+SpecialTerminal,TERSUS:TERSUS_PT.1381,Organization,GATOT SETYOWALUYO
+SpecialTerminal,TERSUS:TERSUS_PT.1384,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1385,Organization,JOHN HARRISON
+SpecialTerminal,TERSUS:TERSUS_PT.1387,Organization,SOPHAN SOPHIAN
+SpecialTerminal,TERSUS:TERSUS_PT.1388,Organization,MUARIP SANTOSO
+SpecialTerminal,TERSUS:TERSUS_PT.1391,Organization,H.MUH. YASMIN
+SpecialTerminal,TERSUS:TERSUS_PT.1392,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1393,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1395,Organization,JANNUS O HUTAPEA
+SpecialTerminal,TERSUS:TERSUS_PT.1396,Organization,JAKIS DJAKARIA
+SpecialTerminal,TERSUS:TERSUS_PT.1397,Organization,BUDI PRAKOSO SAROYO
+SpecialTerminal,TERSUS:TERSUS_PT.1399,Organization,HUNAWAN WIDJAYANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1400,Organization,AGUS HARTANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1401,Organization,JAKIS DJAKARIA
+SpecialTerminal,TERSUS:TERSUS_PT.1402,Organization,NASRUN MUHAMMAD PATADJAI
+SpecialTerminal,TERSUS:TERSUS_PT.1403,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1405,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1406,Organization,MULYONO PRAWIRO
+SpecialTerminal,TERSUS:TERSUS_PT.1407,Organization,H.MUH. YASMIN
+SpecialTerminal,TERSUS:TERSUS_PT.1408,Organization,ALWIN ARIFIN
+SpecialTerminal,TERSUS:TERSUS_PT.1409,Organization,H.MUH. YASMIN
+SpecialTerminal,TERSUS:TERSUS_PT.1410,Organization,MOH. KHOLID YUNIARTO
+SpecialTerminal,TERSUS:TERSUS_PT.1412,Organization,H.MUH. YASMIN
+SpecialTerminal,TERSUS:TERSUS_PT.1413,Organization,BILLY ASNANDAR
+SpecialTerminal,TERSUS:TERSUS_PT.1415,Organization,TAN ANTONIUS
+SpecialTerminal,TERSUS:TERSUS_PT.1416,Organization,THOMAS REMUS PRAWIRO
+SpecialTerminal,TERSUS:TERSUS_PT.1417,Organization,AHMAD UMAR LUBIS
+SpecialTerminal,TERSUS:TERSUS_PT.1418,Organization,BAMBANG SOENDJASWONO
+SpecialTerminal,TERSUS:TERSUS_PT.1419,Organization,YANCE GUNAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1421,Organization,TJINTERA JOHAN
+SpecialTerminal,TERSUS:TERSUS_PT.1422,Organization,IR.NUGROHO BASUKI
+SpecialTerminal,TERSUS:TERSUS_PT.1423,Organization,EDDY WILIAM KATUARI
+SpecialTerminal,TERSUS:TERSUS_PT.1424,Organization,HIROYA SATO
+SpecialTerminal,TERSUS:TERSUS_PT.1426,Organization,BUDIMAN SALEH
+SpecialTerminal,TERSUS:TERSUS_PT.1427,Organization,IWAN AGUNG FIRSTANTARA
+SpecialTerminal,TERSUS:TERSUS_PT.1428,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1429,Organization,IR.KAREN AGUSTIAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1430,Organization,ELIA MASSA MANIK
+SpecialTerminal,TERSUS:TERSUS_PT.1431,Organization,ELIA MASSA MANIK
+SpecialTerminal,TERSUS:TERSUS_PT.1432,Organization,IR.HIDAYAT NYAKMAN
+SpecialTerminal,TERSUS:TERSUS_PT.1433,Organization,MUSTHOFA
+SpecialTerminal,TERSUS:TERSUS_PT.1434,Organization,GUSTI NYOMAN GUNAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1435,Organization,"DR.IR.DWI SOETJIPTO,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.1436,Organization,HIROSHI KONDO
+SpecialTerminal,TERSUS:TERSUS_PT.1437,Organization,ARIEF ROESMANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1438,Organization,KADEK KARTANEGARA
+SpecialTerminal,TERSUS:TERSUS_PT.1439,Organization,HENDRI SAKSTI
+SpecialTerminal,TERSUS:TERSUS_PT.1440,Organization,BEN SANTOSO
+SpecialTerminal,TERSUS:TERSUS_PT.1441,Organization,ANTHONI SALIM
+SpecialTerminal,TERSUS:TERSUS_PT.1442,Organization,RACHMAN SALEH
+SpecialTerminal,TERSUS:TERSUS_PT.1443,Organization,MUCHAMMAD CHAFEIS
+SpecialTerminal,TERSUS:TERSUS_PT.1444,Organization,SUPARNI
+SpecialTerminal,TERSUS:TERSUS_PT.1445,Organization,EDWARD WIDJAYA
+SpecialTerminal,TERSUS:TERSUS_PT.1446,Organization,ANTONIUS TEJASUKMANA
+SpecialTerminal,TERSUS:TERSUS_PT.1447,Organization,HERU GUNAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1448,Organization,KRISS PRAMONO
+SpecialTerminal,TERSUS:TERSUS_PT.1449,Organization,ZUN MIYAZAKI
+SpecialTerminal,TERSUS:TERSUS_PT.1451,Organization,PETER TOTO HARJANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1452,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1453,Organization,DHARMA TJITRA WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.1454,Organization,ARUN KHANNA
+SpecialTerminal,TERSUS:TERSUS_PT.1455,Organization,KRISS PRAMONO
+SpecialTerminal,TERSUS:TERSUS_PT.1456,Organization,ERWIN CIPUTRA
+SpecialTerminal,TERSUS:TERSUS_PT.1457,Organization,ERWIN CIPUTRA
+SpecialTerminal,TERSUS:TERSUS_PT.1459,Organization,RONALD TANOPO
+SpecialTerminal,TERSUS:TERSUS_PT.1460,Organization,YUKIHIRO KAJIWARA
+SpecialTerminal,TERSUS:TERSUS_PT.1461,Organization,ZHANG MIGJING
+SpecialTerminal,TERSUS:TERSUS_PT.1462,Organization,KRISS PRAMONO
+SpecialTerminal,TERSUS:TERSUS_PT.1463,Organization,FAZWAR BUJANG
+SpecialTerminal,TERSUS:TERSUS_PT.1464,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1465,Organization,HESSA AFIGTHYVEN
+SpecialTerminal,TERSUS:TERSUS_PT.1466,Organization,KRISS PRAMONO
+SpecialTerminal,TERSUS:TERSUS_PT.1467,Organization,DOKTOR SAMAD BIN SOLBAI
+SpecialTerminal,TERSUS:TERSUS_PT.1468,Organization,SIMAN BAHAR
+SpecialTerminal,TERSUS:TERSUS_PT.1469,Organization,ANTONIUS CHANDRA
+SpecialTerminal,TERSUS:TERSUS_PT.1470,Organization,YUDI SETIAWAN LIN
+SpecialTerminal,TERSUS:TERSUS_PT.1471,Organization,IR.H.MUHAMMAD AHSIN SIDQI
+SpecialTerminal,TERSUS:TERSUS_PT.1472,Organization,KRISS PRAMONO
+SpecialTerminal,TERSUS:TERSUS_PT.1473,Organization,KAHAR
+SpecialTerminal,TERSUS:TERSUS_PT.1474,Organization,KRISS PRAMONO
+SpecialTerminal,TERSUS:TERSUS_PT.1475,Organization,FAZWAR BUJANG
+SpecialTerminal,TERSUS:TERSUS_PT.1476,Organization,WANDY WANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1477,Organization,TAN KONG THIAM
+SpecialTerminal,TERSUS:TERSUS_PT.1479,Organization,KRISS PRAMONO
+SpecialTerminal,TERSUS:TERSUS_PT.1480,Organization,LOKITA PRASETYA
+SpecialTerminal,TERSUS:TERSUS_PT.1481,Organization,SATOSHI ADACHI
+SpecialTerminal,TERSUS:TERSUS_PT.1482,Organization,HENDRI SAKSTI
+SpecialTerminal,TERSUS:TERSUS_PT.1485,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1486,Organization,ELIA MASSA MANIK
+SpecialTerminal,TERSUS:TERSUS_PT.1487,Organization,"GAUTAMA HARTARTO,MA,"
+SpecialTerminal,TERSUS:TERSUS_PT.1488,Organization,RUSLI GUNAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1489,Organization,KRISS PRAMONO
+SpecialTerminal,TERSUS:TERSUS_PT.1490,Organization,AHMAD YUSUF
+SpecialTerminal,TERSUS:TERSUS_PT.1491,Organization,HADI FERNANDES
+SpecialTerminal,TERSUS:TERSUS_PT.1492,Organization,DIANA LUMAKSO
+SpecialTerminal,TERSUS:TERSUS_PT.1493,Organization,RILENDI
+SpecialTerminal,TERSUS:TERSUS_PT.1494,Organization,RACHMAN SALEH
+SpecialTerminal,TERSUS:TERSUS_PT.1495,Organization,RUSLI GUNAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1496,Organization,ANDREW DONALD NORTH
+SpecialTerminal,TERSUS:TERSUS_PT.1497,Organization,ZAINAL ABIDINSYAH SIREGAR
+SpecialTerminal,TERSUS:TERSUS_PT.1498,Organization,ANG ANTON ASMADI
+SpecialTerminal,TERSUS:TERSUS_PT.1499,Organization,YATI SUFIATI
+SpecialTerminal,TERSUS:TERSUS_PT.1500,Organization,AMIN PARDOMUAN NAPITUPULU
+SpecialTerminal,TERSUS:TERSUS_PT.1501,Organization,YANI ALIFEN
+SpecialTerminal,TERSUS:TERSUS_PT.1504,Organization,SUBHAN
+SpecialTerminal,TERSUS:TERSUS_PT.1505,Organization,LUQMAN ABDURROHMAN
+SpecialTerminal,TERSUS:TERSUS_PT.1507,Organization,GHANDI SRIWIDODO
+SpecialTerminal,TERSUS:TERSUS_PT.1508,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1509,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1510,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1511,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1512,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1513,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1516,Organization,SURJA
+SpecialTerminal,TERSUS:TERSUS_PT.1517,Organization,HARYANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1522,Organization,JO DAUD DHARSONO
+SpecialTerminal,TERSUS:TERSUS_PT.1523,Organization,EDDY WONGSO
+SpecialTerminal,TERSUS:TERSUS_PT.1525,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1528,Organization,THE IU SIA
+SpecialTerminal,TERSUS:TERSUS_PT.1529,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1531,Organization,RUDY TAN SIAU KHIE
+SpecialTerminal,TERSUS:TERSUS_PT.1532,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1533,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1534,Organization,ANAK AGUNG GEDE OKA
+SpecialTerminal,TERSUS:TERSUS_PT.1535,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1536,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1537,Organization,CHARISTIAN KARTAWIJAYA
+SpecialTerminal,TERSUS:TERSUS_PT.1538,Organization,INDRADI KUSUMA
+SpecialTerminal,TERSUS:TERSUS_PT.1539,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1541,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1542,Organization,ERIK
+SpecialTerminal,TERSUS:TERSUS_PT.1544,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1545,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1546,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.1548,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1549,Organization,EAMON JOHN GINLEY
+SpecialTerminal,TERSUS:TERSUS_PT.1550,Organization,ARIFIN.JR
+SpecialTerminal,TERSUS:TERSUS_PT.1551,Organization,SUI PENG
+SpecialTerminal,TERSUS:TERSUS_PT.1553,Organization,EAMON JOHN GINLEY
+SpecialTerminal,TERSUS:TERSUS_PT.1554,Organization,RUDI KURNIAWAN LOGAM
+SpecialTerminal,TERSUS:TERSUS_PT.1555,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1556,Organization,CHARISTIAN KARTAWIJAYA
+SpecialTerminal,TERSUS:TERSUS_PT.1559,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1560,Organization,HAMZAH TAWIL
+SpecialTerminal,TERSUS:TERSUS_PT.1561,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1562,Organization,ERIK
+SpecialTerminal,TERSUS:TERSUS_PT.1563,Organization,"DR.IR.DWI SOETJIPTO,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.1564,Organization,SUHARYONO
+SpecialTerminal,TERSUS:TERSUS_PT.1565,Organization,ROBERT SEUNG
+SpecialTerminal,TERSUS:TERSUS_PT.1566,Organization,ROCKY WIDJAYA
+SpecialTerminal,TERSUS:TERSUS_PT.1567,Organization,ABDUL HALIM
+SpecialTerminal,TERSUS:TERSUS_PT.1568,Organization,HANS WIDJAJANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1569,Organization,ALFIAN ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.1570,Organization,YEK NAI TUNG
+SpecialTerminal,TERSUS:TERSUS_PT.1571,Organization,EUNG KYO HAN
+SpecialTerminal,TERSUS:TERSUS_PT.1572,Organization,ROBERT SEUNG
+SpecialTerminal,TERSUS:TERSUS_PT.1573,Organization,USMAN YUSUF
+SpecialTerminal,TERSUS:TERSUS_PT.1574,Organization,ALFIAN ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.1575,Organization,ALFIAN ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.1576,Organization,SEPTERVIANUS FANKLIN
+SpecialTerminal,TERSUS:TERSUS_PT.1577,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1578,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1579,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1580,Organization,H.BACHTIAR
+SpecialTerminal,TERSUS:TERSUS_PT.1581,Organization,KEVIN BERNADUS
+SpecialTerminal,TERSUS:TERSUS_PT.1582,Organization,TJIOE MEGAWATI
+SpecialTerminal,TERSUS:TERSUS_PT.1583,Organization,MALVIS LAYS
+SpecialTerminal,TERSUS:TERSUS_PT.1584,Organization,EDY PRAMUDJA
+SpecialTerminal,TERSUS:TERSUS_PT.1585,Organization,HENDRI SAKSTI
+SpecialTerminal,TERSUS:TERSUS_PT.1586,Organization,SUTOMO
+SpecialTerminal,TERSUS:TERSUS_PT.1587,Organization,SURJA
+SpecialTerminal,TERSUS:TERSUS_PT.1590,Organization,SIMAN BAHAR
+SpecialTerminal,TERSUS:TERSUS_PT.1591,Organization,ROBY ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.1592,Organization,SIMAN BAHAR
+SpecialTerminal,TERSUS:TERSUS_PT.1593,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1594,Organization,HENDRI SAKSTI
+SpecialTerminal,TERSUS:TERSUS_PT.1595,Organization,HENDRA
+SpecialTerminal,TERSUS:TERSUS_PT.1596,Organization,ALVIAN RIVAI
+SpecialTerminal,TERSUS:TERSUS_PT.1597,Organization,THAMRIN SIMANJUNTAK
+SpecialTerminal,TERSUS:TERSUS_PT.1598,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1599,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.1600,Organization,ACHMAD HADI FAUZAN
+SpecialTerminal,TERSUS:TERSUS_PT.1601,Organization,DRA.H.SITI DJAMILAH
+SpecialTerminal,TERSUS:TERSUS_PT.1602,Organization,BUDIMAN SUSANDI
+SpecialTerminal,TERSUS:TERSUS_PT.1603,Organization,BELLY DJALIEL
+SpecialTerminal,TERSUS:TERSUS_PT.1604,Organization,ALIM RUSLI
+SpecialTerminal,TERSUS:TERSUS_PT.1605,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1606,Organization,SUHANDI LEDONG
+SpecialTerminal,TERSUS:TERSUS_PT.1607,Organization,CHIN SIK CHEON
+SpecialTerminal,TERSUS:TERSUS_PT.1609,Organization,SOEHERMAN TADJUDDIN
+SpecialTerminal,TERSUS:TERSUS_PT.1610,Organization,SABAR HUTAPEA
+SpecialTerminal,TERSUS:TERSUS_PT.1611,Organization,WAHYU EFFENDI
+SpecialTerminal,TERSUS:TERSUS_PT.1612,Organization,"DRS.SARDJONO SOEMARDJO,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.1613,Organization,ZAKI AMIR
+SpecialTerminal,TERSUS:TERSUS_PT.1614,Organization,BURHANUDIN LESTIM
+SpecialTerminal,TERSUS:TERSUS_PT.1615,Organization,HAJI ABIDIN
+SpecialTerminal,TERSUS:TERSUS_PT.1616,Organization,HAJI ABIDIN
+SpecialTerminal,TERSUS:TERSUS_PT.1617,Organization,BUDIMAN SUSANDI
+SpecialTerminal,TERSUS:TERSUS_PT.1618,Organization,BUDIMAN SUSANDI
+SpecialTerminal,TERSUS:TERSUS_PT.1619,Organization,BUDIMAN SUSANDI
+SpecialTerminal,TERSUS:TERSUS_PT.1620,Organization,FAHRIAN NOOR
+SpecialTerminal,TERSUS:TERSUS_PT.1621,Organization,KEMAL DJAMIL SIREGAR
+SpecialTerminal,TERSUS:TERSUS_PT.1622,Organization,RETNAWAN WIDIHANTORO
+SpecialTerminal,TERSUS:TERSUS_PT.1623,Organization,FRANCISCUS WELIRANG
+SpecialTerminal,TERSUS:TERSUS_PT.1624,Organization,TJIPTA PURWITA
+SpecialTerminal,TERSUS:TERSUS_PT.1625,Organization,ANDREAS WINATA
+SpecialTerminal,TERSUS:TERSUS_PT.1626,Organization,TAZRAN TARMIZI
+SpecialTerminal,TERSUS:TERSUS_PT.1627,Organization,ADE SETIAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1628,Organization,PONCO AGUNG WIBISONO
+SpecialTerminal,TERSUS:TERSUS_PT.1630,Organization,IR.SAFWANI
+SpecialTerminal,TERSUS:TERSUS_PT.1631,Organization,HERMAN CHANDRA
+SpecialTerminal,TERSUS:TERSUS_PT.1632,Organization,JIMMY ANDREAS
+SpecialTerminal,TERSUS:TERSUS_PT.1633,Organization,HERMAN CHANDRA
+SpecialTerminal,TERSUS:TERSUS_PT.1634,Organization,LENNY WALLHENI
+SpecialTerminal,TERSUS:TERSUS_PT.1635,Organization,PRACOYO IMAM PAMBUDI
+SpecialTerminal,TERSUS:TERSUS_PT.1636,Organization,NICKE WIDYAWATI
+SpecialTerminal,TERSUS:TERSUS_PT.1637,Organization,HENDRI SAKSTI
+SpecialTerminal,TERSUS:TERSUS_PT.1638,Organization,PONCO AGUNG WIBISONO
+SpecialTerminal,TERSUS:TERSUS_PT.1639,Organization,MUHAMMAD ALIANSYAH
+SpecialTerminal,TERSUS:TERSUS_PT.1641,Organization,IR.DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1642,Organization,MOHD HAMDI
+SpecialTerminal,TERSUS:TERSUS_PT.1643,Organization,OLIVIER FRANCOIS MARIE QUENTIN HAMY
+SpecialTerminal,TERSUS:TERSUS_PT.1644,Organization,FRISO ADINATA
+SpecialTerminal,TERSUS:TERSUS_PT.1645,Organization,HAJI ABIDIN
+SpecialTerminal,TERSUS:TERSUS_PT.1646,Organization,SUKENDY JOHAN
+SpecialTerminal,TERSUS:TERSUS_PT.1647,Organization,JIMMY ANDREAS
+SpecialTerminal,TERSUS:TERSUS_PT.1648,Organization,JIMMY ANDREAS
+SpecialTerminal,TERSUS:TERSUS_PT.1649,Organization,POHAN BUDIMAN
+SpecialTerminal,TERSUS:TERSUS_PT.1650,Organization,TRENGGONO NUGROHO
+SpecialTerminal,TERSUS:TERSUS_PT.1651,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1652,Organization,TIO EFFENDY TIOS
+SpecialTerminal,TERSUS:TERSUS_PT.1653,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1654,Organization,HENRY SOETIO
+SpecialTerminal,TERSUS:TERSUS_PT.1655,Organization,FERIWAN SINATRA
+SpecialTerminal,TERSUS:TERSUS_PT.1657,Organization,FUGANTO WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.1659,Organization,MOHAMMAD REZA ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.1660,Organization,J.RACHMAT TIMOTIUS
+SpecialTerminal,TERSUS:TERSUS_PT.1661,Organization,MOHAMMAD REZA ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.1663,Organization,CHUA LAI SENG
+SpecialTerminal,TERSUS:TERSUS_PT.1664,Organization,H.M.SUYANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1665,Organization,SUWANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1666,Organization,HERMANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1668,Organization,HARTOYO
+SpecialTerminal,TERSUS:TERSUS_PT.1669,Organization,HERMANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1670,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1671,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1673,Organization,SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1674,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1675,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1676,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1677,Organization,TITIEN LUCIANE ARINI
+SpecialTerminal,TERSUS:TERSUS_PT.1679,Organization,HERMANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1680,Organization,NURHAIDAH
+SpecialTerminal,TERSUS:TERSUS_PT.1682,Organization,AJIS CHANDRA
+SpecialTerminal,TERSUS:TERSUS_PT.1685,Organization,HIMAWAN PRASODJO
+SpecialTerminal,TERSUS:TERSUS_PT.1687,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1689,Organization,DATO' DOKTOR LOW TUCK WONG
+SpecialTerminal,TERSUS:TERSUS_PT.1690,Organization,CHUA LAI SENG
+SpecialTerminal,TERSUS:TERSUS_PT.1692,Organization,H.BUSTANI JUHRI
+SpecialTerminal,TERSUS:TERSUS_PT.1693,Organization,SUWANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1694,Organization,SUWANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1695,Organization,H.BUSTANI JUHRI
+SpecialTerminal,TERSUS:TERSUS_PT.1697,Organization,FUGANTO WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.1698,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1699,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1700,Organization,SUWANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1702,Organization,H.BUSTANI JUHRI
+SpecialTerminal,TERSUS:TERSUS_PT.1705,Organization,ROBERT MICHAEL JONES
+SpecialTerminal,TERSUS:TERSUS_PT.1706,Organization,IR.KAREN AGUSTIAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1709,Organization,"ENDRI ERAWAN ST,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.1711,Organization,FUGANTO WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.1713,Organization,"ENDRI ERAWAN ST,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.1714,Organization,ISMAIL
+SpecialTerminal,TERSUS:TERSUS_PT.1715,Organization,IR.PRADAKSO HADIWIDJOJO
+SpecialTerminal,TERSUS:TERSUS_PT.1716,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1717,Organization,BILL TRIANDONO KUNDIMANG
+SpecialTerminal,TERSUS:TERSUS_PT.1718,Organization,"ENDRI ERAWAN ST,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.1720,Organization,ANTONY SURIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1721,Organization,PELABUHAN SAMARINDA
+SpecialTerminal,TERSUS:TERSUS_PT.1722,Organization,"ENDRI ERAWAN ST,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.1723,Organization,"ENDRI ERAWAN ST,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.1725,Organization,YAPTO ROY NIRWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1726,Organization,HENDARTO
+SpecialTerminal,TERSUS:TERSUS_PT.1728,Organization,ABHIRAM SINGH YADAV
+SpecialTerminal,TERSUS:TERSUS_PT.1729,Organization,"ENDRI ERAWAN ST,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.1730,Organization,WILLY SURYA
+SpecialTerminal,TERSUS:TERSUS_PT.1732,Organization,FUGANTO WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.1733,Organization,FUGANTO WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.1734,Organization,FUGANTO WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.1736,Organization,FUGANTO WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.1737,Organization,BAMBANG NINDIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1738,Organization,"ENDRI ERAWAN ST,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.1741,Organization,MUHAMAD SAID AMIN
+SpecialTerminal,TERSUS:TERSUS_PT.1742,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1743,Organization,LINAU KURNIAHU
+SpecialTerminal,TERSUS:TERSUS_PT.1744,Organization,EDDY TANAIR
+SpecialTerminal,TERSUS:TERSUS_PT.1746,Organization,"ENDRI ERAWAN ST,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.1747,Organization,BACHTIAR
+SpecialTerminal,TERSUS:TERSUS_PT.1750,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1751,Organization,DATO' DOKTOR LOW TUCK KWONG
+SpecialTerminal,TERSUS:TERSUS_PT.1752,Organization,"ENDRI ERAWAN ST,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.1753,Organization,HATTA NORDJALI
+SpecialTerminal,TERSUS:TERSUS_PT.1754,Organization,SINGGIH ATMADI
+SpecialTerminal,TERSUS:TERSUS_PT.1756,Organization,HOENARDY BOENTARIO
+SpecialTerminal,TERSUS:TERSUS_PT.1757,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1758,Organization,SAYED JAFAR ALIDRUS
+SpecialTerminal,TERSUS:TERSUS_PT.1759,Organization,HARTOYO
+SpecialTerminal,TERSUS:TERSUS_PT.1760,Organization,JENDRA PRADIPTA TOPANI
+SpecialTerminal,TERSUS:TERSUS_PT.1761,Organization,HERMANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1762,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1763,Organization,HIMAWAN PRASODJO
+SpecialTerminal,TERSUS:TERSUS_PT.1764,Organization,ANTONIUS HANIFAN KOMALA
+SpecialTerminal,TERSUS:TERSUS_PT.1765,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1766,Organization,HERMANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1769,Organization,AMATDIN TAMIN
+SpecialTerminal,TERSUS:TERSUS_PT.1772,Organization,DANIEL EUGENE
+SpecialTerminal,TERSUS:TERSUS_PT.1773,Organization,WINOTO KARTONO THEN
+SpecialTerminal,TERSUS:TERSUS_PT.1774,Organization,ARTHUR MANGARATUA EBENHAEZER SIMATUPANG
+SpecialTerminal,TERSUS:TERSUS_PT.1775,Organization,ARGO HANDAYANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1776,Organization,DATO' DOKTOR LOW TUCK KWONG
+SpecialTerminal,TERSUS:TERSUS_PT.1778,Organization,IR.PINTARSO ADIJANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1779,Organization,FUGANTO WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.1781,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1782,Organization,GINARSA TANDINEGARA
+SpecialTerminal,TERSUS:TERSUS_PT.1783,Organization,"ENDRI ERAWAN ST,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.1784,Organization,MOHAMMAD REZA ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.1785,Organization,DATO' DOKTOR LOW TUCK KWONG
+SpecialTerminal,TERSUS:TERSUS_PT.1787,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1788,Organization,HARTOYO
+SpecialTerminal,TERSUS:TERSUS_PT.1789,Organization,WILLIAM LESMANA
+SpecialTerminal,TERSUS:TERSUS_PT.1790,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1791,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1792,Organization,BILL TRIANDONO KUNDIMANG
+SpecialTerminal,TERSUS:TERSUS_PT.1794,Organization,LAKSONO POERANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1795,Organization,MUSLIANSYAH
+SpecialTerminal,TERSUS:TERSUS_PT.1796,Organization,DEV SINDHU
+SpecialTerminal,TERSUS:TERSUS_PT.1797,Organization,H.BUSTANI JUHRI
+SpecialTerminal,TERSUS:TERSUS_PT.1798,Organization,CHUA LAI SENG
+SpecialTerminal,TERSUS:TERSUS_PT.1799,Organization,JULIANUS TARIGAN
+SpecialTerminal,TERSUS:TERSUS_PT.1801,Organization,ADRIANUS SECIAWANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1802,Organization,FUGANTO WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.1803,Organization,THARIQ MAHMUD
+SpecialTerminal,TERSUS:TERSUS_PT.1805,Organization,HARTOYO
+SpecialTerminal,TERSUS:TERSUS_PT.1807,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1808,Organization,FUGANTO WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.1811,Organization,"ENDRI ERAWAN ST,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.1812,Organization,BADARUDIN
+SpecialTerminal,TERSUS:TERSUS_PT.1814,Organization,BOEDI SANTOSO
+SpecialTerminal,TERSUS:TERSUS_PT.1815,Organization,HENDRI SAKSTI
+SpecialTerminal,TERSUS:TERSUS_PT.1817,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1818,Organization,TAUFIK SURYA DARMA
+SpecialTerminal,TERSUS:TERSUS_PT.1820,Organization,HARTOYO
+SpecialTerminal,TERSUS:TERSUS_PT.1821,Organization,HIMAWAN NURYAHYA
+SpecialTerminal,TERSUS:TERSUS_PT.1822,Organization,HERAWATY
+SpecialTerminal,TERSUS:TERSUS_PT.1823,Organization,WONG JOHN JUADI
+SpecialTerminal,TERSUS:TERSUS_PT.1825,Organization,GARY CAHYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1826,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1827,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1828,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1829,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1830,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1831,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1832,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1833,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1834,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1835,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1836,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1837,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1838,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1840,Organization,"ENDRI ERAWAN ST,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.1841,Organization,ABDUL GAFUR
+SpecialTerminal,TERSUS:TERSUS_PT.1843,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.1844,Organization,DEV SINDHU
+SpecialTerminal,TERSUS:TERSUS_PT.1845,Organization,NUR PAMUDJI
+SpecialTerminal,TERSUS:TERSUS_PT.1846,Organization,GATOT SUBIYANTORO
+SpecialTerminal,TERSUS:TERSUS_PT.1847,Organization,MOHAMMAD REZA ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.1851,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1852,Organization,ABHIRAM SINGH YADAV
+SpecialTerminal,TERSUS:TERSUS_PT.1853,Organization,ABHIRAM SINGH YADAV
+SpecialTerminal,TERSUS:TERSUS_PT.1854,Organization,YANSEN ADIWINATA
+SpecialTerminal,TERSUS:TERSUS_PT.1855,Organization,HIMAWAN PRASODJO
+SpecialTerminal,TERSUS:TERSUS_PT.1856,Organization,NICO SUTANTO TAN
+SpecialTerminal,TERSUS:TERSUS_PT.1858,Organization,HARTOYO
+SpecialTerminal,TERSUS:TERSUS_PT.1859,Organization,JULIA WINDASARI
+SpecialTerminal,TERSUS:TERSUS_PT.1860,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1861,Organization,JULIA WINDASARI
+SpecialTerminal,TERSUS:TERSUS_PT.1862,Organization,YANSEN ADIWINATA
+SpecialTerminal,TERSUS:TERSUS_PT.1863,Organization,DR.IR.DWI SOETJIPTO.MM
+SpecialTerminal,TERSUS:TERSUS_PT.1864,Organization,MEGAHWATI WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.1865,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1866,Organization,JOHANSYAH ANTON BUDIMAN
+SpecialTerminal,TERSUS:TERSUS_PT.1868,Organization,HIMAWAN PRASODJO
+SpecialTerminal,TERSUS:TERSUS_PT.1869,Organization,HARTOYO
+SpecialTerminal,TERSUS:TERSUS_PT.1870,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1871,Organization,"ENDRI ERAWAN ST,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.1872,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1873,Organization,SURYA HADI
+SpecialTerminal,TERSUS:TERSUS_PT.1874,Organization,MOHAMMAD REZA ZULKARNAEN
+SpecialTerminal,TERSUS:TERSUS_PT.1876,Organization,HARTOYO
+SpecialTerminal,TERSUS:TERSUS_PT.1878,Organization,LAWRENCE BAKRI
+SpecialTerminal,TERSUS:TERSUS_PT.1880,Organization,TERRENCE LUKE BULMER
+SpecialTerminal,TERSUS:TERSUS_PT.1881,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1882,Organization,RACHMAT SOBARI HAMAMI
+SpecialTerminal,TERSUS:TERSUS_PT.1884,Organization,HARTOYO
+SpecialTerminal,TERSUS:TERSUS_PT.1885,Organization,"ENDRI ERAWAN ST,MM"
+SpecialTerminal,TERSUS:TERSUS_PT.1887,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1888,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1890,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1891,Organization,BILL TRIANDONO KUNDIMANG
+SpecialTerminal,TERSUS:TERSUS_PT.1892,Organization,JAINUDIN
+SpecialTerminal,TERSUS:TERSUS_PT.1893,Organization,DEDI ERIADY
+SpecialTerminal,TERSUS:TERSUS_PT.1894,Organization,SLAMET HARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1896,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1897,Organization,ELISABETH MINCE THIE
+SpecialTerminal,TERSUS:TERSUS_PT.1898,Organization,KIRANA WIDJAJA
+SpecialTerminal,TERSUS:TERSUS_PT.1899,Organization,SUGIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1900,Organization,AMOS DONALD GO
+SpecialTerminal,TERSUS:TERSUS_PT.1901,Organization,ELIA MASSA MANIK
+SpecialTerminal,TERSUS:TERSUS_PT.1902,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1904,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1918,Organization,FAUZIA AMIR LAHAMADE
+SpecialTerminal,TERSUS:TERSUS_PT.1905,Organization,HARI SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1906,Organization,GUNAWAN SANTOSO
+SpecialTerminal,TERSUS:TERSUS_PT.1907,Organization,HENDRY YULIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1908,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1909,Organization,MUDDAI MADANG
+SpecialTerminal,TERSUS:TERSUS_PT.1910,Organization,HARTONO TJANDRASON
+SpecialTerminal,TERSUS:TERSUS_PT.1911,Organization,SANI
+SpecialTerminal,TERSUS:TERSUS_PT.1912,Organization,SYAFRUDDIN
+SpecialTerminal,TERSUS:TERSUS_PT.1913,Organization,STEFANUS NAJOAN SH
+SpecialTerminal,TERSUS:TERSUS_PT.1915,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1917,Organization,TJHAI WITJHUN
+SpecialTerminal,TERSUS:TERSUS_PT.1919,Organization,BENNY DJUARSA
+SpecialTerminal,TERSUS:TERSUS_PT.1920,Organization,RENO PRATAMA MUHARRAM JUNIZWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1921,Organization,EDY WIDARTO
+SpecialTerminal,TERSUS:TERSUS_PT.1922,Organization,ARMAN-SUGIANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1923,Organization,SIMEON SETYABUDI
+SpecialTerminal,TERSUS:TERSUS_PT.1924,Organization,ELIA MASSA MANIK
+SpecialTerminal,TERSUS:TERSUS_PT.1926,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1927,Organization,IWAN AGUNG FIRSTANTARA
+SpecialTerminal,TERSUS:TERSUS_PT.1928,Organization,ELIA MASSA MANIK
+SpecialTerminal,TERSUS:TERSUS_PT.1930,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1932,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1933,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1935,Organization,HARI SUSANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1936,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1940,Organization,HARTONO SE.MM
+SpecialTerminal,TERSUS:TERSUS_PT.1942,Organization,NELKO
+SpecialTerminal,TERSUS:TERSUS_PT.1943,Organization,˗
+SpecialTerminal,TERSUS:TERSUS_PT.1945,Organization,RACHMAN SANUSI
+SpecialTerminal,TERSUS:TERSUS_PT.1946,Organization,SEBASTIAN MOENANDAR
+SpecialTerminal,TERSUS:TERSUS_PT.1947,Organization,H.SAFRI AMENANTO
+SpecialTerminal,TERSUS:TERSUS_PT.1948,Organization,SANTARA TJAUFIK
+SpecialTerminal,TERSUS:TERSUS_PT.1949,Organization,JOHANES ISPURNAWAN
+SpecialTerminal,TERSUS:TERSUS_PT.1950,Organization,SUPARNI
+SpecialTerminal,TERSUS:TERSUS_PT.1951,Organization,AMIEN SUNARYADI
+SpecialTerminal,TERSUS:TERSUS_PT.1952,Organization,TIONG ING PING
+SpecialTerminal,TERSUS:TERSUS_PT.1954,Organization,DWI SOETJIPTO
+SpecialTerminal,TERSUS:TERSUS_PT.1955,Organization,ARI PRABOWO ARIOTEDJO

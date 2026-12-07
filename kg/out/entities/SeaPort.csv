@@ -1,0 +1,633 @@
+kg_key,name,code,hierarchy,status,operator,lon,lat,net_term_id,in_network
+SEA:LKO,Labuan Amuk/Tanahampo,LKO,Collector,Active,PT. Pelindo III (Persero) Benoa,115.51898193,-8.50830078,SEA_0001,True
+SEA:KSO,Kalbut,KSO,Collector,Active,,114.01300049,-7.62469482,SEA_0002,True
+SEA:BRS,Barus,BRS,Local Feeder,Active,,98.39821795,2.0063702,,
+SEA:ONN,Oswald Siahaan/Labuhan Angin,ONN,Regional Feeder,Active,PT. Pelindo I (Persero) Sibolga,98.73339844,1.75262451,,
+SEA:TBR,Teluk Bayur,TBR,Main,Active,PT. Pelindo II (Persero) Teluk Bayur,100.37121582,-0.99719238,SEA_0003,True
+SEA:MPG,Muara Padang,MPG,Regional Feeder,Active,,100.3527832,-0.96569824,,
+SEA:KUA,Kuala Langsa,KUA,Collector,Active,PT. Pelindo I (Persero) Lhokseumawe,98.01843262,4.5223999,SEA_0004,True
+SEA:ABS,Air Bangis,ABS,Local Feeder,Active,PT. Pelindo II (Persero) Teluk Bayur,99.38018799,0.19921875,,
+SEA:KME,Kuala Mendahara,KME,Regional Feeder,Active,,103.67224121,-0.95458984,,
+SEA:NIJ,Nipah Panjang,NIJ,Regional Feeder,Active,,104.19281006,-1.08709717,,
+SEA:MSK,Muara Sabak,MSK,Collector,Active,,103.84399414,-1.12158203,SEA_0005,True
+SEA:PRN,Panarukan,PRN,Regional Feeder,Active,PT. Pelindo III (Persero) Tanjung Tembaga,113.92303467,-7.68988037,,
+SEA:CON,Carocok Painan,CON,Collector,Active,PT. Pelindo II (Persero) Teluk Bayur,100.56640625,-1.36627197,SEA_0006,True
+SEA:CLG,Calang,CLG,Collector,Active,,95.58319092,4.64263916,SEA_0007,True
+SEA:MEQ,Meulaboh,MEQ,Collector,Active,PT. Pelindo I (Persero) Meulaboh,96.13183594,4.12719727,SEA_0008,True
+SEA:KAG,Kota Agung,KAG,Collector,Active,,104.62023926,-5.49938965,SEA_0009,True
+SEA:RGT,Rengat/Kuala Cinaku,RGT,Regional Feeder,Active,PT. Pelindo I (Persero) Pekanbaru,102.68859863,-0.47247314,,
+SEA:SPA,Selat Panjang,SPA,Collector,Active,,102.71618652,1.01580811,,
+SEA:PCI,Pacitan,PCI,Collector,Active,,111.07438586,-8.22635464,SEA_0011,True
+SEA:TMP,Tarempa,TMP,Collector,Active,,106.21759033,3.21759033,SEA_0012,True
+SEA:SNL,Singkil,SNL,Collector,Active,,97.81262207,2.26843262,SEA_0013,True
+SEA:BYK,P. Banyak,BYK,Local Feeder,Active,,97.40759277,2.29541016,,
+SEA:SBG,Sabang,SBG,Main,Active,PT. Pelindo I (Persero) Sabang,95.31799316,5.8895874,SEA_0014,True
+SEA:TSH,Tanjung Balai Asahan,TSH,Collector,Active,PT. Pelindo I (Persero) Tanjung Balai Asahan,99.80841065,2.96759033,SEA_0015,True
+SEA:BKS,Pulau Baai,BKS,Main,Active,PT. Pelindo II (Persero) Bengkulu,102.30578613,-3.90789795,SEA_0016,True
+SEA:KTK,Kuala Tungkal,KTK,Regional Feeder,Active,,103.45959473,-0.81329346,,
+SEA:BTM,Batu Ampar/Batam,BTM,Main,Active,Badan Otorita Batam,103.9998169,1.16461182,SEA_0017,True
+SEA:SUB,Tanjung Perak,SUB,Main,Active,PT. Pelindo III (Persero) Tanjung Perak,112.72601318,-7.19769287,SEA_0018,True
+SEA:STA,Selat Lampa,STA,Collector,Active,,108.1320431,3.66240402,SEA_0019,True
+SEA:MAN,Manggar,MAN,Local Feeder,Active,,108.29022217,-2.84820557,,
+SEA:MUO,Muntok,MUO,Regional Feeder,Active,,105.17919922,-2.07580566,,
+SEA:MSB,Muara Siberut,MSB,Regional Feeder,Active,,99.21502686,-1.5980835,,
+SEA:SIK,Sikakap,SIK,Collector,Active,,100.21502686,-2.7769165,SEA_0020,True
+SEA:TPT,Tua Pejat,TPT,Regional Feeder,Active,,99.59259033,-2.03027344,,
+SEA:SKB,Muara Sikabaluan,SKB,Local Feeder,Active,,99.00140381,-1.11657715,,
+SEA:APU,Pasapuat,APU,Local Feeder,Active,,100.03601074,-2.53979492,,
+SEA:TBL,Toboali,TBL,Local Feeder,Active,,106.73919678,-3.00537109,,
+SEA:BNQ,Brondong,BNQ,Regional Feeder,Active,,112.26843262,-6.87811279,,
+SEA:SBE,Sei Berombang,SBE,Regional Feeder,Active,,100.12121582,2.61499023,,
+SEA:SEL,Tanjung Sarang Elang,SEL,Regional Feeder,Active,,100.16503906,2.50140381,,
+SEA:TJQ,Tanjung Pandan,TJQ,Collector,Active,PT. Pelindo II (Persero) Tanjung Pandan,107.63299561,-2.74389648,SEA_0021,True
+SEA:BUT,Tanjung Buton,BUT,Collector,Active,,102.2510376,0.96801758,SEA_0022,True
+SEA:SLG,Sibolga,SLG,Collector,Active,PT. Pelindo I (Persero) Sibolga,98.78643799,1.72802734,SEA_0023,True
+SEA:SNG,Sinabang,SNG,Regional Feeder,Active,,96.3826294,2.4786377,,
+SEA:TJP,Tanjung Pakis,TJP,Collector,Active,,112.41198731,-6.86419678,SEA_0024,True
+SEA:SBD,Sibadeh,SBD,Local Feeder,Active,,95.52062988,2.89318848,,
+SEA:BLW,Belawan,BLW,Main,Active,PT. Pelindo I (Persero) Belawan,98.71539307,3.78424072,SEA_0025,True
+SEA:GNS,Gunung Sitoli,GNS,Collector,Active,PT. Pelindo I (Persero) Gunung Sitoli,97.60980225,1.30560303,SEA_0026,True
+SEA:SRU,Sirombu,SRU,Regional Feeder,Active,,97.41223145,0.94238281,,
+SEA:LHA,Lahewa,LHA,Regional Feeder,Active,,97.1708374,1.39581299,,
+SEA:TDA,Teluk Dalam,TDA,Regional Feeder,Active,,97.82080078,0.56561279,,
+SEA:PTE,Pulau Tello,PTE,Collector,Active,,98.28503418,-0.04998779,SEA_0027,True
+SEA:BPN,Balikpapan,BPN,Main,Active,PT. Pelindo IV (Persero) Balikpapan,116.80621338,-1.27191162,SEA_0028,True
+SEA:BDJ,Banjarmasin,BDJ,Main,Active,PT. Pelindo III (Persero) Banjarmasin,114.55780029,-3.32806396,,
+SEA:BTG,Batang,BTG,Regional Feeder,Active,PT. Pelindo IV (Persero) Cabang Bitung,109.74902344,-6.87719727,,
+SEA:ONG,Popongan,ONG,Local Feeder,Active,,117.37518311,-2.45819092,,
+SEA:SGQ,Sangatta,SGQ,Collector,Active,,117.64420066,0.53553121,SEA_0030,True
+SEA:MAY,Maloy,MAY,Collector,Active,,117.98638916,0.91699219,SEA_0031,True
+SEA:SKI,Sangkulirang,SKI,Regional Feeder,Active,,117.98260498,0.99041748,,
+SEA:SNE,Sintete,SNE,Collector,Active,,109.31201172,1.36218262,,
+SEA:TRE,Tanjung Redep,TRE,Collector,Active,,117.49438477,2.15679932,,
+SEA:KBU,Kota Baru,KBU,Collector,Active,,116.22558594,-3.23699951,SEA_0034,True
+SEA:TGU,Telaga Biru,TGU,Regional Feeder,Active,,113.08563232,-6.8850708,,
+SEA:SEI,Sebuku,SEI,Collector,Active,,116.38659668,-3.63098144,SEA_0035,True
+SEA:SOA,Serongga/Tanjung Batu,SOA,Local Feeder,Active,,116.22442627,-3.00640869,,
+SEA:NNX,Nunukan,NNX,Collector,Active,,117.65319824,4.14581299,SEA_0036,True
+SEA:SNY,Sungai Nyamuk,SNY,Collector,Active,,117.90362549,4.15820313,SEA_0037,True
+SEA:STU,Satui/Sel Danau,STU,Undefined,Active,,115.41198731,-3.77276611,,
+SEA:JEP,Jepara,JEP,Regional Feeder,Active,,110.65039063,-6.57800293,,
+SEA:PPR,Penajam Paser,PPR,Collector,Active,,115.5737915,-3.41107178,,
+SEA:BXT,Tanjung Laut,BXT,Collector,Active,,117.49261528,0.11503849,SEA_0039,True
+SEA:TSX,Tanjung Santan,TSX,Collector,Active,,117.51623535,-0.02996826,SEA_0040,True
+SEA:TJS,Tanjung Selor,TJS,Regional Feeder,Active,,117.36199951,2.83642578,,
+SEA:SRI,Samarinda,SRI,Collector,Active,PT. Pelindo IV (Persero) Samarinda,117.15582275,-0.50860596,,
+SEA:PNK,Dwikora Pontianak,PNK,Main,Active,PT. Pelindo II (Persero) Pontianak,109.33502197,-0.01806641,SEA_0042,True
+SEA:TRK,Tarakan,TRK,Main,Active,,117.5960083,3.28338623,SEA_0043,True
+SEA:SKW,Singkawang,SKW,Local Feeder,Active,,108.98321533,0.918396,,
+SEA:KIA,Karimata,KIA,Local Feeder,Active,,108.94299316,-1.64367676,,
+SEA:KJA,Karimun Jawa,KJA,Regional Feeder,Active,,110.43198754,-5.87922732,,
+SEA:TSI,Tg. Satai,TSI,Regional Feeder,Active,,109.68859863,-1.21459961,,
+SEA:SDN,Sukadana,SDN,Local Feeder,Active,,109.94799805,-1.24041748,,
+SEA:TMO,Teluk Melano/Teluk Batang,TMO,Collector,Active,,109.96203613,-1.10247803,SEA_0044,True
+SEA:LTU,Lhok Tuan,LTU,Collector,Active,,117.49401856,0.17999268,SEA_0045,True
+SEA:BYQ,Pulau Bunyu,BYQ,Collector,Active,,117.83700592,3.46178648,SEA_0046,True
+SEA:BGA,Bojonegara,BGA,Collector,Active,,106.0958252,-5.90997314,SEA_0047,True
+SEA:CTS,Cituis,CTS,Local Feeder,Active,,106.57800293,-6.03277588,,
+SEA:LAJ,Labuhan,LAJ,Regional Feeder,Active,,105.82141113,-6.36029053,,
+SEA:PRA,Palabuhan Ratu,PRA,Regional Feeder,Active,,106.54199219,-6.99017334,,
+SEA:BTN,Banten,BTN,Main,Active,,105.95458984,-6.01727295,SEA_0048,True
+SEA:CXP,Tanjung Intan,CXP,Collector,Active,,108.99359131,-7.7310791,SEA_0049,True
+SEA:LKK,Legok Bajak,LKK,Regional Feeder,Active,,110.4776001,-5.78808594,,
+SEA:ALO,Anyer Lor,ALO,Regional Feeder,Active,,105.93981934,-6.02600098,,
+SEA:KNU,Karangantu,KNU,Regional Feeder,Active,,106.16442871,-6.03088379,,
+SEA:KIU,Kalibaru,KIU,Regional Feeder,Active,,106.91900635,-6.1026001,,
+SEA:MRA,Marunda,MRA,Collector,Active,,106.95623779,-6.09570312,SEA_0050,True
+SEA:MKA,Muara Angke,MKA,Regional Feeder,Active,,106.77600098,-6.10449219,,
+SEA:MBA,Muara Baru,MBA,Collector,Active,,106.79998779,-6.09716797,SEA_0051,True
+SEA:SKE,Sunda Kelapa,SKE,Collector,Active,PT. Pelindo II (Persero) Sunda Kelapa,106.80883789,-6.11730957,SEA_0052,True
+SEA:JKT,Tg. Priok,JKT,Main,Active,PT. Pelindo II (Persero) Tanjung Priok,106.88818359,-6.10168457,SEA_0053,True
+SEA:KSB,Kep. Seribu,KSB,Regional Feeder,Active,,106.86303711,-6.11437988,,
+SEA:BES,Brebes,BES,Local Feeder,Active,,108.58282471,-6.73376465,,
+SEA:GNN,Glimandangin,GNN,Local Feeder,Active,,113.20819092,-7.30657959,,
+SEA:CBN,Cirebon,CBN,Collector,Active,PT. Pelindo II (Persero) Cirebon,108.57122803,-6.71331787,SEA_0054,True
+SEA:IRU,Indramayu/Losarang,IRU,Local Feeder,Active,,108.35583496,-6.30761719,,
+SEA:PAN,Pangandaran,PAN,Local Feeder,Active,,108.67480469,-7.68469238,,
+SEA:PNN,Pamanukan-Blanakan,PNN,Local Feeder,Active,,107.66339111,-6.26867676,,
+SEA:PMB,Patimban,PMB,Main,Active,,107.90460205,-6.24389648,SEA_0055,True
+SEA:LKA,Larantuka,LKA,Collector,Active,,122.99041748,-8.34216309,SEA_0056,True
+SEA:LKR,Lamakera,LKR,Local Feeder,Active,,123.16461182,-8.43157959,,
+SEA:MNN,Menanga,MNN,Local Feeder,Active,,123.09002686,-8.43280029,,
+SEA:SAG,Sampang,SAG,Regional Feeder,Active,,113.29779053,-7.22137451,,
+SEA:WWN,Waiwadan,WWN,Local Feeder,Active,,123.09204102,-8.27398682,,
+SEA:WWG,Waiwerang,WWG,Undefined,Active,,123.1630249,-8.39117432,,
+SEA:WWR,Waiwuring,WWR,Local Feeder,Active,,123.30541992,-8.29669189,,
+SEA:LLO,Labuhan Lombok,LLO,Collector,Active,,116.67242432,-8.49981689,SEA_0057,True
+SEA:LHY,Labuhan Haji,LHY,Local Feeder,Active,,116.57324219,-8.69976807,,
+SEA:MMA,Maumbawa,MMA,Local Feeder,Active,PT. Pelindo III (Persero) Kupang,121.13842773,-8.90051269,,
+SEA:MOF,Maumere/Lorens Say,MOF,Collector,Active,PT. Pelindo III (Persero) Maumere,122.21866819,-8.61426506,SEA_0058,True
+SEA:WRG,Wuring,WRG,Local Feeder,Active,PT. Pelindo III (Persero) Maumere,122.1628418,-8.55871582,,
+SEA:SRG,Tanjung Emas,SRG,Main,Active,,110.42401123,-6.94030762,SEA_0059,True
+SEA:BAA,Baranusa,BAA,Regional Feeder,Active,,124.09643555,-8.36260986,,
+SEA:KBH,Kalabahi,KBH,Regional Feeder,Active,PT. Pelindo III (Persero) Kupang,124.51623535,-8.21966553,,
+SEA:MRG,Maritaing,MRG,Local Feeder,Active,PT. Pelindo III (Persero) Kupang,125.12860107,-8.2855835,,
+SEA:Moru,Moru,Moru,Regional Feeder,Active,,124.50799561,-8.2565918,,
+SEA:KNY,Kolbano,KNY,Local Feeder,Active,PT. Pelindo III (Persero) Kupang,124.53619385,-10.02557373,,
+SEA:BRG,Balauring,BRG,Local Feeder,Active,,123.82421875,-8.1940918,,
+SEA:LWE,Lewoleba,LWE,Collector,Active,,123.40460205,-8.37030029,SEA_0060,True
+SEA:WDO,Wulandoni,WDO,Local Feeder,Active,,123.4487915,-8.53607178,,
+SEA:SNP,Branta,SNP,Regional Feeder,Active,,113.44921875,-7.22937012,,
+SEA:PBB,Badas,PBB,Collector,Active,PT. Pelindo III (Persero) Bima,117.37274672,-8.46264365,SEA_0061,True
+SEA:MEN,Pemenang,MEN,Regional Feeder,Active,,116.09942627,-8.39331055,,
+SEA:WII,Wini,WII,Collector,Active,,124.49243164,-9.17749023,SEA_0062,True
+SEA:MOT,Marapokot,MOT,Regional Feeder,Active,,121.32781982,-8.51538086,,
+SEA:SPE,Sape,SPE,Regional Feeder,Active,,119.01861572,-8.56799316,,
+SEA:WOA,Waworada,WOA,Regional Feeder,Active,,118.81962929,-8.70994847,,
+SEA:SPK,P. Sapuka,SPK,Local Feeder,Active,,118.17401123,-7.08770752,,
+SEA:WIE,Waiwole,WIE,Local Feeder,Active,,120.79223633,-8.8414917,,
+SEA:REO,Reo,REO,Collector,Active,,120.45318604,-8.28448486,SEA_0063,True
+SEA:MEL,P. Mules,MEL,Local Feeder,Active,,120.30473118,-8.89172346,,
+SEA:PSN,Pasean,PSN,Local Feeder,Active,,113.62322998,-6.88537598,,
+SEA:ENE,Ende,ENE,Collector,Active,PT. Pelindo III (Persero) Kupang,121.64202881,-8.84539795,SEA_0064,True
+SEA:IPI,Ippi,IPI,Collector,Active,PT. Pelindo III (Persero) Kupang,121.66339111,-8.85498047,SEA_0065,True
+SEA:MUE,Maurole,MUE,Local Feeder,Active,PT. Pelindo III (Persero) Kupang,121.81121826,-8.50646973,,
+SEA:PAE,Palue,PAE,Local Feeder,Active,PT. Pelindo III (Persero) Maumere,121.73602295,-8.30670166,,
+SEA:KOE,Tenau/Kupang,KOE,Main,Active,,123.52758789,-10.19366455,SEA_0066,True
+SEA:WGP,Waingapu,WGP,Collector,Active,PT. Pelindo III (Persero) Kupang,120.2510376,-9.63800049,SEA_0067,True
+SEA:BAG,Baing,BAG,Local Feeder,Active,PT. Pelindo III (Persero) Kupang,120.57061768,-10.23980713,,
+SEA:LBR,Lembar,LBR,Collector,Active,PT. Pelindo III (Persero) Lembar,116.07183838,-8.73059082,SEA_0068,True
+SEA:CLI,Calabai,CLI,Local Feeder,Active,,117.71002197,-8.21459961,,
+SEA:KEM,Kempo,KEM,Local Feeder,Active,,118.2197876,-8.55596924,,
+SEA:GEG,Giliketapang,GEG,Local Feeder,Active,,113.24780273,-7.68078613,,
+SEA:BTU,Binanatu,BTU,Local Feeder,Active,PT. Pelindo III (Persero) Maumere,119.39562988,-9.38098144,,
+SEA:AAU,Atapupu,AAU,Collector,Active,,124.8616333,-8.99676514,SEA_0069,True
+SEA:NUN,Nunbaun Sabu (Namosain),NUN,Local Feeder,Active,PT. Pelindo III (Persero) Kupang,123.56420898,-10.17028809,,
+SEA:LBO,Labuan Bajo,LBO,Collector,Active,,119.8760376,-8.49420166,SEA_0070,True
+SEA:KMD,Komodo,KMD,Local Feeder,Active,,119.50219727,-8.57208252,,
+SEA:BRO,Baa,BRO,Local Feeder,Active,,123.04400635,-10.72387695,,
+SEA:NOO,Ndao,NOO,Collector,Active,,122.67663574,-10.815979,SEA_0071,True
+SEA:BTA,Batutua,BTA,Local Feeder,Active,,122.98522949,-10.86560059,,
+SEA:KDL,Kendal,KDL,Regional Feeder,Active,PT. Pelindo III (Persero) Tanjung Emas,110.28759766,-6.91796875,,
+SEA:NPA,Papela,NPA,Local Feeder,Active,,123.37939453,-10.59869385,,
+SEA:BMU,Bima,BMU,Collector,Active,PT. Pelindo III (Persero) Bima,118.71221924,-8.44750977,,
+SEA:WIO,Waikelo,WIO,Regional Feeder,Active,,119.21899414,-9.38977051,,
+SEA:JEO,Jeneponto/Bunging,JEO,Regional Feeder,Active,,119.70819092,-5.70489502,,
+SEA:BEN,Benete,BEN,Collector,Active,,116.75158691,-8.89556885,SEA_0073,True
+SEA:PJA,P. Jampea (Banteng),PJA,Regional Feeder,Active,,120.61383057,-7.06079102,,
+SEA:SLR,Selayar/Benteng/Rauf Rahman,SLR,Collector,Active,,120.45440674,-6.11938477,SEA_0074,True
+SEA:BRE,P. Bonerate,BRE,Local Feeder,Active,,121.07781982,-7.35839844,,
+SEA:KLA,Kalatoa,KLA,Local Feeder,Active,,121.77459717,-7.33758545,,
+SEA:KYI,Kayuadi,KYI,Local Feeder,Active,,120.79119873,-6.82739258,,
+SEA:BUG,Buleleng (Sangsit),BUG,Regional Feeder,Active,,115.0881958,-8.10296631,,
+SEA:JAO,P. Jinato,JAO,Local Feeder,Active,,120.97198486,-6.74816894,,
+SEA:PTT,Pamatata,PTT,Local Feeder,Active,,120.51763916,-5.8348999,,
+SEA:SEA,Seba,SEA,Collector,Active,,121.8380127,-10.48968506,SEA_0075,True
+SEA:BBU,Biu,BBU,Local Feeder,Active,,121.99780273,-10.50787353,,
+SEA:RIA,Raijua,RIA,Local Feeder,Active,,121.61779785,-10.60137939,,
+SEA:BBI,Banabungi Pasarwajo,BBI,Regional Feeder,Active,,122.8447876,-5.51367187,,
+SEA:LLL,Lasalimu,LLL,Local Feeder,Active,,123.06622315,-5.17871094,,
+SEA:LWL,Lawele,LWL,Local Feeder,Active,,122.95983887,-5.20410156,,
+SEA:BTS,Batu Atas,BTS,Local Feeder,Active,,122.71923828,-6.20318603,,
+SEA:KDT,Kadatua,KDT,Local Feeder,Active,,122.52600098,-5.50219727,,
+SEA:CEB,Celukan Bawang,CEB,Collector,Active,PT. Pelindo III (Persero) Celukan Bawang,114.83178711,-8.18829346,SEA_0076,True
+SEA:SOU,Siompu,SOU,Local Feeder,Active,,122.52661133,-5.62609863,,
+SEA:LNB,Liana Banggai,LNB,Local Feeder,Active,,122.37841797,-5.3270874,,
+SEA:GRY,Talaga Raya,GRY,Regional Feeder,Active,,122.04443359,-5.43597412,,
+SEA:WGK,Wamengkoli,WGK,Local Feeder,Active,,122.60021973,-5.42608643,,
+SEA:AMA,Amamapare,AMA,Collector,Active,,136.8458252,-4.8204956,SEA_0077,True
+SEA:PMK,Pomako,PMK,Collector,Active,,136.76879883,-4.80249023,SEA_0078,True
+SEA:AGS,Agats,AGS,Collector,Active,,138.13201904,-5.53851318,SEA_0079,True
+SEA:BXD,Bade,BXD,Collector,Active,,139.59399414,-7.16918945,,
+SEA:BIK,Biak,BIK,Collector,Active,PT. Pelindo IV (Persero) Biak,136.07623291,-1.18566894,SEA_0081,True
+SEA:MKQ,Merauke,MKQ,Main,Active,PT. Pelindo IV (Persero) Merauke,140.39001465,-8.47821045,SEA_0082,True
+SEA:KAT,Kalianget,KAT,Regional Feeder,Active,PT. Pelindo III (Persero) Gresik,113.94403076,-7.05670166,,
+SEA:DPE,Depapre,DPE,Collector,Active,PT. Pelindo IV (Persero) Jayapura,140.36779785,-2.46148682,SEA_0083,True
+SEA:ZRM,Sarmi,ZRM,Collector,Active,,138.75323486,-1.85827637,SEA_0084,True
+SEA:SOK,Saonek,SOK,Local Feeder,Active,,130.78302002,-0.46551514,,
+SEA:KAE,Kabare,KAE,Local Feeder,Active,,130.98059082,-0.05657959,,
+SEA:WIA,Waigama,WIA,Regional Feeder,Active,,129.8460083,-1.82659912,,
+SEA:WSA,Waisai,WSA,Regional Feeder,Active,,130.80401611,-0.43359375,,
+SEA:SET,Seget,SET,Local Feeder,Active,PT. Pelindo IV (Persero) Sorong,130.9708252,-1.39648437,,
+SEA:DJJ,Jayapura,DJJ,Main,Active,PT. Pelindo IV (Persero) Jayapura,140.7142334,-2.54510498,SEA_0085,True
+SEA:WRN,Waren,WRN,Regional Feeder,Active,,136.42279053,-2.20068359,,
+SEA:ZRI,Serui,ZRI,Collector,Active,,136.24560547,-1.88757324,SEA_0086,True
+SEA:POM,Poom,POM,Local Feeder,Active,,135.70159912,-1.62969971,,
+SEA:TXM,Teminabuan,TXM,Collector,Active,,132.00738525,-1.44158935,SEA_0087,True
+SEA:IWN,Inawatan,IWN,Local Feeder,Active,,132.16864014,-2.12670898,,
+SEA:NTI,Bintuni,NTI,Collector,Active,,133.52484131,-2.11077881,SEA_0088,True
+SEA:KNG,Kaimana,KNG,Collector,Active,,133.7590332,-3.66467285,SEA_0089,True
+SEA:BWN,Bawean,BWN,Regional Feeder,Active,,112.64239502,-5.8526001,,
+SEA:FKQ,Fak-fak,FKQ,Collector,Active,PT. Pelindo IV (Persero) Fak-fak,132.30963135,-2.93267822,SEA_0090,True
+SEA:KKS,Kokas,KKS,Regional Feeder,Active,,132.44158936,-2.6987915,,
+SEA:MKW,Manokwari,MKW,Collector,Active,PT. Pelindo IV (Persero) Manokwari,134.07519531,-0.86859131,SEA_0091,True
+SEA:MSN,Mansinam,MSN,Local Feeder,Active,,134.09338379,-0.88909912,,
+SEA:NBX,Nabire,NBX,Collector,Active,,135.5814209,-3.23101807,SEA_0092,True
+SEA:SOQ,Sorong,SOQ,Main,Active,PT. Pelindo IV (Persero) Sorong,131.24528457,-0.87759709,SEA_0093,True
+SEA:KRO,Korido,KRO,Regional Feeder,Active,,135.58843994,-0.83868408,,
+SEA:WSR,Wasior,WSR,Collector,Active,,134.50299072,-2.7276001,SEA_0094,True
+SEA:WDI,Windesi,WDI,Local Feeder,Active,,134.22540283,-2.42199707,,
+SEA:SSR,Sausapor,SSR,Local Feeder,Active,,132.08062744,-0.50878906,,
+SEA:GRE,Gresik,GRE,Collector,Active,PT. Pelindo III (Persero) Gresik,112.66320801,-7.15386963,SEA_0095,True
+SEA:ORA,Oransbari,ORA,Local Feeder,Active,,134.27099609,-1.35229492,,
+SEA:TLU,Tulehu,TLU,Collector,Active,,128.32861328,-3.58538818,SEA_0096,True
+SEA:WBA,Wahai,WBA,Regional Feeder,Active,,129.49761963,-2.79418945,,
+SEA:RMG,Hila/Romang,RMG,Local Feeder,Active,,128.09838867,-3.58679199,,
+SEA:LBH,Babang,LBH,Collector,Active,,127.60418701,-0.62579346,SEA_0097,True
+SEA:LII,Laiwui,LII,Collector,Active,,127.65582275,-1.34307861,SEA_0098,True
+SEA:TBO,Tobelo,TBO,Collector,Active,,128.01601999,1.7185476,SEA_0099,True
+SEA:TTE,Ternate/A.Yani,TTE,Main,Active,,127.44842529,-0.7612915,SEA_0100,True
+SEA:SIO,Soasio/Goto,SIO,Regional Feeder,Active,,127.45599365,-0.69091797,,
+SEA:BJU,Tanjung Wangi,BJU,Collector,Active,PT. Pelindo III (Persero) Tanjung Wangi,114.39984131,-8.12811279,SEA_0101,True
+SEA:SFI,Sofifi,SFI,Regional Feeder,Active,,127.59643555,-0.76739502,,
+SEA:BAT,Bataka,BAT,Local Feeder,Active,,127.52178955,-1.41577148,,
+SEA:LLD,Kedi/Loloda,LLD,Local Feeder,Active,,127.42120361,-1.65808105,,
+SEA:GMU,Manu/Gamunu,GMU,Local Feeder,Active,,127.64459229,-1.82427978,,
+SEA:PKY,Pulau Kayoa,PKY,Local Feeder,Active,,127.42779541,-0.03826904,,
+SEA:IDI,Indari,IDI,Local Feeder,Active,,127.32501221,-0.41619873,,
+SEA:LBY,Labuha,LBY,Local Feeder,Active,,127.48022461,-0.63189697,,
+SEA:LEO,Loleo Jaya,LEO,Local Feeder,Active,,127.26800537,-0.3527832,,
+SEA:BWB,Banyu Wangi/Boom,BWB,Regional Feeder,Active,PT. Pelindo III (Persero) Tanjung Wangi,114.38598633,-8.20196533,,
+SEA:MJJ,Madopolo/Jojame,MJJ,Local Feeder,Active,,127.65283203,-1.22259521,,
+SEA:MIN,Makian,MIN,Local Feeder,Active,,127.41082764,0.27960205,,
+SEA:PRJ,Pigaraja,PRJ,Local Feeder,Active,,127.87463379,-0.74517822,,
+SEA:SKT,Saketa,SKT,Local Feeder,Active,,127.81878662,-0.33929443,,
+SEA:WYA,Wayauwa,WYA,Regional Feeder,Active,,127.6473999,-0.74737549,,
+SEA:YAA,Yaba,YAA,Local Feeder,Active,,127.45782471,-0.41369629,,
+SEA:DAA,Dama,DAA,Local Feeder,Active,,127.7958374,2.22180176,,
+SEA:GLX,Galela,GLX,Local Feeder,Active,,127.84698486,1.82122803,,
+SEA:BOA,Benoa,BOA,Main,Active,PT. Pelindo III (Persero) Benoa,115.21081543,-8.74407959,SEA_0102,True
+SEA:BUI,Buli,BUI,Regional Feeder,Active,,128.29998779,0.88861084,,
+SEA:BCI,Bicoli,BCI,Regional Feeder,Active,,128.43798828,0.63104248,,
+SEA:DOU,Dorosagu,DOU,Local Feeder,Active,,128.71179199,1.26898193,,
+SEA:MIG,Manitingting,MIG,Regional Feeder,Active,,128.51580811,0.9708252,,
+SEA:SBM,Subaim/Wasile,SBM,Local Feeder,Active,,128.1315918,1.12683106,,
+SEA:BUO,Buano,BUO,Local Feeder,Active,,127.95202637,-3.0112915,,
+SEA:KRT,Hatu Piru,KRT,Regional Feeder,Active,,128.17919922,-3.06707764,,
+SEA:KTU,Kairatu,KTU,Local Feeder,Active,,128.34116113,-3.33659073,,
+SEA:MNP,Manipa,MNP,Local Feeder,Active,,127.55084229,-3.33868408,,
+SEA:AMQ,Ambon,AMQ,Main,Active,PT. Pelindo IV (Persero) Ambon,128.17559815,-3.69488525,SEA_0103,True
+SEA:JWA,Juwana,JWA,Regional Feeder,Active,,111.15478516,-6.70239258,,
+SEA:BUH,Batu Merah,BUH,Local Feeder,Active,,128.18859863,-3.67608643,,
+SEA:DAR,Daruba,DAR,Local Feeder,Active,,128.28918558,2.04968073,,
+SEA:WYB,Wayabula,WYB,Regional Feeder,Active,,128.20019531,2.28717023,,
+SEA:BEE,Bere-bere,BEE,Local Feeder,Active,,128.66680908,2.38903809,,
+SEA:ASM,Armada Semut Mangga Dua,ASM,Local Feeder,Active,,127.38018799,0.77160645,,
+SEA:MOI,Moti,MOI,Local Feeder,Active,,127.42022705,0.47583008,,
+SEA:LFA,Maidi/Lifofa,LFA,Local Feeder,Active,,127.70001221,0.1248169,,
+SEA:TEG,Tegal,TEG,Collector,Active,PT. Pelindo III (Persero) Tanjung Emas,109.13781738,-6.85168457,SEA_0104,True
+SEA:JIO,Jailolo,JIO,Regional Feeder,Active,,127.46942139,1.05718994,,
+SEA:MUI,Matui,MUI,Regional Feeder,Active,,127.49499512,1.05340576,,
+SEA:FTA,Falabisahaya,FTA,Collector,Active,,125.48400879,-1.78991699,SEA_0105,True
+SEA:SQN,Sanana,SQN,Regional Feeder,Active,,125.98199463,-2.05688477,,
+SEA:DOA,Dofa,DOA,Local Feeder,Active,,125.35760498,-1.80670166,,
+SEA:MBF,Malbufa,MBF,Local Feeder,Active,,125.87561035,-2.02148437,,
+SEA:LSG,Loseng,LSG,Local Feeder,Active,,125.01739502,-1.90899658,,
+SEA:TQO,Tikong,TQO,Local Feeder,Active,,124.52722168,-1.66479492,,
+SEA:NDA,Banda Naira,NDA,Regional Feeder,Active,,129.90759277,-4.51196289,,
+SEA:NPE,Nusa Penida (Toyapakeh),NPE,Regional Feeder,Active,,115.48779297,-8.67669678,,
+SEA:BMO,Bemo,BMO,Local Feeder,Active,,129.97161865,-3.41339111,,
+SEA:GMR,Gorom/Ondor,GMR,Local Feeder,Active,,131.37658691,-3.99267578,,
+SEA:ONR,Kataloka/Ondor,ONR,Local Feeder,Active,,131.38043213,-3.96496582,,
+SEA:WED,Weda,WED,Collector,Active,,127.88201904,0.33441162,SEA_0106,True
+SEA:PNI,Paniti,PNI,Local Feeder,Active,,128.68164063,0.39343262,,
+SEA:GGE,P. Gebe,GGE,Regional Feeder,Active,,129.42938232,-0.07971191,,
+SEA:PTI,Patani,PTI,Local Feeder,Active,,128.75079346,0.28039551,,
+SEA:LQA,Leksula,LQA,Regional Feeder,Active,,126.50939941,-3.77978516,,
+SEA:NRE,Namrole,NRE,Regional Feeder,Active,,126.73199463,-3.85150146,,
+SEA:MSI,Masalembo,MSI,Regional Feeder,Active,,114.41479492,-5.57836914,,
+SEA:WNI,Wonreli,WNI,Regional Feeder,Active,,127.14642334,-8.08007812,,
+SEA:DAW,Dawelor,DAW,Local Feeder,Active,,130.03118897,-7.76287842,,
+SEA:ERY,Eray,ERY,Local Feeder,Active,,125.91479492,-7.74279785,,
+SEA:IWI,Ilwaki,IWI,Regional Feeder,Active,,126.40881348,-7.93170166,,
+SEA:KWU,Kaiwatu/Moa,KWU,Regional Feeder,Active,,127.81622315,-8.10656738,,
+SEA:LOR,Lakor,LOR,Local Feeder,Active,,128.15100098,-8.21166992,,
+SEA:LGN,Lirang,LGN,Local Feeder,Active,,125.7645874,-8.00457764,,
+SEA:MRL,Marsela,MRL,Local Feeder,Active,,129.87719727,-8.11920166,,
+SEA:SWU,Serwaru,SWU,Local Feeder,Active,,127.65899658,-8.16571045,,
+SEA:TPA,Tepa,TPA,Regional Feeder,Active,,129.59066589,-7.86994722,,
+SEA:PAZ,Pasuruan,PAZ,Regional Feeder,Active,PT. Pelindo III (Persero) Tanjung Tembaga,112.91864014,-7.63000488,,
+SEA:SXK,Saumlaki,SXK,Collector,Active,,131.29162598,-7.980896,SEA_0107,True
+SEA:NAM,Namlea,NAM,Collector,Active,,127.08758545,-3.26989746,SEA_0108,True
+SEA:DOB,Dobo,DOB,Collector,Active,,134.23822022,-5.75708008,SEA_0109,True
+SEA:KOB,Kobroor,KOB,Local Feeder,Active,,134.73699951,-6.26226807,,
+SEA:TUA,Tual,TUA,Collector,Active,,132.7420044,-5.63330078,SEA_0110,True
+SEA:KUR,Kur,KUR,Local Feeder,Active,,132.02282715,-5.30926514,,
+SEA:KDI,Kendari/Bungkutoko,KDI,Collector,Active,PT. Pelindo IV (Persero) Kendari,122.61120606,-3.97808838,SEA_0111,True
+SEA:LUG,Pelabuhan Likupang,LUG,Local Feeder,Active,,125.06121826,1.67443848,,
+SEA:BAE,Bajoe,BAE,Collector,Active,,120.40539551,-4.543396,SEA_0112,True
+SEA:PIO,Pattirobajo,PIO,Regional Feeder,Active,,120.456604,-4.65808105,,
+SEA:PRO,Probolinggo,PRO,Collector,Active,PT. Pelindo III (Persero) Tanjung Tembaga,113.21618652,-7.71508789,SEA_0113,True
+SEA:APN,Ampana,APN,Local Feeder,Active,,121.58380127,-0.86669922,,
+SEA:MIS,Mantangisi,MIS,Local Feeder,Active,,121.69702148,-0.92749023,,
+SEA:MEE,Malenge,MEE,Local Feeder,Active,,122.05560303,-0.27209473,,
+SEA:ASO,Pasokan,ASO,Local Feeder,Active,,122.34381104,-0.30187988,,
+SEA:PPI,Popolii,PPI,Local Feeder,Active,,122.1987915,-0.23516846,,
+SEA:UAA,Una-una,UAA,Local Feeder,Active,,121.65460205,-0.13800049,,
+SEA:WAK,Wakai,WAK,Local Feeder,Active,,121.86901856,-0.41027832,,
+SEA:PAP,Pare-pare/Nusantara,PAP,Collector,Active,,119.62023926,-4.01318359,SEA_0114,True
+SEA:UOA,Ulo-Ulo/Belopa,UOA,Local Feeder,Active,,120.40344238,-3.38409424,,
+SEA:BIR,Biringkasi,BIR,Regional Feeder,Active,,119.49719238,-4.8126831,,
+SEA:BGN,Bantaeng/Bonthain,BGN,Regional Feeder,Active,,120.02258301,-5.57128906,,
+SEA:MII,Maccini Baji,MII,Regional Feeder,Active,,119.515625,-4.93170166,,
+SEA:BUD,Bunta,BUD,Regional Feeder,Active,,122.16223145,-0.8369751,,
+SEA:PGM,Pagimana,PGM,Collector,Active,,122.66223145,-0.79681396,SEA_0115,True
+SEA:LUW,Luwuk,LUW,Collector,Active,,122.79620361,-0.95361328,SEA_0116,True
+SEA:TQG,Tangkiang,TQG,Collector,Active,,122.63000488,-1.21026611,SEA_0117,True
+SEA:IPL,Pemalang,IPL,Local Feeder,Active,,109.69219971,-6.85809326,,
+SEA:SWA,Siwa/Bangsalae,SWA,Regional Feeder,Active,,120.42419434,-3.69689941,,
+SEA:BAU,Bau-Bau/Murhum,BAU,Collector,Active,,122.6050415,-5.45556641,SEA_0118,True
+SEA:MAK,Makasar/Makasar New Port,MAK,Main,Active,PT. Pelindo IV (Persero) Makassar,119.40899658,-5.12329102,SEA_0119,True
+SEA:LEK,Leok,LEK,Regional Feeder,Active,,121.42242432,1.19140625,,
+SEA:LUK,Labuan Uki,LUK,Collector,Active,,123.9352417,0.85540772,SEA_0120,True
+SEA:RAQ,Raha,RAQ,Collector,Active,,122.73138428,-4.8414917,SEA_0121,True
+SEA:MIO,Maligano,MIO,Local Feeder,Active,,122.84283447,-4.72137451,,
+SEA:MTE,Munte,MTE,Local Feeder,Active,,120.6027832,-2.67919922,,
+SEA:SLA,Sinjai/Larea-rea,SLA,Collector,Active,,120.29901123,-5.12011719,SEA_0122,True
+SEA:LIG,Leidong,LIG,Collector,Active,,99.98059082,2.75561523,SEA_0123,True
+SEA:BBE,Bulukumba/Lappe'e,BBE,Collector,Active,,120.21643066,-5.54681396,SEA_0124,True
+SEA:MDC,Manado,MDC,Collector,Active,,124.84039307,1.49578857,SEA_0125,True
+SEA:PEI,Tanjung Silopo/Polewali,PEI,Regional Feeder,Active,,119.44683838,-3.47729492,,
+SEA:MBG,Marabombang,MBG,Local Feeder,Active,,119.61401367,-3.98187256,,
+SEA:TLI,Toli-toli,TLI,Collector,Active,PT. Pelindo IV (Persero) Toli-Toli,120.80023193,1.05163574,SEA_0126,True
+SEA:MLA,Malala,MLA,Local Feeder,Active,,120.55163574,0.765625,,
+SEA:OOS,Ogoamas,OOS,Regional Feeder,Active,,120.1050415,0.74139404,,
+SEA:WNQ,Wani,WNQ,Collector,Active,,119.84082031,-0.69506836,SEA_0127,True
+SEA:GGR,Galesong/Takalar,GGR,Regional Feeder,Active,,119.35620117,-5.32476807,,
+SEA:SON,Siuban,SON,Regional Feeder,Active,,99.71203613,2.16363525,,
+SEA:BIT,Bitung,BIT,Main,Active,PT. Pelindo IV (Persero) Cabang Bitung,125.19482422,1.43902588,SEA_0128,True
+SEA:BBM,Belang-belang,BBM,Collector,Active,,119.12744141,-2.47546387,SEA_0129,True
+SEA:MJU,Mamuju,MJU,Collector,Active,Unit Penyelenggara Pelabuhan,118.88623047,-2.67297363,SEA_0130,True
+SEA:IPZ,Ambo,IPZ,Local Feeder,Active,,117.94403076,-2.53887939,,
+SEA:KOL,Kolaka,KOL,Collector,Active,,121.58178711,-4.05169678,SEA_0131,True
+SEA:PUM,Pomalaa,PUM,Regional Feeder,Active,,121.60359154,-4.17280345,,
+SEA:GTO,Gorontalo,GTO,Collector,Active,PT. Pelindo IV (Persero) Gorontalo,123.06325415,0.50872331,SEA_0132,True
+SEA:PSJ,Poso,PSJ,Collector,Active,,120.75500488,-1.38110352,SEA_0133,True
+SEA:LUU,Lameluru,LUU,Regional Feeder,Active,,122.29418945,-3.29571533,,
+SEA:MLW,Molawe,MLW,Local Feeder,Active,,122.20178223,-3.61157227,,
+SEA:MAJ,Majene,MAJ,Regional Feeder,Active,,118.95678711,-3.55047607,,
+SEA:MLI,Malili (Sungai),MLI,Regional Feeder,Active,,121.0881958,-2.63867187,,
+SEA:LRG,Lirung,LRG,Regional Feeder,Active,,126.69921875,3.93798828,,
+SEA:TAA,Tilamuta,TAA,Regional Feeder,Active,,122.35479736,0.5078125,,
+SEA:BBN,Bumbulan,BBN,Local Feeder,Active,,122.11358643,0.48602295,,
+SEA:PTL,Pantoloan,PTL,Main,Active,PT. Pelindo IV (Persero) Pantoloan,119.85821533,-0.77960205,SEA_0134,True
+SEA:USI,Ulu Siau,USI,Local Feeder,Active,,125.41583252,2.73278809,,
+SEA:MKI,Melakoni Enggano,MKI,Regional Feeder,Active,,102.37561035,-5.4251709,,
+SEA:GNG,Garongkong,GNG,Collector,Active,,119.6104126,-4.37811279,SEA_0135,True
+SEA:AGU,Awarange/Barru,AGU,Regional Feeder,Active,,119.61499023,-4.21887207,,
+SEA:PRI,Parigi,PRI,Regional Feeder,Active,,120.17919922,-0.81176758,,
+SEA:TOM,Tinombo,TOM,Local Feeder,Active,,120.28918457,0.38684082,,
+SEA:AGK,Anggrek,AGK,Collector,Active,,122.79420003,0.85844468,SEA_0136,True
+SEA:KWG,Kwandang,KWG,Regional Feeder,Active,,122.90258789,0.85119629,,
+SEA:PPO,Palopo/Tg. Ringgit,PPO,Collector,Active,,120.21002197,-2.98388672,SEA_0137,True
+SEA:AYU,Pasang Kayu,AYU,Regional Feeder,Active,,119.3972922,-1.13614196,,
+SEA:BGG,Banggai,BGG,Collector,Active,,123.49938965,-1.58959961,SEA_0138,True
+SEA:PDD,Pangkalan Dodek,PDD,Local Feeder,Active,,99.31860352,3.41040039,,
+SEA:SAL,Salakan,SAL,Regional Feeder,Active,,123.28918457,-1.30889893,,
+SEA:WCI,Wanci,WCI,Collector,Active,,123.53479004,-5.33837891,SEA_0139,True
+SEA:BOK,Binongko,BOK,Local Feeder,Active,,124.03643799,-5.90380859,,
+SEA:KDA,Kaledupa,KDA,Local Feeder,Active,,123.75543213,-5.49597168,,
+SEA:ERE,Ereke,ERE,Regional Feeder,Active,,123.16778565,-4.78399658,,
+SEA:BOE,Boepinang,BOE,Local Feeder,Active,,121.58380127,-4.78747559,,
+SEA:KIE,Kasipute,KIE,Local Feeder,Active,,122.06439209,-4.77459717,,
+SEA:SPI,Sapudi,SPI,Regional Feeder,Active,,114.32659912,-7.17047119,,
+SEA:KTJ,Kuala Tanjung,KTJ,Main,Active,PT. Pelindo I (Persero) Kuala Tanjung,99.46923828,3.37280273,SEA_0140,True
+SEA:SKL,Sikeli,SKL,Local Feeder,Active,,121.79498291,-5.26220703,,
+SEA:THA,Tahuna,THA,Collector,Active,,125.50158691,3.60119629,SEA_0141,True
+SEA:WUU,Watunohu,WUU,Local Feeder,Active,,120.95263672,-3.30340576,,
+SEA:KDW,Kendawangan,KDW,Collector,Active,,109.96942139,-1.84521484,SEA_0142,True
+SEA:KTG,Ketapang,KTG,Regional Feeder,Active,,109.96923828,-1.8449707,,
+SEA:BJG,Batanjung,BJG,Collector,Active,,114.25482178,-3.34649658,SEA_0143,True
+SEA:SMQ,Sampit,SMQ,Collector,Active,PT. Pelindo III (Persero) Sampit,112.9642334,-2.54138184,,
+SEA:SMA,Samuda,SMA,Local Feeder,Active,,112.97003174,-2.84136963,,
+SEA:SLU,Sungai Lumpur,SLU,Collector,Active,,105.8748169,-3.41027832,SEA_0145,True
+SEA:PMI,Pegatan Mendawai,PMI,Regional Feeder,Active,,113.3381958,-3.26721191,,
+SEA:KUM,Kumai,KUM,Collector,Active,PT. Pelindo III (Persero) Kumai,111.7277832,-2.73999023,SEA_0146,True
+SEA:PKN,Pangkalan Bun,PKN,Local Feeder,Active,,111.63684082,-2.66918945,,
+SEA:SAA,Sukamara,SAA,Collector,Active,,111.67822266,-2.92810059,SEA_0147,True
+SEA:KPE,Kuala Pembuang,KPE,Regional Feeder,Active,,112.55340576,-3.38677978,,
+SEA:TTN,Teluk Sigintung/Seruyan,TTN,Collector,Active,,112.38018799,-3.33459473,SEA_0148,True
+SEA:KAY,Kuala Jelay,KAY,Local Feeder,Active,,110.74139404,-2.97796631,,
+SEA:PPS,Pulang Pisau,PPS,Collector,Active,,114.25842285,-2.74749756,,
+SEA:LQR,Lakara,LQR,Regional Feeder,Active,,122.28063965,-4.4921875,,
+SEA:LPO,Lapuko,LPO,Local Feeder,Active,,122.70141602,-4.15771484,,
+SEA:SUS,Susoh,SUS,Regional Feeder,Active,,96.8102417,3.72039795,,
+SEA:LNA,Langara,LNA,Regional Feeder,Active,,122.98999023,-4.02148437,,
+SEA:KNL,Kolonodale,KNL,Undefined,Active,,121.38079834,-1.9296875,,
+SEA:BUB,Baturube,BUB,Local Feeder,Active,,121.79858398,-1.76690674,,
+SEA:REM,Rembang/Tasik Agung,REM,Regional Feeder,Active,,111.33959961,-6.69311523,,
+SEA:SLE,Rembang/Sluke,SLE,Regional Feeder,Active,,111.54382324,-6.6317749,,
+SEA:-,Moor,,Local Feeder,Active,,139.24116474,-6.89438319,,
+SEA:TJB,TANJUNG BALAI KARIMUN,TJB,Collector,,,103.436944,0.988333,SEA_0150,True
+SEA:TAN,TANJUNG UBAN,TAN,Regional Feeder,,,104.213611,1.075556,,
+SEA:TNJ,TANJUNG PINANG,TNJ,Collector,,,104.438904,0.932221,SEA_0151,True
+SEA:KID,SEI KOLAK KIJANG,KID,Collector,,,104.611441,0.860456,SEA_0152,True
+SEA:BUA,BULA,BUA,Local Feeder,,,130.4515273,-3.06284361,,
+SEA:GER,GESER,GER,Regional Feeder,,,130.9021,-3.87902,,
+SEA:AHI,AMAHAI,AHI,Collector,,,128.9207969,-3.33848886,SEA_0153,True
+SEA:BNU,BUNGKU,BNU,Regional Feeder,,,121.972,-2.54261,,
+SEA:SDI,SADAI,SDI,Collector,,,106.7386326,-3.00570067,SEA_0154,True
+SEA:PBI,PADANG BAI,PBI,Local Feeder,,,115.507923,-8.533303,,
+SEA:TPU,Tanjung Pura,TPU,Regional Feeder,Active,,98.41998291,3.8984375,,
+SEA:DAS,DABO SINGKEP,DAS,Collector,,,104.4662843,-0.34071629,SEA_0155,True
+SEA:TZD,AMURANG,TZD,Regional Feeder,,,124.5518343,1.19877342,,
+SEA:GIL,GILIMANUK,GIL,Regional Feeder,,,114.432263,-8.168884,,
+SEA:KNP,KINTAP,KNP,Collector,,,115.258705,-3.90244238,SEA_0156,True
+SEA:KAN,KOTABUNAN,KAN,Local Feeder,,,124.6588353,0.80943823,,
+SEA:LMA,LABUHAN MARINGGAI,LMA,Regional Feeder,,,105.8198286,-5.35801009,,
+SEA:MGA,MANGGALA/MENGGALA,MGA,Regional Feeder,,,106.1400519,-5.93493901,,
+SEA:PKA,Pulau Kampai,PKA,Local Feeder,Active,,98.24354929,4.18752737,,
+SEA:MSJ,MESUJI,MSJ,Regional Feeder,,,105.6539651,-4.0839654,,
+SEA:PTA,PADANG TIKAR,PTA,Local Feeder,,,109.2761033,-0.67552872,,
+SEA:PAH,PALOH,PAH,Collector,,,109.3486441,1.80469013,SEA_0157,True
+SEA:DJB,TALANG DUKU,DJB,Collector,,,103.6600939,-1.53392997,,
+SEA:MGE,MELONGUANE,MGE,Regional Feeder,,,126.6828588,4.04828297,,
+SEA:RGG,RANGGA ILUNG,RGG,Local Feeder,,,114.8779373,-2.33077742,,
+SEA:THR,TANA PASER,THR,Collector,,,116.2502,-1.80699,SEA_0159,True
+SEA:RAM,Tanjung Tiram,RAM,Regional Feeder,Active,,98.38000488,4.05322266,,
+SEA:MTT,Matutuang,MTT,Local Feeder,0,,125.68977319,4.43207898,,
+SEA:ASG,Arwala/ Sutilarang,ASG,Local Feeder,0,,126.8026854,-7.65751425,,
+SEA:KBE,Kereng Bengkirai,KBE,Local Feeder,0,,113.90801597,-2.29758902,,
+SEA:PTK,Parit Rempak,PTK,Local Feeder,0,,103.3537,1.004511,,
+SEA:MRT,Meranti/ Dorak,MRT,Regional Feeder,0,,102.7467,1.014561,,
+SEA:PLH,Paleleh,PLH,Local Feeder,0,,121.9526,1.046,,
+SEA:TKM,Tutu Kembong,TKM,Local Feeder,0,,131.6512,-7.50131,,
+SEA:ATY,Atsy,ATY,Local Feeder,0,,138.38748753,-5.73531329,,
+SEA:SII,Sigli,SII,Local Feeder,0,,95.9636,5.384361,,
+SEA:SBO,Sibigo,SBO,Local Feeder,0,,95.9119322,2.8395733,,
+SEA:IBX,Bagan Asahan,IBX,Regional Feeder,0,,99.85891,3.021317,,
+SEA:INL,Natal/ Sikara-kara,INL,Regional Feeder,0,,99.0704346,0.6328125,,
+SEA:TEK,Parlimbungan Ketek,TEK,Collector,0,,99.06976,0.629692,SEA_0160,True
+SEA:SDU,Sedanau,SDU,Local Feeder,0,,108.0385,3.796594,,
+SEA:TFG,Teluk Tapang,TFG,Collector,0,,99.26605649,0.21035776,SEA_0161,True
+SEA:SMU,Pulau Sambu,SMU,Collector,0,,103.9008,1.155869,SEA_0162,True
+SEA:TRQ,Tanjung Berakit,TRQ,Collector,0,,104.5473,1.203069,SEA_0163,True
+SEA:MLO,Malarko,MLO,Collector,0,,103.3793,1.110786,SEA_0164,True
+SEA:TBD,Tanjung Batu Kundur,TBD,Collector,0,,103.4676,0.655683,SEA_0165,True
+SEA:LTG,Letung,LTG,Regional Feeder,0,,105.697,2.988956,,
+SEA:PJN,Pekajang,PJN,Regional Feeder,0,,104.6306,-0.07555,,
+SEA:SYG,Senayang,SYG,Regional Feeder,0,,104.6479,0.046342,,
+SEA:MDA,Midai,MDA,Local Feeder,0,,107.748,3.005333,,
+SEA:PUN,Pulau Seluan,PUN,Local Feeder,0,,107.8545,4.117161,,
+SEA:IPC,Pulau Laut,IPC,Regional Feeder,0,,107.9512,4.675028,,
+SEA:RNI,Ranai,RNI,Regional Feeder,0,,108.3921,3.893428,,
+SEA:PKS,Pangkalan Susu,PKS,Collector,Active,PT. Pelindo I (Persero) Belawan,98.21398926,4.12023926,SEA_0166,True
+SEA:SRS,Serasan,SRS,Regional Feeder,0,,109.0082,2.497342,,
+SEA:SUI,Subi,SUI,Regional Feeder,0,,108.8637,3.012903,,
+SEA:DMK,Dompak,DMK,Regional Feeder,0,,104.4497,0.885139,,
+SEA:MCO,Tanjung Moco,MCO,Collector,0,,104.4991,0.833683,SEA_0167,True
+SEA:BUM,Batu Enam,BUM,Local Feeder,0,,100.7976,2.111036,,
+SEA:MPC,Muko-Muko,MPC,Regional Feeder,0,,101.11160083,-2.58269066,,
+SEA:UJB,Ujung Jabung,UJB,Collector,0,,104.3676,-1.02553,SEA_0168,True
+SEA:TGP,Tanjung Api-Api,TGP,Collector,0,,104.8148,-2.36394,SEA_0169,True
+SEA:KGG,Karang Agung,KGG,Local Feeder,0,,104.6021,-2.30836,,
+SEA:KTI,Kertapati,KTI,Collector,0,,104.75176426,-3.01596755,,
+SEA:SPN,Sapeken,SPN,Regional Feeder,Active,,115.90600586,-7.1026001,,
+SEA:PKR,Pangkalan Brandan,PKR,Collector,Active,PT. Pelindo I (Persero) Belawan,98.28179932,4.02679443,SEA_0171,True
+SEA:BLU,Belinyu,BLU,Collector,0,,105.733,-1.63019,SEA_0172,True
+SEA:LGI,Lagundi,LGI,Local Feeder,0,,105.79921617,-5.75229867,,
+SEA:KND,Kalianda,KND,Local Feeder,0,,105.58828761,-5.74320041,,
+SEA:PTB,Pulau Tabuan,PTB,Local Feeder,0,,104.787,-5.76081,,
+SEA:KEK,Kresek/ Kronjo,KEK,Local Feeder,0,,106.4263,-6.06066,,
+SEA:PEX,Pekalongan,PEX,Local Feeder,0,,109.6927,-6.86014,,
+SEA:ITV,Taddan,ITV,Local Feeder,0,,113.2978,-7.22088,,
+SEA:AMP,Ampenan,AMP,Local Feeder,0,,116.07176617,-8.57021315,,
+SEA:CRI,Carik,CRI,Regional Feeder,0,,116.4261,-8.22242,,
+SEA:ITK,Tobilota,ITK,Regional Feeder,Operasi,,123.0043945,-8.3565674,,
+SEA:SNI,Sinaboi,SNI,Regional Feeder,Active,,100.97943115,2.29241943,,
+SEA:OPI,Oepoli,OPI,Local Feeder,0,,124.02982005,-9.34464871,,
+SEA:NIU,Naikliu,NIU,Local Feeder,0,,123.8083,-9.49663,,
+SEA:POA,Pota,POA,Local Feeder,0,,120.718,-8.33807,,
+SEA:RIG,Riung,RIG,Local Feeder,0,,120.99725887,-8.3954352,,
+SEA:MMO,Mamboro,MMO,Local Feeder,0,,119.6502,-9.36313,,
+SEA:PUA,Pulau Salura,PUA,Local Feeder,0,,120.1817,-10.3125,,
+SEA:MPH,Mempawah,MPH,Regional Feeder,0,,108.9687,0.321828,,
+SEA:SYP,Sesayap,SYP,Local Feeder,0,,116.9924,3.588506,,
+SEA:MBN,Marabatuan,MBN,Local Feeder,0,,115.8103,-4.36348,,
+SEA:MSR,Matasiri,MSR,Local Feeder,0,,115.8392,-4.77164,,
+SEA:PIN,Panipahan,PIN,Regional Feeder,Active,,100.3460083,2.46960449,,
+SEA:PHI,Pelaihari/ Swarangan,PHI,Local Feeder,0,,115.0092,-4.01197,,
+SEA:MRP,Mataritip,MRP,Regional Feeder,0,,115.0092,-4.01197,,
+SEA:KUJ,Kuala Semboja/Sebulu,KUJ,Collector,Operasi,,117.1083984,-1.0198975,SEA_0173,True
+SEA:TOK,Torosik,TOK,Regional Feeder,0,,124.2783,0.428217,,
+SEA:SDQ,Tanjung Sidupa,SDQ,Local Feeder,0,,123.1863,0.906464,,
+SEA:PEA,Petta,PEA,Collector,0,,125.5613,3.648144,SEA_0174,True
+SEA:BKE,Bukide,BKE,Local Feeder,0,,125.5966,3.776511,,
+SEA:KKG,Kahakitang,KKG,Local Feeder,0,,125.5178,3.174764,,
+SEA:KLM,Kalama,KLM,Local Feeder,0,,125.4536,3.233183,,
+SEA:KAO,Kawaluso,KAO,Local Feeder,0,,125.3213,4.229903,,
+SEA:BII,Bagan Siapi-api,BII,Regional Feeder,Active,PT. Pelindo I (Persero) Dumai,100.65081787,2.18060303,,
+SEA:KWO,Kawio,KWO,Regional Feeder,0,,125.43249033,4.6669525,,
+SEA:LPG,Lipang,LPG,Local Feeder,0,,125.3856,3.908625,,
+SEA:MKH,Makalehi,MKH,Local Feeder,0,,125.1619,2.734233,,
+SEA:MRE,Marore,MRE,Regional Feeder,0,,125.4776,4.729897,,
+SEA:NIG,Ngalipaeng,NIG,Local Feeder,0,,125.6205,3.389303,,
+SEA:PAR,Para,PAR,Local Feeder,0,,125.5002,3.068161,,
+SEA:IBS,Biaro,IBS,Local Feeder,0,,125.3557,2.112686,,
+SEA:BHS,Buhias,BHS,Local Feeder,0,,125.4523,2.676231,,
+SEA:PEE,Pehe,PEE,Local Feeder,0,,125.3649,2.754556,,
+SEA:TGL,Tagulandang,TGL,Regional Feeder,0,,125.3809,2.339772,,
+SEA:III,Idi,III,Local Feeder,Active,,97.7734375,4.95922852,,
+SEA:KTN,Karatung,KTN,Regional Feeder,0,,127.0869,4.723806,,
+SEA:MGS,Miangas,MGS,Collector,0,,126.5825,5.549561,SEA_0175,True
+SEA:BEO,Beo,BEO,Local Feeder,0,,126.7898,4.228133,,
+SEA:DPN,Dapalan,DPN,Local Feeder,0,,126.8603,4.421553,,
+SEA:ESG,Essang,ESG,Local Feeder,0,,126.7314,4.459822,,
+SEA:KON,Kakorotan,KON,Regional Feeder,0,,127.1579,4.632725,,
+SEA:MGR,Mangarang,MGR,Local Feeder,0,,126.74277618,3.84305364,,
+SEA:MAT,Marampit,MAT,Local Feeder,0,,127.1304,4.731617,,
+SEA:RIS,Rainis,RIS,Local Feeder,0,,126.86239104,4.2343019,,
+SEA:SWG,Sawang,SWG,Local Feeder,0,,125.3936476,2.6800349,,
+SEA:PCE,Pantai Cermin,PCE,Regional Feeder,Active,,98.98620606,3.64862061,,
+SEA:BLG,Belang,BLG,Regional Feeder,0,,124.7858,0.940361,,
+SEA:MKT,Munte/Likupang Barat,MKT,Regional Feeder,0,,125.0132,1.693494,,
+SEA:PLI,Palipi,PLI,Regional Feeder,0,,118.8492,-3.31364,,
+SEA:BDG,Budong-Budong,BDG,Local Feeder,0,,119.18923595,-2.12331239,,
+SEA:0,Menui,0,Local Feeder,Operasi,,123.1328125,-3.5629883,,
+SEA:MUG,Moutong,MUG,Local Feeder,0,,120.0644,-0.47222,,
+SEA:DNA,Donggala,DNA,Collector,0,,119.744,-0.66621,SEA_0176,True
+SEA:BNO,Banemo,BNO,Local Feeder,0,,128.5552,0.322739,,
+SEA:LPI,Lampia,LPI,Collector,0,,121.0691,-2.73966,SEA_0177,True
+SEA:KKK,Pulau Kalukalukuang,KKK,Local Feeder,0,,117.6548,-5.19459,,
+SEA:TBE,Tanjung Beringin,TBE,Regional Feeder,Active,,99.19281006,3.49700928,,
+SEA:PAB,Pulau Sabutung,PAB,Local Feeder,0,,119.434,-4.74853,,
+SEA:SAI,Pulau Sailus,SAI,Local Feeder,0,,117.428,-7.53058,,
+SEA:IUZ,Ujung Jampea,IUZ,Local Feeder,Operasi,,120.7538,-7.07807,,
+SEA:ABA,Air Buaya,ABA,Local Feeder,0,,126.227,-3.17264,,
+SEA:MAF,Mafa,MAF,Local Feeder,Operasi,,127.8908081,0.0692139,,
+SEA:BSI,Bisui,BSI,Local Feeder,0,,128.0823,-0.46596,,
+SEA:KII,Koititi,KII,Local Feeder,0,,127.7845,-0.33057,,
+SEA:PPE,Pasipalele,PPE,Local Feeder,0,,128.1318,-0.73847,,
+SEA:PEL,Pelita,PEL,Local Feeder,0,,128.0176,2.105353,,
+SEA:MHE,Mahaleta,MHE,Local Feeder,0,,128.934,-8.18935,,
+SEA:ISK,Sagea,ISK,Local Feeder,0,,128.3513,0.401331,,
+SEA:SEO,Sepo,SEO,Local Feeder,0,,128.3521,0.401083,,
+SEA:ITW,Tepeleo,ITW,Local Feeder,0,,128.7483,0.319494,,
+SEA:DRE,Darume,DRE,Local Feeder,0,,127.9984,1.392392,,
+SEA:KKO,Kao,KKO,Local Feeder,0,,127.9024,1.168008,,
+SEA:LKS,Lerokis,LKS,Local Feeder,0,,126.2973,-7.69273,,
+SEA:IMC,Mangoli,IMC,Local Feeder,0,,125.4506,-1.79806,,
+SEA:BIG,Bastiong,BIG,Regional Feeder,0,,127.3774,0.766358,,
+SEA:TFE,Tifure,TFE,Local Feeder,0,,126.1548,0.970339,,
+SEA:PYH,Gita/ Payahe,PYH,Regional Feeder,0,,127.6229,0.391417,,
+SEA:LSW,Lhokseumawe,LSW,Collector,Active,PT. Pelindo I (Persero) Lhokseumawe,97.03942871,5.24078369,SEA_0178,True
+SEA:IGY,Gudang Arang,IGY,Local Feeder,0,,128.1638,-3.70198,,
+SEA:FOI,Fogi,FOI,Local Feeder,0,,126.0164,-3.20824,,
+SEA:ABL,Ambalau,ABL,Local Feeder,0,,127.1783,-3.82521,,
+SEA:BYG,Batu Goyang,BYG,Local Feeder,0,,134.1298,-6.46141,,
+SEA:BNA,Benjina,BNA,Local Feeder,0,,134.2788,-6.06439,,
+SEA:MLS,Marlasi,MLS,Local Feeder,0,,134.6525,-5.47512,,
+SEA:TEE,Taberfane,TEE,Local Feeder,0,,134.1361,-6.16924,,
+SEA:KXR,Kisar,KXR,Local Feeder,0,,127.1481,-8.07986,,
+SEA:LEI,Leti,LEI,Local Feeder,0,,127.6631,-8.16844,,
+SEA:DMR,Damar,DMR,Local Feeder,0,,128.6649,-7.14361,,
+SEA:PKU,Pekanbaru,PKU,Collector,Active,,101.58599854,0.30999756,,
+SEA:KOG,Kroing,KOG,Local Feeder,0,,129.8569,-7.89672,,
+SEA:LRN,Lurang,LRN,Local Feeder,0,,126.3296,-7.68845,,
+SEA:UIA,Upisera,UIA,Local Feeder,0,,125.9155,-7.74424,,
+SEA:WUR,Wulur,WUR,Local Feeder,0,,128.6637,-7.14284,,
+SEA:KBD,Kobisadar,KBD,Local Feeder,0,,128.9517,-3.29769,,
+SEA:RUH,Saparua/ Haria,RUH,Local Feeder,0,,128.6191,-3.58491,,
+SEA:THH,Tuhaha,THH,Local Feeder,0,,128.689,-3.53449,,
+SEA:ELT,Elat,ELT,Regional Feeder,0,,132.9965,-5.65137,,
+SEA:KNN,Kangean,KNN,Regional Feeder,Active,,115.9052124,-7.10308838,,
+SEA:SEQ,Sungai Pakning,SEQ,Collector,Active,PT. Pelindo I (Persero) Sei Pakning,102.1472168,1.37762451,SEA_0180,True
+SEA:AAT,Adaut,AAT,Local Feeder,0,,131.1125,-8.12884,,
+SEA:LRT,Larat,LRT,Local Feeder,0,,131.7138,-7.15313,,
+SEA:SRX,Seira,SRX,Local Feeder,0,,131.0382,-7.66006,,
+SEA:WRS,Waisarisa,WRS,Local Feeder,0,,128.2483,-3.20556,,
+SEA:MMU,Mumugu,MMU,Local Feeder,0,,138.4629,-4.94095,,
+SEA:TNL,Taniwel,TNL,Local Feeder,0,,128.515,-2.83611,,
+SEA:KSI,Kesui,KSI,Local Feeder,0,,131.675,-4.49914,,
+SEA:ITS,Toyando,ITS,Local Feeder,0,,132.3242,-5.60138,,
+SEA:SKM,Saukorem,SKM,Local Feeder,0,,133.158,-0.56452,,
+SEA:RSK,Ransiki,RSK,Local Feeder,0,,134.20591461,-1.51678595,,
+SEA:BKI,Bengkalis,BKI,Collector,Active,PT. Pelindo I (Persero) Dumai,102.26342773,1.56103516,SEA_0181,True
+SEA:PPM,Pam,PPM,Local Feeder,0,,130.29707561,-0.6690868,,
+SEA:IPW,Pawi,IPW,Local Feeder,0,,131.05451217,-0.34721508,,
+SEA:EGU,Segun,EGU,Local Feeder,0,,131.36725146,-1.31015088,,
+SEA:MEA,Mega,MEA,Local Feeder,0,,140.3238569,-6.43440315,,
+SEA:BYN,Bayun,BYN,Local Feeder,0,,138.4018,-6.18167,,
+SEA:POW,Pulau Owi,POW,Local Feeder,0,,136.2252,-1.24033,,
+SEA:ASI,Asiki,ASI,Local Feeder,0,,140.41046267,-6.66226558,,
+SEA:EEI,Eci,EEI,Local Feeder,0,,139.14855419,-6.11518388,,
+SEA:DAI,Dawai,DAI,Collector,0,,136.4235,-2.20447,SEA_0182,True
+SEA:ANS,Ansus,ANS,Local Feeder,0,,135.8194,-1.74644,,
+SEA:TMD,Tanjung Medang,TMD,Regional Feeder,Active,,101.63623047,2.1116333,,
+SEA:TEO,Pulau Teor,TEO,Local Feeder,0,,131.7351,-4.70347,,
+SEA:JGN,Janggerbun,JGN,Local Feeder,0,,135.77161936,-0.72411588,,
+SEA:ITF,Tanjung Tiram/ karimun,ITF,Regional Feeder,,,99.58316,3.225192,,
+SEA:SGG,Sungsang,SGG,Local Feeder,,,104.9044,-2.3639,,
+SEA:SEB,Sebalang,SEB,Regional Feeder,,,105.3833,-5.58683,,
+SEA:PDE,Pulau Ende,PDE,Local Feeder,,,121.5149,-8.87881,,
+SEA:IKL,Ketapang,IKL,Regional Feeder,,,114.4009,-8.14573,,
+SEA:BPA,Batu Panjang,BPA,Regional Feeder,Active,,101.51403809,1.70819092,,
+SEA:BLA,Bula,BLA,Local Feeder,,,130.4514,-3.06348,,
+SEA:BAI,Bakauheni,BAI,Undefined,Active,,105.75435,-5.870077,,
+SEA:KIL,Kilo,KIL,Collector,Active,,118.3225306,-8.36798333,SEA_0183,True
+SEA:ENO,Kuala Enok,ENO,Collector,Active,PT. Pelindo I (Persero) Tembilahan,103.40661621,-0.52697754,SEA_0184,True
+SEA:TLN,Tembilahan,TLN,Collector,Active,PT. Pelindo I (Persero) Tembilahan,103.19824219,-0.3013916,,
+SEA:SUQ,Sungai Gantung/Guntung,SUQ,Regional Feeder,Active,,103.51019287,0.20501709,,
+SEA:KRN,Keramaian,KRN,Local Feeder,Active,,114.6026001,-5.03717041,,
+SEA:KGQ,Kuala Gaung,KGQ,Regional Feeder,Active,,103.4576416,-0.16918945,,
+SEA:DUM,Dumai,DUM,Main,Active,PT. Pelindo I (Persero) Dumai,101.4576416,1.68719482,SEA_0186,True
+SEA:PLM,Palembang,PLM,Main,Active,,104.76080322,-2.99169922,,
+SEA:PES,Pulau Sebesi,PES,Local Feeder,Active,,105.4951531,-5.93506719,,
+SEA:RAS,P. Raas,RAS,Local Feeder,Active,,114.62518311,-7.15429687,,
+SEA:MLH,Malahayati,MLH,Collector,Active,PT. Pelindo I (Persero) Malahayati,95.52642822,5.59521484,SEA_0188,True
+SEA:MEJ,Masuji,MEJ,Undefined,Active,,105.75158691,-4.14526367,,
+SEA:PGX,Pangkal Balam,PGX,Collector,Active,PT. Pelindo II (Persero) Pangkal Balam,106.12982178,-2.0982666,SEA_0189,True
+SEA:LBI,Bintuhan,LBI,Collector,Active,,103.4130249,-4.84320068,SEA_0190,True
+SEA:PNJ,Panjang,PNJ,Main,Active,PT. Pelindo II (Persero) Panjang,105.31939697,-5.46606445,SEA_0191,True
+SEA:TBG,Teluk Betung,TBG,Regional Feeder,Active,,105.25140381,-5.48699951,,
+SEA:TPK,Tapaktuan,TPK,Regional Feeder,Active,,97.17938232,3.25402832,,

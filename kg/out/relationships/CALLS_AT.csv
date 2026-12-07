@@ -1,0 +1,158 @@
+from_type,from_key,to_type,to_key,seq
+ShippingService,PELNI:0:NGGAPULU,SeaPort,SEA:ZRI,1
+ShippingService,PELNI:0:NGGAPULU,SeaPort,SEA:BIK,2
+ShippingService,PELNI:1:NGGAPULU,SeaPort,SEA:ZRI,1
+ShippingService,PELNI:2:NGGAPULU,SeaPort,SEA:MSN,1
+ShippingService,PELNI:2:NGGAPULU,SeaPort,SEA:MKW,2
+ShippingService,PELNI:3:NGGAPULU,SeaPort,SEA:BIT,1
+ShippingService,PELNI:3:NGGAPULU,SeaPort,SEA:BIG,2
+ShippingService,PELNI:4:NGGAPULU,SeaPort,SEA:BIT,1
+ShippingService,PELNI:4:NGGAPULU,SeaPort,SEA:WNQ,2
+ShippingService,PELNI:5:NGGAPULU,SeaPort,SEA:MKW,1
+ShippingService,PELNI:5:NGGAPULU,SeaPort,SEA:MSN,2
+ShippingService,PELNI:5:NGGAPULU,SeaPort,SEA:SOQ,3
+ShippingService,PELNI:6:NGGAPULU,SeaPort,SEA:SOQ,1
+ShippingService,PELNI:6:NGGAPULU,SeaPort,SEA:BIG,2
+ShippingService,PELNI:7:NGGAPULU,SeaPort,SEA:WNQ,1
+ShippingService,PELNI:7:NGGAPULU,SeaPort,SEA:DNA,2
+ShippingService,PELNI:7:NGGAPULU,SeaPort,SEA:BPN,3
+ShippingService,PELNI:8:NGGAPULU,SeaPort,SEA:BPN,1
+ShippingService,PELNI:8:NGGAPULU,SeaPort,SEA:GRE,2
+ShippingService,PELNI:8:NGGAPULU,SeaPort,SEA:SUB,3
+ShippingService,PELNI:9:NGGAPULU,SeaPort,SEA:SUB,1
+ShippingService,PELNI:9:NGGAPULU,SeaPort,SEA:GRE,2
+ShippingService,PELNI:9:NGGAPULU,SeaPort,SEA:JKT,3
+ShippingService,PELNI:10:LABOBAR,SeaPort,SEA:DJJ,1
+ShippingService,PELNI:11:LABOBAR,SeaPort,SEA:MSN,1
+ShippingService,PELNI:11:LABOBAR,SeaPort,SEA:MKW,2
+ShippingService,PELNI:12:LABOBAR,SeaPort,SEA:MKW,1
+ShippingService,PELNI:12:LABOBAR,SeaPort,SEA:MSN,2
+ShippingService,PELNI:12:LABOBAR,SeaPort,SEA:SOQ,3
+ShippingService,PELNI:13:LABOBAR,SeaPort,SEA:SOQ,1
+ShippingService,PELNI:13:LABOBAR,SeaPort,SEA:MAK,2
+ShippingService,PELNI:14:LABOBAR,SeaPort,SEA:MAK,1
+ShippingService,PELNI:14:LABOBAR,SeaPort,SEA:GRE,2
+ShippingService,PELNI:14:LABOBAR,SeaPort,SEA:SUB,3
+ShippingService,PELNI:15:UMSINI,SeaPort,SEA:BPN,1
+ShippingService,PELNI:15:UMSINI,SeaPort,SEA:MAK,2
+ShippingService,PELNI:15:UMSINI,SeaPort,SEA:BAU,3
+ShippingService,PELNI:15:UMSINI,SeaPort,SEA:DNA,4
+ShippingService,PELNI:15:UMSINI,SeaPort,SEA:WNQ,5
+ShippingService,PELNI:15:UMSINI,SeaPort,SEA:TRK,6
+ShippingService,PELNI:15:UMSINI,SeaPort,SEA:NNX,7
+ShippingService,PELNI:15:UMSINI,SeaPort,SEA:TLI,8
+ShippingService,PELNI:16:KERINCI,SeaPort,SEA:BAU,1
+ShippingService,PELNI:16:KERINCI,SeaPort,SEA:MAK,2
+ShippingService,PELNI:16:KERINCI,SeaPort,SEA:PAP,3
+ShippingService,PELNI:16:KERINCI,SeaPort,SEA:BPN,4
+ShippingService,PELNI:16:KERINCI,SeaPort,SEA:TRK,5
+ShippingService,PELNI:16:KERINCI,SeaPort,SEA:NNX,6
+ShippingService,PELNI:17:TIDAR,SeaPort,SEA:MAK,1
+ShippingService,PELNI:17:TIDAR,SeaPort,SEA:GRE,2
+ShippingService,PELNI:17:TIDAR,SeaPort,SEA:SUB,3
+ShippingService,PELNI:17:TIDAR,SeaPort,SEA:PAP,4
+ShippingService,PELNI:17:TIDAR,SeaPort,SEA:WNQ,5
+ShippingService,PELNI:17:TIDAR,SeaPort,SEA:BPN,6
+ShippingService,PELNI:17:TIDAR,SeaPort,SEA:NNX,7
+ShippingService,PELNI:17:TIDAR,SeaPort,SEA:TRK,8
+ShippingService,PELNI:18:DOBONSOLO,SeaPort,SEA:SUB,1
+ShippingService,PELNI:18:DOBONSOLO,SeaPort,SEA:GRE,2
+ShippingService,PELNI:18:DOBONSOLO,SeaPort,SEA:JKT,3
+ShippingService,PELNI:18:DOBONSOLO,SeaPort,SEA:PAP,4
+ShippingService,PELNI:18:DOBONSOLO,SeaPort,SEA:BPN,5
+ShippingService,PELNI:18:DOBONSOLO,SeaPort,SEA:WNQ,6
+ShippingService,PELNI:18:DOBONSOLO,SeaPort,SEA:DNA,7
+ShippingService,PELNI:18:DOBONSOLO,SeaPort,SEA:TLI,8
+ShippingService,PELNI:18:DOBONSOLO,SeaPort,SEA:TRK,9
+ShippingService,PELNI:18:DOBONSOLO,SeaPort,SEA:NNX,10
+ShippingService,PELNI:19:CIREMAI,SeaPort,SEA:TUA,1
+ShippingService,PELNI:19:CIREMAI,SeaPort,SEA:KNG,2
+ShippingService,PELNI:19:CIREMAI,SeaPort,SEA:FKQ,3
+ShippingService,PELNI:19:CIREMAI,SeaPort,SEA:BAU,4
+ShippingService,PELNI:19:CIREMAI,SeaPort,SEA:KDT,5
+ShippingService,PELNI:19:CIREMAI,SeaPort,SEA:IGY,6
+ShippingService,PELNI:19:CIREMAI,SeaPort,SEA:AMQ,7
+ShippingService,PELNI:19:CIREMAI,SeaPort,SEA:NDA,8
+ShippingService,PELNI:19:CIREMAI,SeaPort,SEA:MAK,9
+ShippingService,PELNI:19:CIREMAI,SeaPort,SEA:GRE,10
+ShippingService,PELNI:19:CIREMAI,SeaPort,SEA:SUB,11
+ShippingService,PELNI:19:CIREMAI,SeaPort,SEA:KID,12
+ShippingService,PELNI:20:LAMBELU,SeaPort,SEA:BAU,1
+ShippingService,PELNI:20:LAMBELU,SeaPort,SEA:KID,2
+ShippingService,PELNI:20:LAMBELU,SeaPort,SEA:KDT,3
+ShippingService,PELNI:20:LAMBELU,SeaPort,SEA:NAM,4
+ShippingService,PELNI:20:LAMBELU,SeaPort,SEA:BIG,5
+ShippingService,PELNI:21:SINABUNG,SeaPort,SEA:BIG,1
+ShippingService,PELNI:21:SINABUNG,SeaPort,SEA:BIT,2
+ShippingService,PELNI:22:SINABUNG,SeaPort,SEA:ZRI,1
+ShippingService,PELNI:22:SINABUNG,SeaPort,SEA:DJJ,2
+ShippingService,PELNI:23:SINABUNG,SeaPort,SEA:BAU,1
+ShippingService,PELNI:24:SINABUNG,SeaPort,SEA:MAK,1
+ShippingService,PELNI:24:SINABUNG,SeaPort,SEA:SRG,2
+ShippingService,PELNI:25:SINABUNG,SeaPort,SEA:MAK,1
+ShippingService,PELNI:26:SINABUNG,SeaPort,SEA:JKT,1
+ShippingService,PELNI:26:SINABUNG,SeaPort,SEA:SRG,2
+ShippingService,PELNI:27:SINABUNG,SeaPort,SEA:ZRI,1
+ShippingService,PELNI:27:SINABUNG,SeaPort,SEA:BIK,2
+ShippingService,PELNI:28:DOROLONDA,SeaPort,SEA:MSN,1
+ShippingService,PELNI:28:DOROLONDA,SeaPort,SEA:MKW,2
+ShippingService,PELNI:29:SINABUNG,SeaPort,SEA:BIK,1
+ShippingService,PELNI:29:SINABUNG,SeaPort,SEA:MSN,2
+ShippingService,PELNI:29:SINABUNG,SeaPort,SEA:MKW,3
+ShippingService,PELNI:30:SINABUNG,SeaPort,SEA:MKW,1
+ShippingService,PELNI:30:SINABUNG,SeaPort,SEA:MSN,2
+ShippingService,PELNI:30:SINABUNG,SeaPort,SEA:SOQ,3
+ShippingService,PELNI:31:SINABUNG,SeaPort,SEA:SOQ,1
+ShippingService,PELNI:31:SINABUNG,SeaPort,SEA:BIG,2
+ShippingService,PELNI:32:SINABUNG,SeaPort,SEA:BIT,1
+ShippingService,PELNI:32:SINABUNG,SeaPort,SEA:BGG,2
+ShippingService,PELNI:33:SINABUNG,SeaPort,SEA:BGG,1
+ShippingService,PELNI:33:SINABUNG,SeaPort,SEA:KDT,2
+ShippingService,PELNI:33:SINABUNG,SeaPort,SEA:BAU,3
+ShippingService,PELNI:34:KELUD,SeaPort,SEA:BLW,1
+ShippingService,PELNI:34:KELUD,SeaPort,SEA:IBX,2
+ShippingService,PELNI:34:KELUD,SeaPort,SEA:TSH,3
+ShippingService,PELNI:35:KELUD,SeaPort,SEA:TSH,1
+ShippingService,PELNI:35:KELUD,SeaPort,SEA:IBX,2
+ShippingService,PELNI:35:KELUD,SeaPort,SEA:BTM,3
+ShippingService,PELNI:36:KELUD,SeaPort,SEA:BTM,1
+ShippingService,PELNI:36:KELUD,SeaPort,SEA:JKT,2
+ShippingService,PELNI:37:BUKIT SIGUNTANG,SeaPort,SEA:SUB,1
+ShippingService,PELNI:37:BUKIT SIGUNTANG,SeaPort,SEA:IGY,2
+ShippingService,PELNI:37:BUKIT SIGUNTANG,SeaPort,SEA:AMQ,3
+ShippingService,PELNI:38:BUKIT SIGUNTANG,SeaPort,SEA:SUB,1
+ShippingService,PELNI:38:BUKIT SIGUNTANG,SeaPort,SEA:JKT,2
+ShippingService,PELNI:39:BUKIT SIGUNTANG,SeaPort,SEA:BAU,1
+ShippingService,PELNI:40:BUKIT SIGUNTANG,SeaPort,SEA:BAU,1
+ShippingService,PELNI:40:BUKIT SIGUNTANG,SeaPort,SEA:MAK,2
+ShippingService,PELNI:40:BUKIT SIGUNTANG,SeaPort,SEA:GRE,3
+ShippingService,PELNI:41:BUKIT SIGUNTANG,SeaPort,SEA:AMQ,1
+ShippingService,PELNI:41:BUKIT SIGUNTANG,SeaPort,SEA:IGY,2
+ShippingService,PELNI:41:BUKIT SIGUNTANG,SeaPort,SEA:BAU,3
+ShippingService,PELNI:42:BUKIT SIGUNTANG,SeaPort,SEA:SOQ,1
+ShippingService,PELNI:42:BUKIT SIGUNTANG,SeaPort,SEA:SET,2
+ShippingService,PELNI:42:BUKIT SIGUNTANG,SeaPort,SEA:FKQ,3
+ShippingService,PELNI:42:BUKIT SIGUNTANG,SeaPort,SEA:KUR,4
+ShippingService,PELNI:42:BUKIT SIGUNTANG,SeaPort,SEA:NDA,5
+ShippingService,PELNI:42:BUKIT SIGUNTANG,SeaPort,SEA:IGY,6
+ShippingService,PELNI:42:BUKIT SIGUNTANG,SeaPort,SEA:AMQ,7
+ShippingService,PELNI:43:DOROLONDA,SeaPort,SEA:DJJ,1
+ShippingService,PELNI:43:DOROLONDA,SeaPort,SEA:ZRI,2
+ShippingService,PELNI:44:DOROLONDA,SeaPort,SEA:ZRI,1
+ShippingService,PELNI:45:DOROLONDA,SeaPort,SEA:MKW,1
+ShippingService,PELNI:45:DOROLONDA,SeaPort,SEA:MSN,2
+ShippingService,PELNI:45:DOROLONDA,SeaPort,SEA:SOQ,3
+ShippingService,PELNI:46:DOROLONDA,SeaPort,SEA:FKQ,1
+ShippingService,PELNI:46:DOROLONDA,SeaPort,SEA:SET,2
+ShippingService,PELNI:46:DOROLONDA,SeaPort,SEA:SOQ,3
+ShippingService,PELNI:47:DOROLONDA,SeaPort,SEA:MAK,1
+ShippingService,PELNI:47:DOROLONDA,SeaPort,SEA:GRE,2
+ShippingService,PELNI:47:DOROLONDA,SeaPort,SEA:SUB,3
+ShippingService,PELNI:48:DOROLONDA,SeaPort,SEA:MAK,1
+ShippingService,PELNI:48:DOROLONDA,SeaPort,SEA:IGY,2
+ShippingService,PELNI:48:DOROLONDA,SeaPort,SEA:AMQ,3
+ShippingService,PELNI:49:DOROLONDA,SeaPort,SEA:AMQ,1
+ShippingService,PELNI:49:DOROLONDA,SeaPort,SEA:IGY,2
+ShippingService,PELNI:49:DOROLONDA,SeaPort,SEA:FKQ,3
+ShippingService,PELNI:50:NGGAPULU,SeaPort,SEA:DJJ,1
+ShippingService,PELNI:50:NGGAPULU,SeaPort,SEA:BIK,2

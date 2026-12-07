@@ -1,0 +1,252 @@
+kg_key,name,class,crossing,status,lon,lat,net_term_id,in_network
+FERRY:1.0,Balohan,1.0,Balohan - Ulee Lheue,Operasi,95.347,5.827139,FERRY_0001,True
+FERRY:2.0,Ulee lhue,1.0,"Ulee Lheue-Balohan , Ulee Lheue - Lamteng , Ulee Lheue - Serapung",Operasi,95.293694,5.564722,FERRY_0002,True
+FERRY:3.0,Lamteng,1.0,Lamteng - Ulee lhue,Operasi,95.1581747,5.6421735,FERRY_0003,True
+FERRY:4.0,Meulaboh,1.0,Meulaboh - Sinabang,Operasi,96.0384737,4.2095566,,
+FERRY:5.0,Labuhan Haji,1.0,Labuhan Haji-Sinabang,Operasi,96.997833,3.54725,,
+FERRY:6.0,Sinabang,2.0,"Sinabang - Meulaboh , Sinabang - Singkil , Sinabang - Calang, Sinabang - Labuhan Haji",Operasi,96.403437,2.455581,,
+FERRY:7.0,Singkil,1.0,"Singkil - Gunung Sitoli , Singkil - Pulau Banyak , Singkil - Sinabang",Operasi,97.81275,2.268972,FERRY_0007,True
+FERRY:8.0,Pulau Banyak,2.0,Pulau Banyak - Singkil,Operasi,97.408061,2.297525,FERRY_0008,True
+FERRY:9.0,Sibolga,1.0,"Sibolga - Gunung Sitoli , Sibolga - Teluk Dalam",Operasi,98.791056,1.729083,FERRY_0009,True
+FERRY:10.0,Gunung Sitoli,1.0,"Gunung Sitoli - Singkil , Gunung Sitoli - Sibolga",Operasi,97.685675,1.183862,,
+FERRY:11.0,Teluk Dalam,1.0,"Teluk Dalam - Sibolga , Teluk Dalam - Pulau Telo",Operasi,97.819266,0.556415,FERRY_0011,True
+FERRY:12.0,Pulau Telo,3.0,Pulau Telo - Teluk Dalam,Operasi,98.284772,-0.049664,FERRY_0012,True
+FERRY:13.0,Teluk Bungus / Padang,1.0,"Padang  - Sikakap, Padang  - Tua Pejat , Padang  - Sikabaluan , Padang  - Siberut",Operasi,100.3995,-1.030056,FERRY_0013,True
+FERRY:14.0,Siberut,3.0,"Siberut - Padang , Siberut - Tuapejat",Operasi,99.196446,-1.561278,,
+FERRY:16.0,Sikakap,2.0,"Sikakap - Tuapejat , Sikakap - Padang",Operasi,100.202578,-2.7756298,,
+FERRY:17.0,Tanjung Balai Karimun,1.0,"Tanjung Balai Karimun - Kundur , Tanjung Balai Karimun - Tanjung Pinang , Tanjung Balai Karimun - Telaga Punggur , Tanjung Balai Karimun - Sei Selari , Tanjung Balai Karimun - Selat Belia",Operasi,103.353151,1.006421,FERRY_0016,True
+FERRY:18.0,Telaga Punggur,1.0,"Telaga Punggur - Tanjung Uban , Telaga Punggur - Tanjung Balai Karimun , Telaga Punggur - Dabo , Telaga Punggur - Sei Selari , Telaga Punggur - Kuala Tungkal",Operasi,104.131574,1.033615,FERRY_0017,True
+FERRY:19.0,Tanjung Uban,1.0,"Tanjung Uban - Tambelan , Tanjung Uban - Telaga Punggur , Tanjung Uban - Matak",Operasi,104.219667,1.061806,FERRY_0018,True
+FERRY:20.0,Dabo / Jagoh,2.0,"Dabo - Telaga Punggur , Dabo - Penarik , Dabo - Kuala Tungkal , Dabo - Tanjung Pinang",Operasi,104.465417,-0.341333,FERRY_0019,True
+FERRY:21.0,Tanjung Pinang / Dompak,2.0,"Tanjung Pinang/Dompak - Dabo , Tanjung Pinang/Dompak -Tanjung Balai Karimun",Operasi,104.48318485,0.86723989,FERRY_0020,True
+FERRY:22.0,Selat Belia,2.0,Selat Belia - Tanjung Balai Karimun,Operasi,103.376541,0.897318,FERRY_0021,True
+FERRY:23.0,Penarik / Pulau Lingga,2.0,Penarik - Dabo,Operasi,104.520472,-0.274694,FERRY_0022,True
+FERRY:24.0,Matak,1.0,"Matak - Tanjung Uban , Matak - Midai",Operasi,106.240794,3.325819,FERRY_0023,True
+FERRY:25.0,Penagi / Selat Lampah,1.0,"Penagi -Subi, Penagi  - Midai.",Operasi,108.389289,3.893816,,
+FERRY:26.0,Tambelan,1.0,"Tambelan - Sintete , Tambelan - Tanjung Uban",Operasi,107.548396,0.975965,FERRY_0025,True
+FERRY:27.0,Letung,,,Rencana,105.814652,2.906466,,
+FERRY:28.0,Sedanau,2.0,,Konstruksi,108.039138,3.796694,,
+FERRY:29.0,Bengkalis / Air Putih,2.0,Air Putih - Sei Selari,Operasi,102.138306,1.452231,FERRY_0028,True
+FERRY:30.0,Mengkapan,1.0,,Operasi,102.251111,0.967778,FERRY_0029,True
+FERRY:31.0,Tanjung Kapal / Rupat,2.0,Rupat - Dumai,Operasi,101.457882,1.725548,FERRY_0030,True
+FERRY:32.0,Sei Selari,2.0,"Sei Selari - Air Putih , Sei Selari - Telaga Punggur , Sei Selari - Tanjung Balai Karimun , sei Selari - Kampung Balak",Operasi,102.147861,1.378139,FERRY_0031,True
+FERRY:33.0,Kampung Balak,1.0,"Kampung Balak - Sei Selari , Kampung Balak - Alai Insit",Operasi,102.462496,0.93035,,
+FERRY:34.0,Dumai,1.0,"Dumai - Rupat , Dumai - Alai Insit",Operasi,101.416139,1.694333,FERRY_0033,True
+FERRY:35.0,Pecah Buyung,2.0,Pecah Buyung - Alai Insit,Operasi,102.665928,1.017772,FERRY_0034,True
+FERRY:36.0,Pulau Padang / Sagu-sagu Lukit,2.0,,Konstruksi,102.331371,0.962722,,
+FERRY:37.0,Alai Insit,2.0,"Alai Insit - Kampung Balak , Alai Insit - Dumai , Alai Insit - Pecah Buyung",Operasi,102.666664,0.998179,FERRY_0036,True
+FERRY:38.0,Tanjung Api-Api,1.0,Tanjung Api Api - Tanjung Kalian,Operasi,104.805314,-2.3726,FERRY_0037,True
+FERRY:39.0,Kuala Tungkal,1.0,"Kuala Tungkal - Dabo, Kuala Tungkal - Telaga Punggur",Operasi,103.48346,-0.805386,FERRY_0038,True
+FERRY:40.0,Pulau Baai,1.0,Bengkulu - Enggano,Operasi,102.305889,-3.904056,FERRY_0039,True
+FERRY:41.0,Kahyapu,3.0,Enggano - Bengkulu,Operasi,102.37875,-5.428056,FERRY_0040,True
+FERRY:42.0,Bakauheni,1.0,Bakauheni - Merak,Operasi,105.754384,-5.868682,FERRY_0041,True
+FERRY:43.0,Muntok / Tanjung Kalian,1.0,Tanjung Kalian - Tanjung Api-Api,Operasi,105.132848,-2.083956,FERRY_0042,True
+FERRY:44.0,Sadai,1.0,Sadai - Tanjung Ru,Operasi,106.739186,-3.005436,,
+FERRY:45.0,Tanjung Ru,1.0,Tanjung Ru - Sadai,Operasi,107.530638,-2.936221,,
+FERRY:46.0,Manggar,1.0,,Belum Operasi,108.289889,-2.84825,,
+FERRY:47.0,Tanjung Nyato / Mendanau,2.0,,Operasi,107.47596,-2.890748,,
+FERRY:48.0,Majingklak,2.0,,Operasi,108.8005405,-7.6739092,,
+FERRY:49.0,Kendal,1.0,Kendal - Kumai,Operasi,110.287203,-6.91876,,
+FERRY:50.0,Jepara,1.0,Jepara - Karimun Jawa,Operasi,110.647607,-6.590733,FERRY_0049,True
+FERRY:51.0,Karimun Jawa,3.0,Karimun Jawa - Jepara,Operasi,110.440224,-5.883953,FERRY_0050,True
+FERRY:52.0,Pulau Parang,3.0,,Operasi,110.241374,-5.752397,FERRY_0051,True
+FERRY:53.0,Genting,3.0,,Operasi,110.601539,-5.844989,FERRY_0052,True
+FERRY:55.0,Pulau Panjang,3.0,,Operasi,110.630973,-6.577634,,
+FERRY:56.0,Paciran / Lamongan,1.0,Paciran - Bahaur,Operasi,112.3663667,-6.8676101,FERRY_0054,True
+FERRY:57.0,Bawean,2.0,Bawean - Gresik,Operasi,112.6489114,-5.8488767,FERRY_0055,True
+FERRY:58.0,Kamal,1.0,Kamal - Ujung,Operasi,112.72212,-7.175062,FERRY_0056,True
+FERRY:59.0,Ujung,1.0,Ujung - Kamal,Operasi,112.734773,-7.198072,FERRY_0057,True
+FERRY:60.0,Kalianget,3.0,"Kalianget - Pulau Sapudi , Kalianget - Jangkar , Kalianget - Pulau Raas",Operasi,113.942222,-7.056667,FERRY_0058,True
+FERRY:61.0,Jangkar,3.0,"Jangkar - Kalianget , Jangkar - Pulau Raas , Jangkar - Kangean , Jangkar - Sapudi",Operasi,114.211782,-7.716316,FERRY_0059,True
+FERRY:62.0,Sapeken,3.0,,Operasi,115.704182,-7.008023,FERRY_0060,True
+FERRY:63.0,Pulau Raas,3.0,"Pulau Raas - Kalianget , Pulau Raas - Jangkar",Operasi,114.496105,-7.13707,,
+FERRY:64.0,Kangean,3.0,,Operasi,115.230331,-6.840785,FERRY_0062,True
+FERRY:65.0,Sapudi,3.0,Sapudi - Kalianget,Operasi,114.327171,-7.165406,,
+FERRY:66.0,Ketapang,1.0,"Ketapang - Gilimanuk , Ketapang - Lembar",Operasi,114.400278,-8.142778,FERRY_0064,True
+FERRY:67.0,Merak,1.0,Merak - Bakauheni,Operasi,105.998956,-5.932341,FERRY_0065,True
+FERRY:68.0,Gilimanuk,1.0,Gilimanuk - Ketapang,Operasi,114.437403,-8.16167,FERRY_0066,True
+FERRY:69.0,Padangbai,1.0,"Padangbai - Lembar , Padangbai - Nusa Penida",Operasi,115.508156,-8.532545,FERRY_0067,True
+FERRY:70.0,Mentigi,3.0,Nusa Penida - Padangbai,Operasi,115.553953,-8.672731,FERRY_0068,True
+FERRY:71.0,Gunaksa,1.0,,Belum Operasi,115.433382,-8.572957,FERRY_0069,True
+FERRY:72.0,Bias Munjul,3.0,,Operasi,115.459372,-8.688363,FERRY_0070,True
+FERRY:73.0,Sampalan,996.0,,Operasi,115.55853794,-8.67231329,,
+FERRY:74.0,Lembar,1.0,Lembar - Padangbai,Operasi,116.0777666,-8.7288372,FERRY_0072,True
+FERRY:75.0,Kayangan,1.0,Kayangan - Pototano,Operasi,116.674823,-8.485858,FERRY_0073,True
+FERRY:76.0,Pototano,1.0,Pototano - Kayangan,Operasi,116.831389,-8.521389,FERRY_0074,True
+FERRY:77.0,Sape,1.0,"Sape - Labuhan Bajo , Sape - Waingapu, Sape - Waikelo (Laut)",Operasi,119.020833,-8.573611,FERRY_0075,True
+FERRY:78.0,Waikelo,2.0,,Belum Operasi,119.2296182,-9.3858286,FERRY_0076,True
+FERRY:79.0,Labuhan Bajo,1.0,"Labuhan Bajo - Sape , Labuhan Bajo - Jampea , Labuhan Bajo - Waingapu , Labuhan Bajo - Pulau Padar , Labuhan Bajo - Pantai Pink , Labuhan Bajo - Pulau Komodo",Operasi,119.876708,-8.492196,FERRY_0077,True
+FERRY:80.0,Aimere,1.0,"Aimere - Kupang , Aimere - Waingapu",Operasi,120.855436,-8.842472,FERRY_0078,True
+FERRY:81.0,Waingapu / Kanatang,2.0,"Waingapu - Aimere , Waingapu - Labuhan Bajo, Waingapu - Raijua",Operasi,120.245727,-9.636138,FERRY_0079,True
+FERRY:82.0,Marapokot,1.0,"marapokot - jampea , marapokot - palue",Operasi,121.328956,-8.516763,,
+FERRY:83.0,Seba,1.0,,Operasi,121.840924,-10.488001,FERRY_0081,True
+FERRY:84.0,Bolok,1.0,,Operasi,123.519126,-10.219318,FERRY_0082,True
+FERRY:85.0,Kalabahi,1.0,"Kalabahi - Kupang , Kalabahi - Bakalang , Kalabahi - Pulau Pura, Kalabahi - Teluk Gurita , Kalabahi - Maritaeng",Operasi,124.511932,-8.221416,FERRY_0083,True
+FERRY:86.0,Teluk Gurita,1.0,"Teluk Gurita - kisar , Teluk Gurita - Ilwaki , Teluk Gurita - Kalabahi , Teluk Gurita - Naikliu , Teluk Gurita - Maritaeng",Operasi,124.811174,-9.011999,,
+FERRY:87.0,Hansisi,3.0,Hansisi - Kupang,Operasi,123.497746,-10.182344,FERRY_0085,True
+FERRY:88.0,Adonara / Waiwerang,2.0,"adonara - Lewoleba , adonara - baranusa",Operasi,123.303306,-8.329389,FERRY_0086,True
+FERRY:89.0,Pulau Solor,2.0,"Solor - larantuka , Solor - Lewoleba",Operasi,123.060227,-8.434805,FERRY_0087,True
+FERRY:90.0,Rote / Pantai Baru,3.0,"Rote - Kupang , Pantai Baru - Ndau",Operasi,123.232931,-10.605614,FERRY_0088,True
+FERRY:91.0,Ndao,2.0,Ndau - Pantai Baru,Operasi,122.66934177,-10.8101922,FERRY_0089,True
+FERRY:92.0,Kewapante,2.0,"Kewapante - Palue , Kewapante - Pemana",Operasi,122.294238,-8.64195,FERRY_0090,True
+FERRY:93.0,Pamana,2.0,"Pemana - Kewapante , Pemana - Pulau Besar",Operasi,122.320012,-8.353103,FERRY_0091,True
+FERRY:94.0,Nangakeo (Ende),2.0,"Ende - Kupang , Ende - Sabu",Konstruksi,121.643012,-8.845328,FERRY_0092,True
+FERRY:95.0,Baranusa,1.0,"Baranusa - Bakalang , baranusa - adonara",Operasi,124.09275498,-8.36352207,FERRY_0093,True
+FERRY:96.0,Larantuka / Waibalun,1.0,"larantuka - Kupang , larantuka - Solor",Operasi,122.951251,-8.344953,FERRY_0094,True
+FERRY:97.0,Lewoleba / Lembata,2.0,"Lewoleba - adonara , Lewoleba - Solor",Operasi,123.351166,-8.394195,FERRY_0095,True
+FERRY:98.0,Raijua,2.0,"Raijua - Waingapu , Raijua - Sabu",Konstruksi,121.6341474,-10.6043391,FERRY_0096,True
+FERRY:99.0,Bakalang,2.0,"Bakalang -Baranusa , Bakalang - Kalabahi",Operasi,124.298724,-8.268036,FERRY_0097,True
+FERRY:100.0,Naikliu,2.0,"Naikliu - Teluk Gurita , Naikliu - Kupang",Operasi,123.81415,-9.49862,FERRY_0098,True
+FERRY:101.0,Teluk Batang,3.0,Teluk Batang - Rasau Jaya,Operasi,109.769,-1.0065,,
+FERRY:102.0,Ketapang,1.0,,Belum Operasi,109.95205651,-1.78433907,,
+FERRY:103.0,Sintete,1.0,"Sintete - Serasan , Sintete - Tambelan",Operasi,109.07280964,1.20032868,FERRY_0101,True
+FERRY:105.0,Kumai,1.0,Kumai - Kendal,Operasi,111.76039681,-2.71552142,,
+FERRY:106.0,Pulang Pisau /Bahaur,1.0,Bahaur - Paciran,Operasi,114.117,-3.1727,,
+FERRY:107.0,Batu Licin,1.0,"Batulicin - Garongkong , Batulicin - Tanjung Serdang",Operasi,116.008,-3.4503,FERRY_0104,True
+FERRY:108.0,Tanjung Serdang,2.0,Tanjung Serdang - Batulicin,Operasi,116.042931,-3.474237,,
+FERRY:109.0,Pulau Laut Timur,2.0,Pulau Laut Timur - Pulau Sebuku,Operasi,116.4057749,-3.374467,,
+FERRY:110.0,Sebuku / Teluk Gosong,2.0,Pulau Sebuku-Pulau Laut Timur,Operasi,116.262233,-3.333566,,
+FERRY:111.0,Tarjun,2.0,Tarjun - Stagen,Operasi,116.1217858,-3.2729761,,
+FERRY:112.0,Stagen,3.0,Stagen - Tarjun,Operasi,116.1525345,-3.290293,,
+FERRY:113.0,Kariangau,1.0,Kariangau - Penajam,Operasi,116.818,-1.2015,,
+FERRY:114.0,Penajam,1.0,Penajam - Kariangau,Operasi,116.776972,-1.2433273,,
+FERRY:115.0,Tarakan / Juwata Laut,1.0,"Tarakan - Sebawang ,  Tarakan - Nunukan , Tarakan - Toli-toli, Tarakan - Ancam",Operasi,117.5372428,3.4308564,,
+FERRY:116.0,Ancam,2.0,Ancam - Tarakan,Belum Operasi,117.2473236,3.1185288,,
+FERRY:117.0,Sebatik / Liang Bunyu,2.0,Sebatik - Nunukan,Operasi,117.754322,4.104796,,
+FERRY:118.0,Sei menggaris,2.0,Simanggaris - Nunukan,Operasi,117.317368,4.195242,,
+FERRY:119.0,Nunukan / Sei Jepun,2.0,Nunukan - Simanggaris,Operasi,117.730434,4.076133,,
+FERRY:192.0,Wahai,1.0,"Wahai - Waigama , Wahai - Fak-Fak",Operasi,129.5146529,-2.7945915,,
+FERRY:120.0,Amurang,1.0,Amurang - Pananaru,Operasi,124.54978884,1.19890668,,
+FERRY:121.0,Melonguane,2.0,"Melonguane - Bitung , Melonguane - Pananaru , Melonguane - Likupang, Melonguane - Marampit",Operasi,126.680294,3.993911,,
+FERRY:122.0,Pananaru,2.0,Pananaru - Amurang,Operasi,125.548786,3.435233,,
+FERRY:123.0,Marore,3.0,,Operasi,125.48590122,4.73224339,,
+FERRY:124.0,Likupang,2.0,"Likupang-Pananaru , Likupang – Melonguane , Likupang – Biaro",Operasi,125.012989,1.696875,,
+FERRY:125.0,Bitung,1.0,"Bitung – Lembeh ,  Bitung-Ternate , Bitung-Mangaran , Bitung-Melonguane , Bitung-Tagulandang",Operasi,125.199222,1.442389,,
+FERRY:126.0,Siau / Dago,2.0,"Siau Sawang - Buhias , Siau Sawang - Pananaru , Siau Sawang - Makalehi",Operasi,125.392226,2.682362,,
+FERRY:127.0,Lembeh,3.0,Bitung – Lembeh,Operasi,125.208528,1.432528,,
+FERRY:128.0,Biaro,2.0,"Biaro - Likupang ,  Biaro - Tagulandang",Operasi,125.363589,2.1269677,,
+FERRY:129.0,Tagulandang,3.0,Tagulandang - Biaro,Operasi,125.417117,2.368472,,
+FERRY:130.0,Musi / Lirung,3.0,Musi - Mangaran,Operasi,126.681715,3.947828,,
+FERRY:131.0,Marampit,3.0,"Marampit - Melonguane , Marampit - Miangas",Operasi,127.1223262,4.7316388,,
+FERRY:132.0,Miangas,1.0,,Operasi,126.5776154,5.550197,,
+FERRY:133.0,Kawaluso,3.0,,Operasi,125.3206341,4.2296785,,
+FERRY:134.0,Kabaruan / Mangarang,2.0,,Operasi,126.745408,3.8150284,,
+FERRY:135.0,Gorontalo,1.0,"gorontalo - pagimana , Gorontalo - Wakai",Operasi,123.0700982,0.4979126,,
+FERRY:136.0,Marisa,1.0,marisa - dolong,Operasi,122.1087871,0.4858438,,
+FERRY:137.0,Toli-Toli,1.0,Toli-toli Tarakan,Operasi,120.809339,1.037826,,
+FERRY:138.0,Taipa,1.0,Taipa - Kariangau (Balikpapan),Operasi,119.858307,-0.779081,,
+FERRY:139.0,Parigi/ Toboli,2.0,,Operasi,120.0963751,-0.7037735,,
+FERRY:140.0,Uebone /Ampana,1.0,,Operasi,121.659286,-0.913238,,
+FERRY:141.0,Wakai,3.0,Wakai - Gorontalo,Operasi,121.87157368,-0.41452168,,
+FERRY:142.0,Kolonodale,2.0,Kolonedale-Baturube,Operasi,121.34833,-1.963503,,
+FERRY:143.0,Baturube,2.0,Baturube - Kolonedale,Operasi,121.80596,-1.731481,,
+FERRY:144.0,Pagimana,1.0,pagimana - gorontalo,Operasi,122.659351,-0.796216,,
+FERRY:145.0,Luwuk,1.0,"Luwuk - Salakan , Luwuk - Banggai",Operasi,122.7968435,-0.9517132,,
+FERRY:146.0,Banggai,1.0,banggai - bobong,Operasi,123.4921794,-1.6037332,,
+FERRY:147.0,Salakan,1.0,Salakan - Luwuk,Operasi,123.289681,-1.30904,,
+FERRY:148.0,Boniton,3.0,,Operasi,123.443545,-1.50841,,
+FERRY:149.0,Saiyong,1.0,Saiyong (Salakan) - Luwuk,Operasi,123.2713557,-1.3725606,,
+FERRY:150.0,Garongkong,1.0,"Garongkong - Batulicin , Garongkong - Paciran",Operasi,119.611736,-4.379097,,
+FERRY:151.0,Siwa,1.0,Siwa - Lasusua,Operasi,120.430422,-3.681725,,
+FERRY:152.0,Bajoe,1.0,Bajoe - Kolaka,Operasi,120.405177,-4.546726,,
+FERRY:153.0,Bira,1.0,Bira - Sikeli,Operasi,120.465278,-5.605278,,
+FERRY:154.0,Patumbukan,2.0,,Operasi,120.495389,-6.390583,,
+FERRY:155.0,Pamatata,2.0,Pamatata - Bira,Operasi,120.517611,-5.835198,,
+FERRY:156.0,Takabonerate (Pulau Kayuadi),3.0,,Konstruksi,120.7963056,-6.7841606,,
+FERRY:158.0,Pasilambena ( Pulau Kalaotoa),,,,121.7978937,-7.4099977,,
+FERRY:159.0,Mamuju,1.0,,Operasi,118.867372,-2.675047,,
+FERRY:160.0,Lasusua / tobaku,1.0,Siwa - Lasusua,Operasi,120.887392,-3.41462,,
+FERRY:161.0,Kolaka,1.0,Kolaka - Bajoe,Operasi,121.587268,-4.058169,,
+FERRY:162.0,Langara / wawonii,2.0,,Operasi,122.991342,-4.020141,,
+FERRY:163.0,Kendari,2.0,,Operasi,122.578974,-3.972619,,
+FERRY:164.0,Torobulu,2.0,Torobulu - Tampo,Operasi,122.454249,-4.445357,,
+FERRY:165.0,Tolandona,2.0,Tolandona - Bau Bau,Operasi,122.6166686,-5.3663425,,
+FERRY:166.0,Dongkala,2.0,"Dongkala - Bau Bau , Dongkala - Mawasangka , Dongkala - Kasipute",Operasi,122.0491832,-5.3183134,,
+FERRY:167.0,Tondasi,2.0,Tondasi - Kasipute,Operasi,122.373988,-4.74047,,
+FERRY:168.0,Bau Bau,2.0,"Bau Bau - Kadatua , Bau Bau - Dongkala , Bau Bau - Tolandona",Operasi,122.615833,-5.457222,,
+FERRY:169.0,Tampo,2.0,Tampo - Torobulu,Operasi,122.708705,-4.625218,,
+FERRY:170.0,Waara/ Wamengkoli,2.0,,Operasi,122.599992,-5.427207,,
+FERRY:171.0,Mawasangka,2.0,Mawasangka - Dongkala,Operasi,122.287338,-5.282604,,
+FERRY:172.0,Kamaru,2.0,"Kamaru - Kaledupa , Kamaru - Wanci",Operasi,123.068387,-5.176799,,
+FERRY:173.0,Amalengo,2.0,Amalengo - Labuan,Operasi,122.851629,-4.419576,,
+FERRY:174.0,Labuan,2.0,Labuan - Amalengo,Operasi,122.9044812,-4.4719461,,
+FERRY:175.0,Wanci,2.0,Wanci - Kamaru,Operasi,123.5350376,-5.3383367,,
+FERRY:176.0,Sikeli,2.0,"Sikeli - Bira , Sikeli - Kasipute",Operasi,121.794774,-5.262335,,
+FERRY:177.0,Bombana,2.0,,Operasi,122.064752,-4.773455,,
+FERRY:178.0,Raha,2.0,Raha - Pure,Operasi,122.734869,-4.861033,,
+FERRY:179.0,Pure,2.0,Pure - Raha,Operasi,122.831438,-4.897074,,
+FERRY:180.0,Kaledupa,2.0,"Kaledupa - Tomia , Kaledupa - Kamaru",Operasi,123.770398,-5.508851,,
+FERRY:181.0,Tomia,2.0,"Tomia - Kaledupa , Tomia - Binongko",Operasi,123.8935493,-5.7358859,,
+FERRY:182.0,Binongko,2.0,Binongko - Tomia,Operasi,123.9777299,-5.9108126,,
+FERRY:183.0,Pulau Siompu,3.0,,Operasi,122.536897,-5.630093,,
+FERRY:184.0,Pulau Kadatua,3.0,Kadatua - Bau Bau,Operasi,122.5208138,-5.5066483,,
+FERRY:185.0,Namlea,1.0,"Namlea - Kayeli , Namlea - Galala , Namlea - Teluk Bara , Namlea - Manipa",Operasi,127.0867528,-3.2684694,,
+FERRY:186.0,Teluk Bara,1.0,"Teluk Bara - Namlea , Teluk Bara - Sanana",Operasi,126.224306,-3.169755,,
+FERRY:187.0,Galala,2.0,"Galala - Namlea, Galala - Ambalau",Operasi,128.2049562,-3.6620586,,
+FERRY:188.0,Poka,2.0,,Operasi,128.199524,-3.656461,,
+FERRY:189.0,Geser,1.0,"Geser - Gorom , Geser - Air Nanang",Operasi,130.9026612,-3.8811027,,
+FERRY:190.0,Waipirit,1.0,Waipirit - Hunimua,Operasi,128.341345,-3.336012,,
+FERRY:191.0,Waisala,2.0,,Operasi,127.9443856,-3.1291507,,
+FERRY:193.0,Hunimua,1.0,Hunimua - Waipirit,Operasi,128.3457622,-3.5100662,,
+FERRY:194.0,Saparua / Umeputih,2.0,,Operasi,128.579786,-3.494048,,
+FERRY:195.0,Jazirah Salahutu / Waai,2.0,waai - kailolo,Operasi,128.326029,-3.557367,,
+FERRY:196.0,Letwurung,1.0,,Operasi,129.861806,-7.897889,,
+FERRY:197.0,Lakor,1.0,,Operasi,128.0951074,-8.2160746,,
+FERRY:198.0,Kisar/Wonreli,1.0,"kisar - Teluk Gurita , kisar -leti , kisar -  moa",Operasi,127.1483656,-8.0840421,,
+FERRY:199.0,Ilwaki,1.0,Ilwaki - Teluk Gurita,Operasi,126.403825,-7.928133,,
+FERRY:200.0,Waeriang / Haruku,2.0,,Operasi,128.418333,-3.547,,
+FERRY:201.0,Nusa Laut / Nalahia,2.0,"Nalahia - Ume Putih , Nalahia - Amahai",Operasi,128.790227,-3.64504,,
+FERRY:202.0,Larat,1.0,"Larat - Tual , Larat - Wunlah , Larat - Yaru,",Operasi,131.714742,-7.150773,,
+FERRY:203.0,Saumlaki,1.0,"saumlaki - Dobo , saumlaki - Seira, saumlaki - adaut",Operasi,131.2919785,-7.9810857,FERRY_0199,True
+FERRY:204.0,Tayando / heniar,1.0,,Operasi,132.3247663,-5.6013935,,
+FERRY:205.0,Tual,1.0,"Tual - Dobo , Tual - Kaimana",Operasi,132.7430588,-5.6313368,,
+FERRY:206.0,Dobo,1.0,"Dobo - Benjina , Dobo - Saumlaki , Dobo - Marlesi , Dobo - Serwatu , Dobo - Tual , Dobo - Pomako",Operasi,134.2388944,-5.7584939,,
+FERRY:207.0,Benjina,1.0,Benjina - Dobo,Operasi,134.2861955,-6.0617346,,
+FERRY:208.0,Lamerang,3.0,Lamerang - Dobo,Operasi,134.238952,-5.746539,,
+FERRY:209.0,Airnanang,1.0,Air Nanang - Geser,Operasi,130.8218094,-3.8260851,,
+FERRY:210.0,Amahai,2.0,Amahai -Nalahia,Operasi,128.9501205,-3.3015137,,
+FERRY:211.0,Gorom,1.0,"gorom - geser , gorom - kesui",Operasi,131.4404447,-4.0523779,,
+FERRY:212.0,Wunlah,3.0,"wunlah - larat , wunlah - seira",Operasi,131.4387598,-7.3235276,,
+FERRY:213.0,Teor,2.0,,Konstruksi,131.7592071,-4.7376209,,
+FERRY:214.0,Kesui,3.0,"Kesui -Kur , Kesui - Teor, Kesui - Gorom",Operasi,131.660464,-4.483859,,
+FERRY:215.0,Wailey,2.0,wailey - umeputih,Konstruksi,128.620419,-3.4319659,,
+FERRY:216.0,Leti,1.0,leti - kisar,Konstruksi,127.7103417,-8.1622946,,
+FERRY:217.0,Moa,1.0,moa - kisar,Konstruksi,127.7865441,-8.1555443,,
+FERRY:218.0,Elat,2.0,,Konstruksi,133.001654,-5.6474763,,
+FERRY:219.0,Tobelo,2.0,tobelo - subaim,Operasi,128.01511,1.723332,,
+FERRY:220.0,Doro Kao,2.0,,Operasi,127.991626,1.345884,,
+FERRY:221.0,Daruba,2.0,"Daruba - Dodola, Daruba - Tobelo , Daruba - Zumzum (Laut) , Daruba - Koloray (Laut)",Operasi,128.2810057,2.0160001,,
+FERRY:222.0,Bastiong,1.0,"Bastiong - Rum , Bastiong - Sidangole , Bastiong - Batang Dua , Bastiong - Sofifi , Bastiong - Moti",Operasi,127.375853,0.76375,,
+FERRY:223.0,Kayoa,2.0,"Kayoa - Babang , Kayoa - Makian",Operasi,127.445684,0.119941,,
+FERRY:224.0,Makian,2.0,"Makian - Moti , Makian - Kayoa",Operasi,127.439012,0.331039,,
+FERRY:225.0,Saketa,2.0,Saketa - Babang,Operasi,127.845445,-0.359017,,
+FERRY:226.0,Babang,1.0,"Babang - Kayoa , Babang - Saketa",Operasi,127.6011251,-0.6209536,,
+FERRY:227.0,Patani,1.0,"patani - gebe , patani - weda",Operasi,128.750931,0.280992,,
+FERRY:228.0,Gebe,1.0,"gebe -gag , gebe - patani",Operasi,129.427145,-0.077152,,
+FERRY:229.0,Sidangole,2.0,Sidangole - Bastiong,Operasi,127.501065,0.892174,,
+FERRY:230.0,Rum,2.0,Rum - Bastiong,Operasi,127.385889,0.737228,,
+FERRY:231.0,Sofifi,1.0,Sofifi - Dowora,Operasi,127.577455,0.753677,,
+FERRY:232.0,Subaim,2.0,subaim - tobelo,Operasi,128.132608,1.125777,,
+FERRY:233.0,Mangole,1.0,mangole - bobong,Operasi,125.914786,-1.938318,,
+FERRY:234.0,Sanana,1.0,"sanana - obi , Sanana - Teluk Bara",Operasi,125.949831,-1.988292,,
+FERRY:235.0,Obi,2.0,obi - sanana,Operasi,127.666125,-1.347106,,
+FERRY:236.0,Batang Dua / Kramat,2.0,Batang Dua - Bastiong,Operasi,126.3994677,1.3173173,,
+FERRY:237.0,Bobong,2.0,"bobong - mangole , bobong - banggai",Operasi,124.383092,-1.951101,,
+FERRY:238.0,Moti,2.0,"Moti - Makian , Moti - Bastiong",Operasi,127.41963,0.475711,,
+FERRY:239.0,Weda,3.0,Weda - Patani,Konstruksi,127.87278,0.317567,,
+FERRY:240.0,Dowora,996.0,Dowora - Sofifi,Operasi,127.455992,0.692888,,
+FERRY:241.0,Mokmer,1.0,Biak - Manokwari,Operasi,136.148609,-1.198355,,
+FERRY:242.0,Kabuena,1.0,,Operasi,136.276957,-1.882559,,
+FERRY:243.0,Nabire,1.0,Nabire - Wasior,Operasi,135.582612,-3.237903,,
+FERRY:245.0,Kelapalima Merauke,1.0,,Operasi,140.419083,-8.476528,,
+FERRY:247.0,Waigeo (Raja Ampat),1.0,waigeo - sorong,Operasi,130.877918,-0.409583,,
+FERRY:248.0,Klademak,2.0,,Operasi,131.2703278,-0.8880765,,
+FERRY:249.0,Arar (sorong),1.0,,Operasi,131.242563,-1.024186,,
+FERRY:250.0,Manokwari / Marampa,1.0,Manokwari - Biak,Operasi,134.039836,-0.904595,,
+FERRY:251.0,Tanjung Udang Fak-Fak,1.0,Fak-fak - Wahai,Belum Operasi,132.21689,-2.923883,,
+FERRY:252.0,Foley,2.0,,Operasi,130.40013,-1.763597,,
+FERRY:253.0,Wasior,2.0,Wasior - Nabire,Operasi,134.5220023,-2.8002873,,
+FERRY:254.0,Salawati,3.0,,Operasi,131.074634,-1.051442,,
+FERRY:255.0,Batanta,2.0,,Operasi,130.678406,-0.804462,,
+FERRY:256.0,Kaimana,1.0,,Konstruksi,133.70403,-3.619337,,
+FERRY:None,tersus Usulan PT DMI,2.0,"Karimun Jawa - Nyamuk , Parang - Nyamuk",Konstruksi,116.0616594,-8.7500581,FERRY_0264,True

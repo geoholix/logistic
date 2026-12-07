@@ -1,0 +1,13 @@
+{
+  "name": "multimodal-logistics-explorer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Indonesia multimodal freight route planner + logistics knowledge graph + AI assistant (ArcGIS Maps SDK for JavaScript 5.2)",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "entity_types": {
+    "SeaPort": {
+      "count": 632,
+      "spatial": true,
+      "properties": [
+        "kg_key",
+        "name",
+        "code",
+        "hierarchy",
+        "status",
+        "operator",
+        "lon",
+        "lat",
+        "net_term_id",
+        "in_network"
+      ]
+    },
+    "Province": {
+      "count": 38,
+      "spatial": false,
+      "properties": [
+        "kg_key",
+        "name"
+      ]
+    },
+    "Regency": {
+      "count": 480,
+      "spatial": false,
+      "properties": [
+        "kg_key",
+        "name",
+        "province"
+      ]
+    },
+    "Organization": {
+      "count": 812,
+      "spatial": false,
+      "properties": [
+        "kg_key",
+        "name",
+        "org_type"
+      ]
+    },
+    "SpecialTerminal": {
+      "count": 1957,
+      "spatial": true,
+      "properties": [
+        "kg_key",
+        "name",
+        "category",
+        "owner",
+        "lon",
+        "lat"
+      ]
+    },
+    "Sector": {
+      "count": 23,
+      "spatial": false,
+      "properties": [
+        "kg_key",
+        "name"
+      ]
+    },
+    "FerryPort": {
+      "count": 251,
+      "spatial": true,
+      "properties": [
+        "kg_key",
+        "name",
+        "class",
+        "crossing",
+        "status",
+        "lon",
+        "lat",
+        "net_term_id",
+        "in_network"
+      ]
+    },
+    "RailStation": {
+      "count": 901,
+      "spatial": true,
+      "properties": [
+        "kg_key",
+        "name",
+        "code",
+        "class",
+        "function",
+        "status",
+        "operating_area",
+        "lon",
+        "lat",
+        "net_term_id",
+        "in_network"
+      ]
+    },
+    "Airport": {
+      "count": 254,
+      "spatial": true,
+      "properties": [
+        "kg_key",
+        "name",
+        "iata",
+        "status_int",
+        "lon",
+        "lat",
+        "net_term_id",
+        "in_network"
+      ]
+    },
+    "RoadTerminal": {
+      "count": 128,
+      "spatial": true,
+      "properties": [
+        "kg_key",
+        "name",
+        "terminal_type",
+        "class",
+        "operator",
+        "lon",
+        "lat"
+      ]
+    },
+    "ColdStorage": {
+      "count": 129,
+      "spatial": true,
+      "properties": [
+        "kg_key",
+        "name",
+        "capacity",
+        "storage_type",
+        "lon",
+        "lat"
+      ]
+    },
+    "RailWarehouse": {
+      "count": 5,
+      "spatial": true,
+      "properties": [
+        "kg_key",
+        "name",
+        "owner",
+        "function",
+        "lon",
+        "lat"
+      ]
+    },
+    "RailFreightService": {
+      "count": 58,
+      "spatial": false,
+      "properties": [
+        "kg_key",
+        "name",
+        "commodities",
+        "tons_per_year",
+        "ton_km"
+      ]
+    },
+    "Commodity": {
+      "count": 9,
+      "spatial": false,
+      "properties": [
+        "kg_key",
+        "name"
+      ]
+    },
+    "ShippingService": {
+      "count": 51,
+      "spatial": false,
+      "properties": [
+        "kg_key",
+        "name",
+        "vessel",
+        "operator",
+        "route_name"
+      ]
+    },
+    "RouteScenario": {
+      "count": 6,
+      "spatial": false,
+      "properties": [
+        "kg_key",
+        "name",
+        "origin",
+        "destination",
+        "tonnage",
+        "chain",
+        "feasible",
+        "km",
+        "hours",
+        "cost_rp_per_ton",
+        "cost_rp_total",
+        "note"
+      ]
+    }
+  },
+  "relationship_types": {
+    "PART_OF": {
+      "count": 478,
+      "properties": [],
+      "pairs": [
+        "Regency->Province"
+      ]
+    },
+    "LOCATED_IN": {
+      "count": 4136,
+      "properties": [],
+      "pairs": [
+        "Airport->Regency",
+        "ColdStorage->Regency",
+        "FerryPort->Regency",
+        "RailStation->Regency",
+        "RailWarehouse->Regency",
+        "SeaPort->Regency",
+        "SpecialTerminal->Province",
+        "SpecialTerminal->Regency"
+      ]
+    },
+    "OPERATED_BY": {
+      "count": 1035,
+      "properties": [],
+      "pairs": [
+        "RailStation->Organization",
+        "SeaPort->Organization",
+        "ShippingService->Organization"
+      ]
+    },
+    "IN_SECTOR": {
+      "count": 1957,
+      "properties": [],
+      "pairs": [
+        "SpecialTerminal->Sector"
+      ]
+    },
+    "OWNED_BY": {
+      "count": 1494,
+      "properties": [],
+      "pairs": [
+        "SpecialTerminal->Organization"
+      ]
+    },
+    "AIR_ROUTE": {
+      "count": 166,
+      "properties": [
+        "route_id",
+        "service_type"
+      ],
+      "pairs": [
+        "Airport->Airport"
+      ]
+    },
+    "ORIGIN": {
+      "count": 58,
+      "properties": [],
+      "pairs": [
+        "RailFreightService->RailStation"
+      ]
+    },
+    "DESTINATION": {
+      "count": 57,
+      "properties": [],
+      "pairs": [
+        "RailFreightService->RailStation"
+      ]
+    },
+    "CARRIES": {
+      "count": 65,
+      "properties": [],
+      "pairs": [
+        "RailFreightService->Commodity"
+      ]
+    },
+    "CALLS_AT": {
+      "count": 157,
+      "properties": [
+        "seq"
+      ],
+      "pairs": [
+        "ShippingService->SeaPort"
+      ]
+    },
+    "CONNECTS_TO": {
+      "count": 1051,
+      "properties": [
+        "mode",
+        "name",
+        "km",
+        "minutes",
+        "cost_rp_ton",
+        "gencost_rp_ton",
+        "one_way"
+      ],
+      "pairs": [
+        "Airport->Airport",
+        "FerryPort->FerryPort",
+        "RailStation->RailStation",
+        "SeaPort->SeaPort"
+      ]
+    },
+    "TRANSFER_NEAR": {
+      "count": 354,
+      "properties": [
+        "distance_km",
+        "transfer"
+      ],
+      "pairs": [
+        "FerryPort->RailStation",
+        "SeaPort->Airport",
+        "SeaPort->FerryPort",
+        "SeaPort->RailStation"
+      ]
+    },
+    "USES_HUB": {
+      "count": 20,
+      "properties": [
+        "seq"
+      ],
+      "pairs": [
+        "RouteScenario->Airport",
+        "RouteScenario->FerryPort",
+        "RouteScenario->RailStation",
+        "RouteScenario->SeaPort"
+      ]
+    }
+  },
+  "dropped_dangling_relationships": {
+    "PART_OF": 0,
+    "LOCATED_IN": 0,
+    "OPERATED_BY": 0,
+    "IN_SECTOR": 0,
+    "OWNED_BY": 0,
+    "AIR_ROUTE": 0,
+    "ORIGIN": 0,
+    "DESTINATION": 1,
+    "CARRIES": 0,
+    "CALLS_AT": 0,
+    "CONNECTS_TO": 0,
+    "TRANSFER_NEAR": 0,
+    "USES_HUB": 0
+  }
+}

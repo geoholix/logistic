@@ -1,0 +1,481 @@
+kg_key,name,province
+BALI|KARANGASEM,Karangasem,Bali
+JAWA TIMUR|SITUBONDO,Situbondo,Jawa Timur
+SUMATERA UTARA|TAPANULI TENGAH,Tapanuli Tengah,Sumatera Utara
+SUMATERA BARAT|KOTA PADANG,Kota Padang,Sumatera Barat
+ACEH|KOTA LANGSA,Kota Langsa,Aceh
+SUMATERA BARAT|PASAMAN BARAT,Pasaman Barat,Sumatera Barat
+JAMBI|TANJUNG JABUNG TIMUR,Tanjung Jabung Timur,Jambi
+SUMATERA BARAT|PESISIR SELATAN,Pesisir Selatan,Sumatera Barat
+ACEH|ACEH JAYA,Aceh Jaya,Aceh
+ACEH|ACEH BARAT,Aceh Barat,Aceh
+LAMPUNG|TANGGAMUS,Tanggamus,Lampung
+RIAU|INDRAGIRI HULU,Indragiri Hulu,Riau
+RIAU|KEPULAUAN MERANTI,Kepulauan Meranti,Riau
+JAWA TIMUR|PACITAN,Pacitan,Jawa Timur
+KEPULAUAN RIAU|KEPULAUAN ANAMBAS,Kepulauan Anambas,Kepulauan Riau
+ACEH|ACEH SINGKIL,Aceh Singkil,Aceh
+ACEH|KOTA SABANG,Kota Sabang,Aceh
+SUMATERA UTARA|KOTA TANJUNG BALAI,Kota Tanjung Balai,Sumatera Utara
+BENGKULU|KOTA BENGKULU,Kota Bengkulu,Bengkulu
+JAMBI|TANJUNG JABUNG BARAT,Tanjung Jabung Barat,Jambi
+KEPULAUAN RIAU|KOTA BATAM,Kota Batam,Kepulauan Riau
+JAWA TIMUR|KOTA SURABAYA,Kota Surabaya,Jawa Timur
+KEPULAUAN RIAU|NATUNA,Natuna,Kepulauan Riau
+KEPULAUAN BANGKA BELITUNG|BELITUNG TIMUR,Belitung Timur,Kepulauan Bangka Belitung
+KEPULAUAN BANGKA BELITUNG|BANGKA BARAT,Bangka Barat,Kepulauan Bangka Belitung
+SUMATERA BARAT|KEPULAUAN MENTAWAI,Kepulauan Mentawai,Sumatera Barat
+KEPULAUAN BANGKA BELITUNG|BANGKA SELATAN,Bangka Selatan,Kepulauan Bangka Belitung
+JAWA TIMUR|LAMONGAN,Lamongan,Jawa Timur
+SUMATERA UTARA|LABUHANBATU,Labuhanbatu,Sumatera Utara
+KEPULAUAN BANGKA BELITUNG|BELITUNG,Belitung,Kepulauan Bangka Belitung
+RIAU|SIAK,Siak,Riau
+SUMATERA UTARA|KOTA SIBOLGA,Kota Sibolga,Sumatera Utara
+ACEH|SIMEULUE,Simeulue,Aceh
+SUMATERA UTARA|KOTA MEDAN,Kota Medan,Sumatera Utara
+SUMATERA UTARA|KOTA GUNUNGSITOLI,Kota Gunungsitoli,Sumatera Utara
+SUMATERA UTARA|NIAS BARAT,Nias Barat,Sumatera Utara
+SUMATERA UTARA|NIAS UTARA,Nias Utara,Sumatera Utara
+SUMATERA UTARA|NIAS SELATAN,Nias Selatan,Sumatera Utara
+KALIMANTAN TIMUR|KOTA BALIKPAPAN,Kota Balikpapan,Kalimantan Timur
+KALIMANTAN SELATAN|KOTA BANJARMASIN,Kota Banjarmasin,Kalimantan Selatan
+JAWA TENGAH|BATANG,Batang,Jawa Tengah
+KALIMANTAN TIMUR|PASER,Paser,Kalimantan Timur
+KALIMANTAN TIMUR|KUTAI TIMUR,Kutai Timur,Kalimantan Timur
+KALIMANTAN BARAT|SAMBAS,Sambas,Kalimantan Barat
+KALIMANTAN TIMUR|BERAU,Berau,Kalimantan Timur
+KALIMANTAN SELATAN|KOTABARU,Kotabaru,Kalimantan Selatan
+JAWA TIMUR|BANGKALAN,Bangkalan,Jawa Timur
+KALIMANTAN UTARA|NUNUKAN,Nunukan,Kalimantan Utara
+KALIMANTAN SELATAN|TANAH BUMBU,Tanah Bumbu,Kalimantan Selatan
+JAWA TENGAH|JEPARA,Jepara,Jawa Tengah
+KALIMANTAN TIMUR|KUTAI KARTANEGARA,Kutai Kartanegara,Kalimantan Timur
+KALIMANTAN UTARA|BULUNGAN,Bulungan,Kalimantan Utara
+KALIMANTAN TIMUR|KOTA SAMARINDA,Kota Samarinda,Kalimantan Timur
+KALIMANTAN BARAT|KOTA PONTIANAK,Kota Pontianak,Kalimantan Barat
+KALIMANTAN UTARA|KOTA TARAKAN,Kota Tarakan,Kalimantan Utara
+KALIMANTAN BARAT|KOTA SINGKAWANG,Kota Singkawang,Kalimantan Barat
+KALIMANTAN BARAT|KAYONG UTARA,Kayong Utara,Kalimantan Barat
+KALIMANTAN TIMUR|KOTA BONTANG,Kota Bontang,Kalimantan Timur
+KALIMANTAN UTARA|TANA TIDUNG,Tana Tidung,Kalimantan Utara
+BANTEN|SERANG,Serang,Banten
+BANTEN|TANGERANG,Tangerang,Banten
+BANTEN|PANDEGLANG,Pandeglang,Banten
+JAWA BARAT|SUKABUMI,Sukabumi,Jawa Barat
+BANTEN|KOTA CILEGON,Kota Cilegon,Banten
+JAWA TENGAH|CILACAP,Cilacap,Jawa Tengah
+BANTEN|KOTA SERANG,Kota Serang,Banten
+DKI JAKARTA|KOTA JAKARTA UTARA,Kota Jakarta Utara,Dki Jakarta
+JAWA BARAT|KOTA CIREBON,Kota Cirebon,Jawa Barat
+JAWA TIMUR|SAMPANG,Sampang,Jawa Timur
+JAWA BARAT|INDRAMAYU,Indramayu,Jawa Barat
+JAWA BARAT|PANGANDARAN,Pangandaran,Jawa Barat
+JAWA BARAT|SUBANG,Subang,Jawa Barat
+NUSA TENGGARA TIMUR|FLORES TIMUR,Flores Timur,Nusa Tenggara Timur
+NUSA TENGGARA BARAT|LOMBOK TIMUR,Lombok Timur,Nusa Tenggara Barat
+NUSA TENGGARA TIMUR|NGADA,Ngada,Nusa Tenggara Timur
+NUSA TENGGARA TIMUR|SIKKA,Sikka,Nusa Tenggara Timur
+JAWA TENGAH|KOTA SEMARANG,Kota Semarang,Jawa Tengah
+NUSA TENGGARA TIMUR|ALOR,Alor,Nusa Tenggara Timur
+NUSA TENGGARA TIMUR|TIMOR TENGAH SELATAN,Timor Tengah Selatan,Nusa Tenggara Timur
+NUSA TENGGARA TIMUR|LEMBATA,Lembata,Nusa Tenggara Timur
+JAWA TIMUR|PAMEKASAN,Pamekasan,Jawa Timur
+NUSA TENGGARA BARAT|SUMBAWA,Sumbawa,Nusa Tenggara Barat
+NUSA TENGGARA BARAT|LOMBOK UTARA,Lombok Utara,Nusa Tenggara Barat
+NUSA TENGGARA TIMUR|TIMOR TENGAH UTARA,Timor Tengah Utara,Nusa Tenggara Timur
+NUSA TENGGARA TIMUR|NAGEKEO,Nagekeo,Nusa Tenggara Timur
+NUSA TENGGARA BARAT|BIMA,Bima,Nusa Tenggara Barat
+NUSA TENGGARA TIMUR|MANGGARAI TIMUR,Manggarai Timur,Nusa Tenggara Timur
+NUSA TENGGARA TIMUR|MANGGARAI,Manggarai,Nusa Tenggara Timur
+NUSA TENGGARA TIMUR|ENDE,Ende,Nusa Tenggara Timur
+NUSA TENGGARA TIMUR|KUPANG,Kupang,Nusa Tenggara Timur
+NUSA TENGGARA TIMUR|SUMBA TIMUR,Sumba Timur,Nusa Tenggara Timur
+NUSA TENGGARA BARAT|LOMBOK BARAT,Lombok Barat,Nusa Tenggara Barat
+NUSA TENGGARA BARAT|DOMPU,Dompu,Nusa Tenggara Barat
+JAWA TIMUR|PROBOLINGGO,Probolinggo,Jawa Timur
+NUSA TENGGARA TIMUR|SUMBA BARAT,Sumba Barat,Nusa Tenggara Timur
+NUSA TENGGARA TIMUR|BELU,Belu,Nusa Tenggara Timur
+NUSA TENGGARA TIMUR|KOTA KUPANG,Kota Kupang,Nusa Tenggara Timur
+NUSA TENGGARA TIMUR|MANGGARAI BARAT,Manggarai Barat,Nusa Tenggara Timur
+NUSA TENGGARA TIMUR|ROTE NDAO,Rote Ndao,Nusa Tenggara Timur
+JAWA TENGAH|KENDAL,Kendal,Jawa Tengah
+NUSA TENGGARA BARAT|KOTA BIMA,Kota Bima,Nusa Tenggara Barat
+NUSA TENGGARA TIMUR|SUMBA BARAT DAYA,Sumba Barat Daya,Nusa Tenggara Timur
+SULAWESI SELATAN|JENEPONTO,Jeneponto,Sulawesi Selatan
+NUSA TENGGARA BARAT|SUMBAWA BARAT,Sumbawa Barat,Nusa Tenggara Barat
+SULAWESI SELATAN|KEPULAUAN SELAYAR,Kepulauan Selayar,Sulawesi Selatan
+BALI|BULELENG,Buleleng,Bali
+NUSA TENGGARA TIMUR|SABU RAIJUA,Sabu Raijua,Nusa Tenggara Timur
+SULAWESI TENGGARA|BUTON,Buton,Sulawesi Tenggara
+PAPUA|MIMIKA,Mimika,Papua
+PAPUA SELATAN|ASMAT,Asmat,Papua Selatan
+PAPUA SELATAN|MAPPI,Mappi,Papua Selatan
+PAPUA|BIAK NUMFOR,Biak Numfor,Papua
+PAPUA SELATAN|MERAUKE,Merauke,Papua Selatan
+JAWA TIMUR|SUMENEP,Sumenep,Jawa Timur
+PAPUA|JAYAPURA,Jayapura,Papua
+PAPUA|SARMI,Sarmi,Papua
+PAPUA BARAT|RAJA AMPAT,Raja Ampat,Papua Barat
+PAPUA BARAT|SORONG,Sorong,Papua Barat
+PAPUA|KOTA JAYAPURA,Kota Jayapura,Papua
+PAPUA|WAROPEN,Waropen,Papua
+PAPUA|KEPULAUAN YAPEN,Kepulauan Yapen,Papua
+PAPUA BARAT|SORONG SELATAN,Sorong Selatan,Papua Barat
+PAPUA BARAT|TELUK BINTUNI,Teluk Bintuni,Papua Barat
+PAPUA BARAT|KAIMANA,Kaimana,Papua Barat
+JAWA TIMUR|GRESIK,Gresik,Jawa Timur
+PAPUA BARAT|FAK FAK,Fak Fak,Papua Barat
+PAPUA BARAT|MANOKWARI,Manokwari,Papua Barat
+PAPUA|NABIRE,Nabire,Papua
+PAPUA BARAT|KOTA SORONG,Kota Sorong,Papua Barat
+PAPUA|SUPIORI,Supiori,Papua
+PAPUA BARAT|TELUK WONDAMA,Teluk Wondama,Papua Barat
+PAPUA BARAT|TAMBRAUW,Tambrauw,Papua Barat
+PAPUA BARAT|MANOKWARI SELATAN,Manokwari Selatan,Papua Barat
+MALUKU|MALUKU TENGAH,Maluku Tengah,Maluku
+MALUKU UTARA|HALMAHERA SELATAN,Halmahera Selatan,Maluku Utara
+MALUKU UTARA|KOTA TERNATE,Kota Ternate,Maluku Utara
+JAWA TIMUR|BANYUWANGI,Banyuwangi,Jawa Timur
+MALUKU UTARA|HALMAHERA UTARA,Halmahera Utara,Maluku Utara
+BALI|KOTA DENPASAR,Kota Denpasar,Bali
+MALUKU UTARA|HALMAHERA TIMUR,Halmahera Timur,Maluku Utara
+MALUKU|SERAM BAGIAN BARAT,Seram Bagian Barat,Maluku
+MALUKU|KOTA AMBON,Kota Ambon,Maluku
+JAWA TENGAH|PATI,Pati,Jawa Tengah
+MALUKU UTARA|PULAU MOROTAI,Pulau Morotai,Maluku Utara
+MALUKU UTARA|KOTA TIDORE KEPULAUAN,Kota Tidore Kepulauan,Maluku Utara
+JAWA TENGAH|KOTA TEGAL,Kota Tegal,Jawa Tengah
+MALUKU UTARA|HALMAHERA BARAT,Halmahera Barat,Maluku Utara
+MALUKU UTARA|KEPULAUAN SULA,Kepulauan Sula,Maluku Utara
+MALUKU|SERAM BAGIAN TIMUR,Seram Bagian Timur,Maluku
+BALI|KLUNGKUNG,Klungkung,Bali
+MALUKU UTARA|HALMAHERA TENGAH,Halmahera Tengah,Maluku Utara
+MALUKU|BURU SELATAN,Buru Selatan,Maluku
+MALUKU|MALUKU BARAT DAYA,Maluku Barat Daya,Maluku
+JAWA TIMUR|KOTA PASURUAN,Kota Pasuruan,Jawa Timur
+MALUKU|MALUKU TENGGARA BARAT,Maluku Tenggara Barat,Maluku
+MALUKU|BURU,Buru,Maluku
+MALUKU|KEPULAUAN ARU,Kepulauan Aru,Maluku
+MALUKU|KOTA TUAL,Kota Tual,Maluku
+SULAWESI TENGGARA|KOTA KENDARI,Kota Kendari,Sulawesi Tenggara
+SULAWESI UTARA|MINAHASA UTARA,Minahasa Utara,Sulawesi Utara
+SULAWESI SELATAN|BONE,Bone,Sulawesi Selatan
+JAWA TIMUR|KOTA PROBOLINGGO,Kota Probolinggo,Jawa Timur
+SULAWESI TENGAH|TOJO UNA UNA,Tojo Una Una,Sulawesi Tengah
+SULAWESI SELATAN|KOTA PARE PARE,Kota Pare Pare,Sulawesi Selatan
+SULAWESI SELATAN|LUWU,Luwu,Sulawesi Selatan
+SULAWESI SELATAN|PANGKAJENE KEPULAUAN,Pangkajene Kepulauan,Sulawesi Selatan
+SULAWESI SELATAN|BANTAENG,Bantaeng,Sulawesi Selatan
+SULAWESI SELATAN|MAROS,Maros,Sulawesi Selatan
+SULAWESI TENGAH|BANGGAI,Banggai,Sulawesi Tengah
+JAWA TENGAH|PEMALANG,Pemalang,Jawa Tengah
+SULAWESI SELATAN|WAJO,Wajo,Sulawesi Selatan
+SULAWESI TENGGARA|KOTA BAU BAU,Kota Bau Bau,Sulawesi Tenggara
+SULAWESI SELATAN|KOTA MAKASSAR,Kota Makassar,Sulawesi Selatan
+SULAWESI TENGAH|BUOL,Buol,Sulawesi Tengah
+SULAWESI UTARA|BOLAANG MONGONDOW,Bolaang Mongondow,Sulawesi Utara
+SULAWESI TENGGARA|MUNA,Muna,Sulawesi Tenggara
+SULAWESI SELATAN|LUWU UTARA,Luwu Utara,Sulawesi Selatan
+SULAWESI SELATAN|SINJAI,Sinjai,Sulawesi Selatan
+SUMATERA UTARA|LABUHANBATU UTARA,Labuhanbatu Utara,Sumatera Utara
+SULAWESI SELATAN|BULUKUMBA,Bulukumba,Sulawesi Selatan
+SULAWESI UTARA|KOTA MANADO,Kota Manado,Sulawesi Utara
+SULAWESI BARAT|POLEWALI MANDAR,Polewali Mandar,Sulawesi Barat
+SULAWESI SELATAN|PINRANG,Pinrang,Sulawesi Selatan
+SULAWESI TENGAH|TOLI TOLI,Toli Toli,Sulawesi Tengah
+SULAWESI TENGAH|DONGGALA,Donggala,Sulawesi Tengah
+SULAWESI SELATAN|TAKALAR,Takalar,Sulawesi Selatan
+SULAWESI UTARA|KOTA BITUNG,Kota Bitung,Sulawesi Utara
+SULAWESI BARAT|MAMUJU,Mamuju,Sulawesi Barat
+SULAWESI TENGGARA|KOLAKA,Kolaka,Sulawesi Tenggara
+GORONTALO|KOTA GORONTALO,Kota Gorontalo,Gorontalo
+SULAWESI TENGAH|POSO,Poso,Sulawesi Tengah
+SULAWESI TENGGARA|KONAWE UTARA,Konawe Utara,Sulawesi Tenggara
+SULAWESI BARAT|MAJENE,Majene,Sulawesi Barat
+SULAWESI SELATAN|LUWU TIMUR,Luwu Timur,Sulawesi Selatan
+SULAWESI UTARA|KEPULAUAN TALAUD,Kepulauan Talaud,Sulawesi Utara
+GORONTALO|BOALEMO,Boalemo,Gorontalo
+SULAWESI TENGAH|KOTA PALU,Kota Palu,Sulawesi Tengah
+SULAWESI UTARA|KEPULAUAN SIAU TAGULANDANG,Kepulauan Siau Tagulandang,Sulawesi Utara
+BENGKULU|BENGKULU UTARA,Bengkulu Utara,Bengkulu
+SULAWESI SELATAN|BARRU,Barru,Sulawesi Selatan
+SULAWESI TENGAH|PARIGI MOUTONG,Parigi Moutong,Sulawesi Tengah
+GORONTALO|GORONTALO UTARA,Gorontalo Utara,Gorontalo
+SULAWESI SELATAN|KOTA PALOPO,Kota Palopo,Sulawesi Selatan
+SULAWESI BARAT|MAMUJU UTARA,Mamuju Utara,Sulawesi Barat
+SULAWESI TENGAH|BANGGAI KEPULAUAN,Banggai Kepulauan,Sulawesi Tengah
+SUMATERA UTARA|BATU BARA,Batu Bara,Sumatera Utara
+SULAWESI TENGGARA|WAKATOBI,Wakatobi,Sulawesi Tenggara
+SULAWESI TENGGARA|BOMBANA,Bombana,Sulawesi Tenggara
+SULAWESI UTARA|KEPULAUAN SANGIHE,Kepulauan Sangihe,Sulawesi Utara
+SULAWESI TENGGARA|KOLAKA UTARA,Kolaka Utara,Sulawesi Tenggara
+KALIMANTAN BARAT|KETAPANG,Ketapang,Kalimantan Barat
+KALIMANTAN TENGAH|KAPUAS,Kapuas,Kalimantan Tengah
+KALIMANTAN TENGAH|KOTAWARINGIN TIMUR,Kotawaringin Timur,Kalimantan Tengah
+SUMATERA SELATAN|OGAN KOMERING ILIR,Ogan Komering Ilir,Sumatera Selatan
+KALIMANTAN TENGAH|KATINGAN,Katingan,Kalimantan Tengah
+KALIMANTAN TENGAH|KOTAWARINGIN BARAT,Kotawaringin Barat,Kalimantan Tengah
+KALIMANTAN TENGAH|SERUYAN,Seruyan,Kalimantan Tengah
+KALIMANTAN TENGAH|SUKAMARA,Sukamara,Kalimantan Tengah
+KALIMANTAN TENGAH|PULANG PISAU,Pulang Pisau,Kalimantan Tengah
+SULAWESI TENGGARA|KONAWE SELATAN,Konawe Selatan,Sulawesi Tenggara
+ACEH|ACEH BARAT DAYA,Aceh Barat Daya,Aceh
+SULAWESI TENGGARA|KONAWE KEPULAUAN,Konawe Kepulauan,Sulawesi Tenggara
+SULAWESI TENGAH|MOROWALI UTARA,Morowali Utara,Sulawesi Tengah
+JAWA TENGAH|REMBANG,Rembang,Jawa Tengah
+KEPULAUAN RIAU|1,1,Kepulauan Riau
+MALUKU|1,1,Maluku
+SULAWESI TENGAH|1,1,Sulawesi Tengah
+KEPULAUAN BANGKA BELITUNG|1,1,Kepulauan Bangka Belitung
+BALI|1,1,Bali
+SUMATERA UTARA|LANGKAT,Langkat,Sumatera Utara
+SULAWESI UTARA|1,1,Sulawesi Utara
+KALIMANTAN SELATAN|1,1,Kalimantan Selatan
+LAMPUNG|1,1,Lampung
+KALIMANTAN BARAT|1,1,Kalimantan Barat
+JAMBI|1,1,Jambi
+?|1,1,
+KALIMANTAN TENGAH|PALANGKARAYA,Palangkaraya,Kalimantan Tengah
+KEPULAUAN RIAU|KARIMUN,Karimun,Kepulauan Riau
+MALUKU|KEPULAUAN TANIMBAR,Kepulauan Tanimbar,Maluku
+ACEH|PIDIE,Pidie,Aceh
+SUMATERA UTARA|ASAHAN,Asahan,Sumatera Utara
+SUMATERA UTARA|MANDAILING NATAL,Mandailing Natal,Sumatera Utara
+KEPULAUAN RIAU|BATAM,Batam,Kepulauan Riau
+KEPULAUAN RIAU|BINTAN,Bintan,Kepulauan Riau
+KEPULAUAN RIAU|LINGGA,Lingga,Kepulauan Riau
+KEPULAUAN RIAU|TANJUNG PINANG,Tanjung Pinang,Kepulauan Riau
+RIAU|ROKAN HILIR,Rokan Hilir,Riau
+BENGKULU|MUKO MUKO,Muko Muko,Bengkulu
+SUMATERA SELATAN|BANYUASIN,Banyuasin,Sumatera Selatan
+SUMATERA SELATAN|PALEMBANG,Palembang,Sumatera Selatan
+KEPULAUAN BANGKA BELITUNG|BANGKA,Bangka,Kepulauan Bangka Belitung
+LAMPUNG|LAMPUNG SELATAN,Lampung Selatan,Lampung
+JAWA TENGAH|PEKALONGAN,Pekalongan,Jawa Tengah
+NUSA TENGGARA TIMUR|SUMBA TENGAH,Sumba Tengah,Nusa Tenggara Timur
+KALIMANTAN BARAT|MEMPAWAH,Mempawah,Kalimantan Barat
+KALIMANTAN SELATAN|TANAH LAUT,Tanah Laut,Kalimantan Selatan
+SULAWESI UTARA|BOLAANG MONGONDOW SELATAN,Bolaang Mongondow Selatan,Sulawesi Utara
+SULAWESI UTARA|BOLAANG MONGONDOW UTARA,Bolaang Mongondow Utara,Sulawesi Utara
+SULAWESI UTARA|KEPULAUAN SIAU TAGULANDANG BIARO,Kepulauan Siau Tagulandang Biaro,Sulawesi Utara
+ACEH|ACEH TIMUR,Aceh Timur,Aceh
+SUMATERA UTARA|SERDANG BEDAGAI,Serdang Bedagai,Sumatera Utara
+SULAWESI UTARA|MINAHASA TENGGARA,Minahasa Tenggara,Sulawesi Utara
+SULAWESI TENGAH|MOROWALI,Morowali,Sulawesi Tengah
+SULAWESI SELATAN|PANGKAJENE DAN KEPULAUAN,Pangkajene Dan Kepulauan,Sulawesi Selatan
+MALUKU UTARA|TERNATE,Ternate,Maluku Utara
+MALUKU UTARA|TIDORE KEPULAUAN,Tidore Kepulauan,Maluku Utara
+ACEH|KOTA LHOKSEUMAWE,Kota Lhokseumawe,Aceh
+MALUKU|AMBON,Ambon,Maluku
+RIAU|KAMPAR,Kampar,Riau
+MALUKU|MALUKU TENGGARA,Maluku Tenggara,Maluku
+RIAU|BENGKALIS,Bengkalis,Riau
+MALUKU|TUAL,Tual,Maluku
+PAPUA SELATAN|TAMBRAUW,Tambrauw,Papua Selatan
+PAPUA SELATAN|BOVEN DIGOEL,Boven Digoel,Papua Selatan
+RIAU|INDRAGIRI HILIR,Indragiri Hilir,Riau
+RIAU|KOTA DUMAI,Kota Dumai,Riau
+SUMATERA SELATAN|KOTA PALEMBANG,Kota Palembang,Sumatera Selatan
+ACEH|ACEH BESAR,Aceh Besar,Aceh
+LAMPUNG|TULANG BAWANG,Tulang Bawang,Lampung
+KEPULAUAN BANGKA BELITUNG|KOTA PANGKAL PINANG,Kota Pangkal Pinang,Kepulauan Bangka Belitung
+BENGKULU|KAUR,Kaur,Bengkulu
+LAMPUNG|KOTA BANDAR LAMPUNG,Kota Bandar Lampung,Lampung
+ACEH|ACEH SELATAN,Aceh Selatan,Aceh
+ACEH|NAGAN RAYA,Nagan Raya,Aceh
+ACEH|KOTA BANDA ACEH,Kota Banda Aceh,Aceh
+ACEH|SIMEULEU,Simeuleu,Aceh
+KEPULAUAN RIAU|KAB.KARIMUN,Kab.Karimun,Kepulauan Riau
+KEPULAUAN RIAU|KOTA TANJUNG PINANG,Kota Tanjung Pinang,Kepulauan Riau
+LAMPUNG|KAB.LAMPUNG SELATAN,Kab.Lampung Selatan,Lampung
+KEPULAUAN BANGKA BELITUNG|KAB.BELITUNG,Kab.Belitung,Kepulauan Bangka Belitung
+BALI|JEMBRANA,Jembrana,Bali
+KALIMANTAN SELATAN|KOTA BARU,Kota Baru,Kalimantan Selatan
+KALIMANTAN TIMUR|PENAJAM PASER UTARA,Penajam Paser Utara,Kalimantan Timur
+SULAWESI UTARA|MINAHASA SELATAN,Minahasa Selatan,Sulawesi Utara
+SULAWESI UTARA|KEPULAUAN SITARO,Kepulauan Sitaro,Sulawesi Utara
+GORONTALO|GORONTALO,Gorontalo,Gorontalo
+GORONTALO|PAHUWATO,Pahuwato,Gorontalo
+SULAWESI TENGAH|TOLITOLI,Tolitoli,Sulawesi Tengah
+SULAWESI TENGAH|TOJO UNAUNA,Tojo Unauna,Sulawesi Tengah
+SULAWESI SELATAN|SELAYAR,Selayar,Sulawesi Selatan
+SULAWESI TENGGARA|BUTON TENGAH,Buton Tengah,Sulawesi Tenggara
+SULAWESI TENGGARA|MUNA BARAT,Muna Barat,Sulawesi Tenggara
+SULAWESI TENGGARA|KOTA BAUBAU,Kota Baubau,Sulawesi Tenggara
+SULAWESI TENGGARA|BUTON UTARA,Buton Utara,Sulawesi Tenggara
+SULAWESI TENGGARA|BUTON SELATAN,Buton Selatan,Sulawesi Tenggara
+MALUKU UTARA|PULAU TALIABU,Pulau Taliabu,Maluku Utara
+PAPUA|KOTA MERAUKE,Kota Merauke,Papua
+PAPUA BARAT|FAK-FAK,Fak-Fak,Papua Barat
+?|KEPULAUAN MENTAWAI,Kepulauan Mentawai,
+JAWA BARAT|CIAMIS,Ciamis,Jawa Barat
+JAWA BARAT|GARUT,Garut,Jawa Barat
+JAWA BARAT|KOTA TASIKMALAYA,Kota Tasikmalaya,Jawa Barat
+JAWA BARAT|BANDUNG,Bandung,Jawa Barat
+JAWA TENGAH|BREBES,Brebes,Jawa Tengah
+SUMATERA SELATAN|LAHAT,Lahat,Sumatera Selatan
+SUMATERA SELATAN|MUARA ENIM,Muara Enim,Sumatera Selatan
+LAMPUNG|LAMPUNG UTARA,Lampung Utara,Lampung
+SUMATERA BARAT|SIJUNJUNG,Sijunjung,Sumatera Barat
+JAWA BARAT|MAJALENGKA,Majalengka,Jawa Barat
+JAWA BARAT|TASIKMALAYA,Tasikmalaya,Jawa Barat
+SUMATERA SELATAN|OGAN KOMERING ULU,Ogan Komering Ulu,Sumatera Selatan
+SUMATERA BARAT|LIMA PULUH KOTA,Lima Puluh Kota,Sumatera Barat
+DAERAH ISTIMEWA YOGYAKARTA|SLEMAN,Sleman,Daerah Istimewa Yogyakarta
+JAWA TIMUR|KOTA BLITAR,Kota Blitar,Jawa Timur
+JAWA TENGAH|KLATEN,Klaten,Jawa Tengah
+JAWA TENGAH|KARANGANYAR,Karanganyar,Jawa Tengah
+JAWA TIMUR|TULUNGAGUNG,Tulungagung,Jawa Timur
+JAWA TENGAH|KOTA SURAKARTA,Kota Surakarta,Jawa Tengah
+JAWA TENGAH|PURWOREJO,Purworejo,Jawa Tengah
+JAWA TENGAH|BANYUMAS,Banyumas,Jawa Tengah
+SUMATERA BARAT|KOTA PAYAKUMBUH,Kota Payakumbuh,Sumatera Barat
+DKI JAKARTA|KOTA JAKARTA SELATAN,Kota Jakarta Selatan,Dki Jakarta
+JAWA TIMUR|PASURUAN,Pasuruan,Jawa Timur
+DKI JAKARTA|KOTA JAKARTA TIMUR,Kota Jakarta Timur,Dki Jakarta
+SUMATERA SELATAN|OGAN ILIR,Ogan Ilir,Sumatera Selatan
+DKI JAKARTA|KOTA JAKARTA BARAT,Kota Jakarta Barat,Dki Jakarta
+SUMATERA UTARA|KOTA BINJAI,Kota Binjai,Sumatera Utara
+JAWA BARAT|KOTA BANJAR,Kota Banjar,Jawa Barat
+ACEH|ACEH UTARA,Aceh Utara,Aceh
+JAWA BARAT|KOTA BEKASI,Kota Bekasi,Jawa Barat
+JAWA BARAT|KOTA BOGOR,Kota Bogor,Jawa Barat
+BANTEN|KOTA TANGERANG,Kota Tangerang,Banten
+SUMATERA UTARA|DELI SERDANG,Deli Serdang,Sumatera Utara
+JAWA BARAT|PURWAKARTA,Purwakarta,Jawa Barat
+JAWA BARAT|CIANJUR,Cianjur,Jawa Barat
+JAWA BARAT|BANDUNG BARAT,Bandung Barat,Jawa Barat
+JAWA BARAT|CIREBON,Cirebon,Jawa Barat
+JAWA BARAT|BEKASI,Bekasi,Jawa Barat
+JAWA BARAT|BOGOR,Bogor,Jawa Barat
+DKI JAKARTA|KOTA JAKARTA PUSAT,Kota Jakarta Pusat,Dki Jakarta
+JAWA BARAT|KARAWANG,Karawang,Jawa Barat
+JAWA BARAT|KOTA BANDUNG,Kota Bandung,Jawa Barat
+JAWA BARAT|KOTA CIMAHI,Kota Cimahi,Jawa Barat
+JAWA BARAT|KOTA DEPOK,Kota Depok,Jawa Barat
+BANTEN|LEBAK,Lebak,Banten
+SUMATERA BARAT|KOTA PARIAMAN,Kota Pariaman,Sumatera Barat
+SUMATERA UTARA|SIMALUNGUN,Simalungun,Sumatera Utara
+JAWA TENGAH|BLORA,Blora,Jawa Tengah
+JAWA TENGAH|KEBUMEN,Kebumen,Jawa Tengah
+JAWA TENGAH|GROBOGAN,Grobogan,Jawa Tengah
+JAWA TIMUR|SIDOARJO,Sidoarjo,Jawa Timur
+LAMPUNG|WAY KANAN,Way Kanan,Lampung
+ACEH|BIREUEN,Bireuen,Aceh
+JAWA TIMUR|BLITAR,Blitar,Jawa Timur
+JAWA TENGAH|SUKOHARJO,Sukoharjo,Jawa Tengah
+SUMATERA BARAT|PADANG PARIAMAN,Padang Pariaman,Sumatera Barat
+LAMPUNG|LAMPUNG TENGAH,Lampung Tengah,Lampung
+JAWA TIMUR|JOMBANG,Jombang,Jawa Timur
+BANTEN|KOTA TANGERANG SELATAN,Kota Tangerang Selatan,Banten
+JAWA TIMUR|JEMBER,Jember,Jawa Timur
+JAWA TIMUR|KOTA KEDIRI,Kota Kediri,Jawa Timur
+JAWA TIMUR|LUMAJANG,Lumajang,Jawa Timur
+JAWA TIMUR|MALANG,Malang,Jawa Timur
+JAWA TIMUR|BOJONEGORO,Bojonegoro,Jawa Timur
+JAWA TIMUR|KEDIRI,Kediri,Jawa Timur
+JAWA TIMUR|NGANJUK,Nganjuk,Jawa Timur
+SUMATERA SELATAN|KOTA LUBUK LINGGAU,Kota Lubuk Linggau,Sumatera Selatan
+DAERAH ISTIMEWA YOGYAKARTA|KOTA YOGYAKARTA,Kota Yogyakarta,Daerah Istimewa Yogyakarta
+JAWA TIMUR|MAGETAN,Magetan,Jawa Timur
+SUMATERA SELATAN|OGAN ULU TIMUR,Ogan Ulu Timur,Sumatera Selatan
+JAWA TIMUR|NGAWI,Ngawi,Jawa Timur
+JAWA TENGAH|BOYOLALI,Boyolali,Jawa Tengah
+DAERAH ISTIMEWA YOGYAKARTA|KULON PROGO,Kulon Progo,Daerah Istimewa Yogyakarta
+JAWA TIMUR|BONDOWOSO,Bondowoso,Jawa Timur
+JAWA TIMUR|KOTA MALANG,Kota Malang,Jawa Timur
+JAWA TIMUR|PONOROGO,Ponorogo,Jawa Timur
+JAWA TENGAH|WONOGIRI,Wonogiri,Jawa Tengah
+DAERAH ISTIMEWA YOGYAKARTA|BANTUL,Bantul,Daerah Istimewa Yogyakarta
+JAWA TIMUR|KOTA MADIUN,Kota Madiun,Jawa Timur
+JAWA TENGAH|MAGELANG,Magelang,Jawa Tengah
+JAWA TIMUR|MADIUN,Madiun,Jawa Timur
+JAWA TENGAH|SRAGEN,Sragen,Jawa Tengah
+JAWA TENGAH|BANJARNEGARA,Banjarnegara,Jawa Tengah
+JAWA TIMUR|KOTA MOJOKERTO,Kota Mojokerto,Jawa Timur
+JAWA TENGAH|PURBALINGGA,Purbalingga,Jawa Tengah
+JAWA TENGAH|WONOSOBO,Wonosobo,Jawa Tengah
+JAWA TENGAH|SEMARANG,Semarang,Jawa Tengah
+JAWA TENGAH|TEMANGGUNG,Temanggung,Jawa Tengah
+JAWA TENGAH|TEGAL,Tegal,Jawa Tengah
+JAWA TIMUR|TUBAN,Tuban,Jawa Timur
+JAWA TENGAH|DEMAK,Demak,Jawa Tengah
+JAWA BARAT|SUMEDANG,Sumedang,Jawa Barat
+JAWA TENGAH|KOTA PEKALONGAN,Kota Pekalongan,Jawa Tengah
+JAWA TENGAH|KUDUS,Kudus,Jawa Tengah
+SUMATERA SELATAN|EMPAT LAWANG,Empat Lawang,Sumatera Selatan
+SUMATERA SELATAN|KOTA PRABUMULIH,Kota Prabumulih,Sumatera Selatan
+BENGKULU|REJANG LEBONG,Rejang Lebong,Bengkulu
+SUMATERA BARAT|AGAM,Agam,Sumatera Barat
+SUMATERA BARAT|KOTA BUKITTINGGI,Kota Bukittinggi,Sumatera Barat
+SUMATERA BARAT|TANAH DATAR,Tanah Datar,Sumatera Barat
+SUMATERA BARAT|KOTA PADANG PANJANG,Kota Padang Panjang,Sumatera Barat
+SUMATERA BARAT|KOTA SAWAHLUNTO,Kota Sawahlunto,Sumatera Barat
+SUMATERA BARAT|KOTA SOLOK,Kota Solok,Sumatera Barat
+SUMATERA BARAT|SOLOK,Solok,Sumatera Barat
+SUMATERA UTARA|KOTA PEMATANGSIANTAR,Kota Pematangsiantar,Sumatera Utara
+SUMATERA UTARA|KOTA TEBING TINGGI,Kota Tebing Tinggi,Sumatera Utara
+ACEH|ACEH TAMIANG,Aceh Tamiang,Aceh
+NUSA TENGGARA BARAT|LOMBOK TENGAH,Lombok Tengah,Nusa Tenggara Barat
+BALI|BADUNG,Badung,Bali
+PAPUA PEGUNUNGAN|PEGUNUNGAN BINTANG,Pegunungan Bintang,Papua Pegunungan
+PAPUA PEGUNUNGAN|YAHUKIMO,Yahukimo,Papua Pegunungan
+PAPUA TENGAH|MIMIKA,Mimika,Papua Tengah
+PAPUA PEGUNUNGAN|JAYAWIJAYA,Jayawijaya,Papua Pegunungan
+PAPUA TENGAH|DOGIYAI,Dogiyai,Papua Tengah
+PAPUA TENGAH|PUNCAK,Puncak,Papua Tengah
+PAPUA TENGAH|PANIAI,Paniai,Papua Tengah
+PAPUA PEGUNUNGAN|LANNY JAYA,Lanny Jaya,Papua Pegunungan
+PAPUA PEGUNUNGAN|YALIMO,Yalimo,Papua Pegunungan
+PAPUA|KEEROM,Keerom,Papua
+PAPUA TENGAH|PUNCAK JAYA,Puncak Jaya,Papua Tengah
+PAPUA PEGUNUNGAN|TOLIKARA,Tolikara,Papua Pegunungan
+KALIMANTAN SELATAN|KOTA BANJARBARU,Kota Banjarbaru,Kalimantan Selatan
+PAPUA TENGAH|NABIRE,Nabire,Papua Tengah
+PAPUA|MAMBERAMO RAYA,Mamberamo Raya,Papua
+SULAWESI SELATAN|TANA TORAJA,Tana Toraja,Sulawesi Selatan
+KALIMANTAN TENGAH|KOTA PALANGKARAYA,Kota Palangkaraya,Kalimantan Tengah
+KEPULAUAN BANGKA BELITUNG|BANGKA TENGAH,Bangka Tengah,Kepulauan Bangka Belitung
+PAPUA BARAT DAYA|SORONG SELATAN,Sorong Selatan,Papua Barat Daya
+JAMBI|KERINCI,Kerinci,Jambi
+JAMBI|KOTA JAMBI,Kota Jambi,Jambi
+JAMBI|BUNGO,Bungo,Jambi
+PAPUA BARAT DAYA|MAYBRAT,Maybrat,Papua Barat Daya
+KALIMANTAN TENGAH|BARITO UTARA,Barito Utara,Kalimantan Tengah
+PAPUA BARAT DAYA|KOTA SORONG,Kota Sorong,Papua Barat Daya
+PAPUA BARAT DAYA|TAMBRAUW,Tambrauw,Papua Barat Daya
+PAPUA BARAT DAYA|RAJA AMPAT,Raja Ampat,Papua Barat Daya
+KALIMANTAN BARAT|KUBU RAYA,Kubu Raya,Kalimantan Barat
+RIAU|KOTA PEKANBARU,Kota Pekanbaru,Riau
+KALIMANTAN TIMUR|MAHAKAM ULU,Mahakam Ulu,Kalimantan Timur
+KALIMANTAN BARAT|KAPUAS HULU,Kapuas Hulu,Kalimantan Barat
+SUMATERA UTARA|NIAS,Nias,Sumatera Utara
+SUMATERA UTARA|PADANG LAWAS UTARA,Padang Lawas Utara,Sumatera Utara
+KALIMANTAN UTARA|MALINAU,Malinau,Kalimantan Utara
+SUMATERA UTARA|TAPANULI UTARA,Tapanuli Utara,Sumatera Utara
+SUMATERA UTARA|TOBA,Toba,Sumatera Utara
+SULAWESI UTARA|KEP. SIAU TAGULANDANG BIARO,Kep. Siau Tagulandang Biaro,Sulawesi Utara
+ACEH|ACEH TENGGARA,Aceh Tenggara,Aceh
+ACEH|GAYO LUES,Gayo Lues,Aceh
+ACEH|BENER MERIAH,Bener Meriah,Aceh
+PAPUA TENGAH|INTAN JAYA,Intan Jaya,Papua Tengah
+SUMATERA SELATAN|KOTA PAGAR ALAM,Kota Pagar Alam,Sumatera Selatan
+PAPUA PEGUNUNGAN|NDUGA,Nduga,Papua Pegunungan
+ACEH|ACEH TENGAH,Aceh Tengah,Aceh
+GORONTALO|POHUWATO,Pohuwato,Gorontalo
+SULAWESI TENGAH|BANGGAI LAUT,Banggai Laut,Sulawesi Tengah
+SULAWESI BARAT|MAMASA,Mamasa,Sulawesi Barat
+PAPUA PEGUNUNGAN|MAMBERAMO TENGAH,Mamberamo Tengah,Papua Pegunungan
+RIAU|PELALAWAN,Pelalawan,Riau
+KALIMANTAN TENGAH|GUNUNG MAS,Gunung Mas,Kalimantan Tengah
+RIAU|ROKAN HULU,Rokan Hulu,Riau
+KALIMANTAN TENGAH|BARITO SELATAN,Barito Selatan,Kalimantan Tengah
+KALIMANTAN BARAT|SINTANG,Sintang,Kalimantan Barat
+KALIMANTAN TIMUR|KUTAI BARAT,Kutai Barat,Kalimantan Timur
+BALI|TABANAN,Tabanan,Bali
+JAWA TIMUR|TRENGGALEK,Trenggalek,Jawa Timur
+DKI JAKARTA|JAKARTA UTARA,Jakarta Utara,Dki Jakarta
+DKI JAKARTA|JAKARTA SELATAN,Jakarta Selatan,Dki Jakarta
+DAERAH ISTIMEWA YOGYAKARTA|GUNUNGKIDUL,Gunungkidul,Daerah Istimewa Yogyakarta
+SULAWESI TENGGARA|KONAWE,Konawe,Sulawesi Tenggara
+DKI JAKARTA|JAKARTA PUSAT,Jakarta Pusat,Dki Jakarta

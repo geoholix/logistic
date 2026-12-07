@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Multimodal Logistics Explorer — Indonesia</title>
+    <script src="./config.js"></script>
+    <script type="module" src="https://js.arcgis.com/5.2/"></script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <calcite-shell>
+      <!-- ── Header ─────────────────────────────────────────────── -->
+      <calcite-navigation slot="header">
+        <calcite-navigation-logo slot="logo" heading="Multimodal Logistics Explorer"
+          description="Road · ferry · sea · rail · air — Indonesia" icon="freight"></calcite-navigation-logo>
+        <div slot="content-end" class="header-tools">
+          <span id="svc-route" class="svc" data-ok="pending" title="Route service">Route service</span>
+          <span id="svc-kg" class="svc" data-ok="pending" title="Knowledge graph">Knowledge graph</span>
+          <calcite-button id="toggle-assistant" appearance="outline" icon-start="speech-bubbles" kind="brand">AI assistant</calcite-button>
+        </div>
+      </calcite-navigation>
+
+      <!-- ── Left panel ─────────────────────────────────────────── -->
+      <calcite-shell-panel slot="panel-start" id="side-panel">
+        <calcite-panel>
+          <calcite-tabs layout="center" scale="s">
+            <calcite-tab-nav slot="title-group">
+              <calcite-tab-title selected icon-start="route-from" id="tab-route">Plan a route</calcite-tab-title>
+              <calcite-tab-title icon-start="pins" id="tab-multi">Multi-stop</calcite-tab-title>
+              <calcite-tab-title icon-start="link-chart" id="tab-graph">Ask the graph</calcite-tab-title>
+            </calcite-tab-nav>
+
+            <!-- Route planner -->
+            <calcite-tab selected>
+              <div class="panel-head">
+                <span class="eyebrow">Door to door</span>
+                <span class="panel-title">Compare mode chains</span>
+              </div>
+              <calcite-block heading="Trip" expanded>
+                <div class="od-row">
+                  <calcite-icon icon="pin-tear" scale="s" class="od-o"></calcite-icon>
+                  <calcite-select id="origin-scope" class="scope" scale="s" label="Search origin in">
+                    <calcite-option value="all">All</calcite-option>
+                    <calcite-option value="place">Places</calcite-option>
+                    <calcite-option value="SeaPort">Sea ports</calcite-option>
+                    <calcite-option value="FerryPort">Ferry ports</calcite-option>
+                    <calcite-option value="Airport">Airports</calcite-option>
+                    <calcite-option value="RailStation">Rail stations</calcite-option>
+                    <calcite-option value="ColdStorage">Cold storage</calcite-option>
+                    <calcite-option value="SpecialTerminal">Terminals</calcite-option>
+                  </calcite-select>
+                  <calcite-autocomplete id="origin" placeholder="Origin — type a place or facility" scale="s" icon="search" label="Origin"></calcite-autocomplete>
+                  <calcite-action id="pick-origin" icon="cursor-click" text="Pick origin on map" scale="s"></calcite-action>
+                </div>
+                <div id="dest-list" class="dest-list"></div>
+                <div class="dest-tools">
+                  <calcite-button id="add-dest" scale="s" appearance="transparent" icon-start="plus">Add destination</calcite-button>
+                  <calcite-select id="trip-type" scale="s" label="How to visit the destinations" hidden>
+                    <calcite-option value="order">One trip, in this order</calcite-option>
+                    <calcite-option value="best">One trip, best order</calcite-option>
+                    <calcite-option value="separate">Separate trip to each</calcite-option>
+                  </calcite-select>
+                </div>
+                <div class="od-row">
+                  <calcite-icon icon="x-circle" scale="s" class="od-x"></calcite-icon>
+                  <calcite-select id="avoid-scope" class="scope" scale="s" label="Avoid type">
+                    <calcite-option value="FerryPort">Ferry ports</calcite-option>
+                    <calcite-option value="SeaPort">Sea ports</calcite-option>
+                    <calcite-option value="all">All</calcite-option>
+                  </calcite-select>
+                  <calcite-autocomplete id="avoid" placeholder="Optional: avoid a closed port / crossing" scale="s" icon="block" label="Avoid"></calcite-autocomplete>
+                  <calcite-action id="avoid-clear" icon="x" text="Clear avoided facility" scale="s"></calcite-action>
+                </div>
+                <calcite-label layout="inline-space-between" scale="s">Cargo (tons)
+                  <calcite-input-number id="tons" value="20" min="1" max="100000" scale="s" style="width:110px"></calcite-input-number>
+                </calcite-label>
+                <span class="section-label">Travel modes to compare</span>
+                <div id="modes" class="mode-chips"></div>
+                <calcite-button id="solve" icon-start="route-to" width="full">Compare routes</calcite-button>
+                <span id="route-msg" class="muted small"></span>
+              </calcite-block>
+              <calcite-block id="results-block" heading="Results" description="Click a row to see its chain in the graph." expanded hidden>
+                <div id="results"></div>
+                <div id="legs" class="legs"></div>
+              </calcite-block>
+            </calcite-tab>
+
+            <!-- Multi-stop (VRP etc.) -->
+            <calcite-tab>
+              <div class="panel-head">
+                <span class="eyebrow">Fleet &amp; network analysis</span>
+                <span class="panel-title">Multi-stop routing</span>
+              </div>
+              <calcite-block heading="1 · What do you want to analyse?" expanded>
+                <calcite-segmented-control id="ms-type" layout="vertical" width="full" scale="s" label="Analysis type">
+                  <calcite-segmented-control-item value="vrp" checked icon-start="group">Fleet routing (VRP) — many trucks, many stops</calcite-segmented-control-item>
+                  <calcite-segmented-control-item value="tsp" icon-start="route-to">Optimized delivery tour — one truck</calcite-segmented-control-item>
+                  <calcite-segmented-control-item value="closest" icon-start="pin-tear">Nearest facility — port, airport, station</calcite-segmented-control-item>
+                  <calcite-segmented-control-item value="service" icon-start="polygon">Drive-time hinterland</calcite-segmented-control-item>
+                </calcite-segmented-control>
+                <span id="ms-type-desc" class="muted small"></span>
+              </calcite-block>
+              <calcite-block id="ms-depot-block" heading="2 · Depot / start" expanded>
+                <div class="od-row">
+                  <calcite-icon icon="home" scale="s"></calcite-icon>
+                  <calcite-autocomplete id="ms-depot" placeholder="Depot — warehouse, port or town" scale="s" icon="search" label="Depot"></calcite-autocomplete>
+                  <calcite-action id="ms-pick-depot" icon="cursor-click" text="Pick depot on map" scale="s"></calcite-action>
+                </div>
+              </calcite-block>
+              <calcite-block id="ms-stops-block" heading="3 · Delivery stops" expanded>
+                <div class="od-row">
+                  <calcite-icon icon="pin-plus" scale="s"></calcite-icon>
+                  <calcite-autocomplete id="ms-stop-add" placeholder="Add a stop — place or facility" scale="s" icon="search" label="Add stop"></calcite-autocomplete>
+                  <calcite-action id="ms-pick-stops" icon="cursor-click" text="Click the map to add stops" scale="s"></calcite-action>
+                </div>
+                <span class="section-label">Add from the knowledge graph</span>
+                <div class="ms-graph-row">
+                  <calcite-select id="ms-g-type" scale="s" label="Facility type"></calcite-select>
+                  <calcite-combobox id="ms-g-prov" selection-mode="single" scale="s" placeholder="Province" label="Province" clear-disabled></calcite-combobox>
+                  <calcite-input-number id="ms-g-limit" value="30" min="1" max="100" scale="s" label="Max" title="Max stops"></calcite-input-number>
+                  <calcite-button id="ms-g-load" scale="s" icon-start="plus">Add</calcite-button>
+                </div>
+                <div class="ms-stop-head">
+                  <span id="ms-stop-count" class="muted small"></span>
+                  <span>
+                    <calcite-button id="ms-sample" scale="s" appearance="transparent" icon-start="lightbulb">Load example</calcite-button>
+                    <calcite-button id="ms-clear" scale="s" appearance="transparent" icon-start="trash">Clear</calcite-button>
+                  </span>
+                </div>
+                <div id="ms-stop-list" class="ms-stop-list"></div>
+              </calcite-block>
+              <calcite-block heading="4 · Options" expanded>
+                <div id="ms-opt-vrp" class="ms-opt">
+                  <calcite-label layout="inline-space-between" scale="s">Trucks<calcite-input-number id="ms-vehicles" value="2" min="1" max="20" scale="s"></calcite-input-number></calcite-label>
+                  <calcite-label layout="inline-space-between" scale="s">Capacity per truck (t)<calcite-input-number id="ms-capacity" value="10" min="1" scale="s"></calcite-input-number></calcite-label>
+                  <calcite-label layout="inline-space-between" scale="s">Demand per stop (t)<calcite-input-number id="ms-demand" value="1" min="0" step="0.5" scale="s"></calcite-input-number></calcite-label>
+                  <calcite-label layout="inline-space-between" scale="s">Max hours per truck<calcite-input-number id="ms-maxhours" value="12" min="1" max="72" scale="s"></calcite-input-number></calcite-label>
+                  <calcite-label layout="inline-space-between" scale="s">Unloading time per stop (min)<calcite-input-number id="ms-service" value="30" min="0" scale="s"></calcite-input-number></calcite-label>
+                  <calcite-label layout="inline" scale="s"><calcite-checkbox id="ms-vrp-return" checked></calcite-checkbox>Trucks return to the depot</calcite-label>
+                </div>
+                <div id="ms-opt-tsp" class="ms-opt" hidden>
+                  <calcite-label layout="inline" scale="s"><calcite-checkbox id="ms-tsp-return" checked></calcite-checkbox>Return to the start</calcite-label>
+                </div>
+                <div id="ms-opt-closest" class="ms-opt" hidden>
+                  <calcite-label scale="s">Find the nearest<calcite-select id="ms-c-type" scale="s" label="Facility type"></calcite-select></calcite-label>
+                  <calcite-label layout="inline-space-between" scale="s">Facilities per site<calcite-input-number id="ms-c-count" value="1" min="1" max="3" scale="s"></calcite-input-number></calcite-label>
+                </div>
+                <div id="ms-opt-service" class="ms-opt" hidden>
+                  <calcite-label scale="s">Drive times (hours)<calcite-input id="ms-breaks" value="1, 2, 4" scale="s"></calcite-input></calcite-label>
+                </div>
+                <calcite-label scale="s">Vehicle
+                  <calcite-select id="ms-mode" scale="s" label="Travel mode">
+                    <calcite-option value="Trucking Time">Truck — fastest</calcite-option>
+                    <calcite-option value="Trucking Distance">Truck — shortest</calcite-option>
+                    <calcite-option value="Driving Time">Van — fastest</calcite-option>
+                  </calcite-select>
+                </calcite-label>
+                <calcite-button id="ms-run" icon-start="play" width="full">Run analysis</calcite-button>
+                <span id="ms-msg" class="muted small"></span>
+                <span class="muted small">Road network: ArcGIS Online (uses credits). Fleet routing with more than 2 trucks runs as a background job.</span>
+              </calcite-block>
+              <calcite-block id="ms-results-block" heading="Results" expanded hidden>
+                <div id="ms-results"></div>
+                <calcite-button id="ms-graph" appearance="outline" width="full" icon-start="link-chart" scale="s">Show these facilities in the knowledge graph</calcite-button>
+              </calcite-block>
+            </calcite-tab>
+
+            <!-- Knowledge graph -->
+            <calcite-tab>
+              <div class="panel-head">
+                <span class="eyebrow">Knowledge graph</span>
+                <span class="panel-title">Ports, routes, operators &amp; regions</span>
+              </div>
+              <calcite-block heading="Questions" description="Pick one, adjust its inputs, then run it or hand it to the AI assistant." expanded>
+                <calcite-list id="questions" selection-mode="single-persist" selection-appearance="border" label="Preset questions"></calcite-list>
+                <div id="preset-params" class="preset-params"></div>
+                <div id="pattern" class="pattern" aria-label="Relationship pattern"></div>
+              </calcite-block>
+              <calcite-block id="cypher-block" heading="openCypher" description="Last query — from this panel, a route, or the AI assistant." collapsible>
+                <calcite-text-area id="cypher" rows="6" resize="vertical" label="openCypher query"></calcite-text-area>
+                <calcite-button id="run" icon-start="play" width="full" scale="s">Run query</calcite-button>
+              </calcite-block>
+            </calcite-tab>
+          </calcite-tabs>
+        </calcite-panel>
+      </calcite-shell-panel>
+
+      <!-- ── Center: map + link chart ───────────────────────────── -->
+      <div id="workspace" data-layout="split">
+        <div class="toolbar">
+          <calcite-segmented-control id="layout" scale="s" label="Layout">
+            <calcite-segmented-control-item value="split" checked icon-start="layout-vertical">Side by side</calcite-segmented-control-item>
+            <calcite-segmented-control-item value="map" icon-start="map">Map</calcite-segmented-control-item>
+            <calcite-segmented-control-item value="chart" icon-start="link-chart">Link chart</calcite-segmented-control-item>
+          </calcite-segmented-control>
+          <calcite-label layout="inline" scale="s" class="layout-pick">Graph layout
+            <calcite-select id="chart-layout" scale="s" label="Link chart layout">
+              <calcite-option value="organic-standard">Organic</calcite-option>
+              <calcite-option value="radial-root-centric">Radial</calcite-option>
+              <calcite-option value="hierarchical-bottom-to-top">Hierarchy</calcite-option>
+              <calcite-option value="basic-grid">Grid</calcite-option>
+            </calcite-select>
+          </calcite-label>
+        </div>
+        <div class="panes">
+          <section class="pane pane-map" aria-label="Map">
+            <span class="pane-tag"><calcite-icon icon="map" scale="s"></calcite-icon>Map · routes &amp; facilities</span>
+            <arcgis-map basemap="dark-gray-vector">
+              <arcgis-zoom slot="top-right"></arcgis-zoom>
+              <arcgis-expand slot="top-right" expand-icon="layers" expand-tooltip="Layers">
+                <arcgis-layer-list visibility-appearance="checkbox"></arcgis-layer-list>
+              </arcgis-expand>
+              <arcgis-expand slot="bottom-right" expand-icon="legend" expand-tooltip="Legend">
+                <arcgis-legend></arcgis-legend>
+              </arcgis-expand>
+            </arcgis-map>
+          </section>
+          <section class="pane pane-chart" aria-label="Link chart">
+            <div class="chart-head">
+              <span id="status-chip" class="status" data-kind="neutral"><span class="live"></span><span class="status-text">Connecting…</span></span>
+              <span class="chart-hint"><calcite-icon icon="link-chart" scale="s"></calcite-icon>Click a node → details &amp; location</span>
+            </div>
+            <div class="chart-area">
+              <arcgis-link-chart id="kg-chart">
+                <arcgis-zoom slot="top-left"></arcgis-zoom>
+                <arcgis-expand slot="top-right" expand-icon="legend" expand-tooltip="Legend">
+                  <arcgis-legend></arcgis-legend>
+                </arcgis-expand>
+              </arcgis-link-chart>
+              <span class="chart-note">Arrows = relationship direction</span>
+              <div id="chart-empty" class="chart-empty">
+                <calcite-icon icon="link-chart" scale="l"></calcite-icon>
+                <strong>The network of relationships shows here</strong>
+                <span>Compare routes, pick a question, or ask the AI assistant.</span>
+              </div>
+            </div>
+            <div id="chart-detail" class="chart-detail" aria-live="polite">
+              <div class="detail-head">
+                <span id="detail-title" class="detail-title">Result summary</span>
+                <span class="detail-actions">
+                  <calcite-button id="detail-ai" appearance="outline" kind="brand" scale="s" icon-start="speech-bubbles" disabled>Explain with AI</calcite-button>
+                  <calcite-button id="detail-back" appearance="transparent" scale="s" icon-start="chevron-left" hidden>Summary</calcite-button>
+                </span>
+              </div>
+              <div id="kg-stats" class="stat-grid"></div>
+              <div id="rel-section" class="rel-section" hidden>
+                <span class="section-label">Relationships</span>
+                <table class="rel-table">
+                  <thead><tr><th>From</th><th>Relationship</th><th>To</th></tr></thead>
+                  <tbody id="rel-body"></tbody>
+                </table>
+                <span id="rel-more" class="rel-more"></span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- ── Right: AI assistant ────────────────────────────────── -->
+      <calcite-shell-panel slot="panel-end" id="assistant-panel" collapsed>
+        <calcite-panel>
+          <arcgis-assistant log-enabled copy-enabled heading="AI assistant"
+            description="Plan routes and ask about ports, operators and connections."
+            entry-message="Hi! Ask me to compare routes between two places, or ask about ports, rail, air routes, operators and regions. I run the route service and write the openCypher for you.">
+          </arcgis-assistant>
+        </calcite-panel>
+      </calcite-shell-panel>
+    </calcite-shell>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

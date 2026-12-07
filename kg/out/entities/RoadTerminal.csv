@@ -1,0 +1,129 @@
+kg_key,name,terminal_type,class,operator,lon,lat
+TERM:ISM,Isimu,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Isimu,122.85425,0.653339
+TERM:DII,Dungingi,Tipe A,,Satuan Pelayanan Terminal Tipe A Dungingi,123.032515,0.564475
+TERM:MBU,Muara Bungo,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Muara Bungo,101.820756,-1.697656
+TERM:AJO,Alam Barajo,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Alam Barajo,103.5516,-1.628811
+TERM:BKO,Bangko,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Bangko,102.335828,-2.055368
+TERM:SBL,Sri Bulan,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Sri Bulan,102.679286,-2.305829
+TERM:CKG,Kalijaya Cikarang,Tipe A,,"Sub Unit Pelayanan Terminal Cikarang, UPTD Pengelolaan Prasarana Perhubungan Lalu Lintas dan Angkutan Jalan Wilayah I",107.137211,-6.261735
+TERM:GMT,Guntur Melati,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Guntur Melati,107.905821,-7.200411
+TERM:CKP,Cikampek,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Cikampek,107.46131,-6.409274
+TERM:CHM,Cicaheum,Tipe A,,Unit Pelaksana Teknis Terminal Cicaheum,107.654633,-6.902895
+TERM:LWP,Leuwipanjang,Tipe A,,Satuan Pelayanan Terminal Tipe A Leuwipanjang,107.592892,-6.946102
+TERM:BJR,Banjar,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Banjar,108.507734,-7.363834
+TERM:BKS,Induk Bekasi,Tipe A,,Unit Pelaksana Teknis Terminal Induk Bekasi,106.806075,-6.603702
+TERM:BSG,Baranangsiang,Tipe A,,Satuan Pelayanan Terminal Tipe A Baranangsiang,106.806075,-6.603702
+TERM:HJM,Harjamukti,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Harjamukti,108.552924,-6.739672
+TERM:KAS,KH. Ahmad Sanusi,Tipe A,A2,Satuan Pelayanan Terminal Tipe A KH. Ahmad Sanusi,106.917919,-6.920473
+TERM:JJR,Jatijajar,Tipe A,,Satuan Pelayanan Terminal Tipe A Jatijajar,106.858668,-6.42616
+TERM:PPW,Petta Pongawai,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Petta Pongawai,120.295005,-4.540113
+TERM:IDH,Indihiang,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Indihiang,108.191979,-7.291517
+TERM:KTW,Kertawangunan,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Kertawangunan,108.466182,-6.948747
+TERM:SUB,Subang,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Subang,107.769278,-6.550035
+TERM:CKR,Ciakar,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Ciakar,107.921427,-6.825718
+TERM:PWK,Purwokerto,Tipe A,A1,Satuan Pelayanan Terminal Tipe A Purwokerto,109.255545,-7.44378
+TERM:CPU,Cepu,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Cepu,111.581057,-7.152295
+TERM:BBD,Bangga Bangun Desa,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Bangga Bangun Desa,109.024881,-7.702361
+TERM:DMK,Demak,Tipe A,,Satuan Pelayanan Terminal Tipe A Demak,110.63526,-6.898753
+TERM:KBM,Kebumen,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Kebumen,109.678974,-7.696888
+TERM:SKN,Ir. Soekarno,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Ir. Soekarno,110.603725,-7.713394
+TERM:TDR,Tidar,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Tidar,110.234846,-7.491074
+TERM:PKL,Pekalongan,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Pekalongan,109.700755,-6.902978
+TERM:TGK,Tingkir,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Tingkir,110.514067,-7.36214
+TERM:MKG,Mangkang,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Mangkang,110.289379,-6.968914
+TERM:MTR,Madya Tarutung,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Madya Tarutung,98.974046,2.025469
+TERM:SPN,Simpang Nangka,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Simpang Nangka,102.581251,-3.455144
+TERM:TTN,Tirtonadi,Tipe A,A1,Satuan Pelayanan Terminal Tipe A Tirtonadi,110.819599,-7.551735
+TERM:TGL,Tegal,Tipe A,,Satuan Pelayanan Terminal Tipe A Tegal,109.107732,-6.872709
+TERM:JTI,Jati,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Jati,110.818886,-6.84108
+TERM:IPM,Induk Pemalang,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Induk Pemalang,109.393646,-6.881775
+TERM:BBS,Bobot Sari,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Bobot Sari,109.366902,-7.306225
+TERM:PWJ,Purworejo,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Purworejo,109.96832,-7.728953
+TERM:BWN,Bawen,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Bawen,110.433526,-7.245799
+TERM:GRA,Giri Adipura,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Giri Adipura,110.897399,-7.792512
+TERM:MDL,Mendolo,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Mendolo,109.924725,-7.36734
+TERM:BKL,Bangkalan,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Bangkalan,112.732723,-7.05258
+TERM:RJW,Rajekwesi,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Rajekwesi,111.895116,-7.166504
+TERM:TWA,Tawangalun,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Tawangalun,113.630785,-8.19839
+TERM:PTR,Patria,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Patria,112.158281,-8.123076
+TERM:PYI,Paya Ilang,Tipe A,,Satuan Pelayanan Terminal Tipe A Paya Ilang,96.8353488,4.6254565
+TERM:LGS,Langsa,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Langsa,97.96785,4.497648
+TERM:TMN,Tamanan,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Tamanan,111.984224,-7.829086
+TERM:PBY,Purboyo,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Purboyo,111.534711,-7.604946
+TERM:AJS,Arjosari,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Arjosari,112.658066,-7.933225
+TERM:PSR,Pasuruan,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Pasuruan,112.926806,-7.663208
+TERM:BYA,Banyuangga,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Banyuangga,113.174383,-7.766168
+TERM:OSW,Osowilangun,Tipe A,,Unit Pelaksana Teknis Terminal Tambak Osowilangun,112.65185,-7.209207
+TERM:KNG,Kertonegoro,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Kertonegoro,111.41875275,-7.40519489
+TERM:PCT,Pacitan,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Pacitan,111.102874,-8.201067
+TERM:SAJ,Selo Aji,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Selo Aji,111.486578,-7.836613
+TERM:PRB,Purabaya,Tipe A,,Satuan Pelayanan Terminal Tipe A Purabaya,112.724913,-7.350474
+TERM:AWJ,Arya Wiraraja,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Arya Wiraraja,113.859618,-7.029402
+TERM:SDK,Surodakan,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Surodakan,111.717419,-8.048459
+TERM:DSG,Dhaksinarga,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Dhaksinarga,110.618659,-7.966804
+TERM:KPT,Kambang Putih,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Kambang Putih,112.028145,-6.858933
+TERM:GYT,Gayatri,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Gayatri,111.897263,-8.073195
+TERM:SKW,Singkawang,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Singkawang,108.979716,0.920963
+TERM:SAB,Sei Ambawang,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Sei Ambawang,109.403815,-0.041187
+TERM:GBR,Gambut Barakat,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Gambut Barakat,114.680609,-3.430577
+TERM:WAG,W.A. Gara,Tipe A,A3,Satuan Pelayanan Terminal Tipe A W.A. Gara,113.906289,-2.27189
+TERM:BAP,Batu Ampar,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Batu Ampar,116.856878,-1.219744
+TERM:SSB,Samarinda Seberang,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Samarinda Seberang,117.141541,-0.508186
+TERM:RJB,Rajabasa,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Rajabasa,105.237829,-5.367617
+TERM:BTS,Betan Subing,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Betan Subing,105.228783,-4.877862
+TERM:DRA,Dara,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Dara,118.723948,-8.458789
+TERM:MDK,Mandalika,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Mandalika,116.157963,-8.59406
+TERM:MLB,Meulaboh,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Meulaboh,96.127124,4.147429
+TERM:GWN,Giwangan,Tipe A,A1,Satuan Pelayanan Terminal Tipe A Giwangan,110.392327,-7.8345
+TERM:SPY,Sumer Payung,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Sumer Payung,117.404392,-8.477409
+TERM:BMK,Bimoku,Tipe A,,Satuan Pelayanan Terminal Tipe A Bimoku,123.676277,-10.1402777
+TERM:KEF,Kefamenanu,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Kefamenanu,124.50718216,-9.52119086
+TERM:ETR,Entrop,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Entrop,140.694342,-2.566642
+TERM:GBS,Gerbangsari,Tipe A,,,102.447898,-0.400594
+TERM:BGK,Bangkinang,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Bangkinang,101.024753,0.34532
+TERM:DMI,Dumai,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Dumai,101.41783,1.676313
+TERM:PYK,Payung Sekaki,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Payung Sekaki,101.388059,0.50228
+TERM:SIM,Simbuang,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Simbuang,118.865806,-2.689834
+TERM:TPL,Tipalayo,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Tipalayo,119.376238,-3.447297
+TERM:LSP,Latenri Sessu Pekkae,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Latenri Sessu Pekkae,119.608568,-4.486088
+TERM:DYA,Daya,Tipe A,,Perusahaan Daerah (PD) Terminal Makassar Metro,119.508113,-5.11028
+TERM:ILP,Induk Lumpue,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Induk Lumpue,119.632215,-4.055482
+TERM:128,Malalayang,Tipe A,,,124.79375,1.458333
+TERM:KLD,Kalideres,Tipe A,,Satuan Pelaksana Terminal Kalideres,106.705839,-6.154418
+TERM:MBR,Mamboro,Tipe A,,Satuan Pelayanan Terminal Tipe A Mamboro,119.883642,-0.806212
+TERM:KSW,Kasintuwu,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Kasintuwu,120.663378,-1.413964
+TERM:PUW,Puuwatu,Tipe A,,Satuan Pelayanan Terminal Tipe A Puuwatu,122.458032,-3.966997
+TERM:BRK,Boroko,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Boroko,123.282306,0.911639
+TERM:MOD,Bolaang Mongondow,Tipe A,,Satuan Pelayanan Terminal Tipe A Bolaang Mongondow,123.558925,0.878998
+TERM:TKK,Tangkoko,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Tangkoko,125.112261,1.430227
+TERM:LWS,Liwas,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Liwas,124.861321,1.485211
+TERM:SPA,Simpang Aur,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Simpang Aur,100.386431,-0.313727
+TERM:AAI,Anak Air,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Anak Air,100.330397,-0.825611
+TERM:JTP,Jati Pariaman,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Jati Pariaman,100.14194,-0.618277
+TERM:BSL,Bareh Solok,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Bareh Solok,100.666973,-0.797388
+TERM:KJO,Kiliran Jao,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Kiliran Jao,101.359466,-0.888988
+TERM:BTG,Betung,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Betung,104.245144,-2.851578
+TERM:BTH,Batoh,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Batoh,95.329159,5.529789
+TERM:LSW,Lhokseumawe,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Lhokseumawe,97.132376,5.178382
+TERM:KPR,Kampung Rambutan,Tipe A,,Satuan Pelaksana Terminal Kampung Rambutan,106.882281,-6.309526
+TERM:MGW,Mengwi,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Mengwi,115.168253,-8.55941
+TERM:PGB,Pulogebang,Tipe A,,Unit Pengelola Terminal Terpadu Pulo Gebang,106.952162,-6.212433
+TERM:APS,Amplas,Tipe A,,Satuan Pelayanan Terminal Tipe A Amplas,98.718201,3.539207
+TERM:PNB,Pinang Baris,Tipe A,,Satuan Pelayanan Terminal Tipe A Pinang Baris,98.610151,3.588932
+TERM:TPG,Tanjung Pinggir,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Tanjung Pinggir,99.078122,3.001183
+TERM:SBG,Sibolga,Tipe A,,Satuan Pelayanan Terminal Tipe A Sibolga,98.783995,1.738947
+TERM:KJY,Karya Jaya,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Karya Jaya,102.939177,-3.268915
+TERM:SPP,Simpang Priuk,Tipe A,,Satuan Pelayanan Terminal Tipe A Simpang Priuk,102.939177,-3.268915
+TERM:AAL,Alang-Alang Lebar,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Alang-Alang Lebar,104.681245,-2.916598
+TERM:LHT,Regional Lahat,Tipe A,,Satuan Pelayanan Terminal Tipe A Regional Lahat,103.497592,-3.761827
+TERM:KAG,Kayuagung,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Kayuagung,104.824263,-3.388901
+TERM:BKN,Batu Kuning,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Batu Kuning,104.156571,-4.099927
+TERM:MRK,Merak,Tipe A,A1,Satuan Pelayanan Terminal Tipe A Merak,106.000919,-5.934809
+TERM:PKT,Pakupatan,Tipe A,A2,Satuan Pelayanan Terminal Tipe A Pakupatan,106.19637,-6.121668
+TERM:PRP,Poris Plawad,Tipe A,,Satuan Pelayanan Terminal Tipe A Poris Plawad,106.664644,-6.172997
+TERM:PCB,Pondok Cabe,Tipe A,,Satuan Pelayanan Terminal Tipe A Pondok Cabe,106.75331,-6.358888
+TERM:MLK,Mandala Lebak,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Mandala Lebak,106.21397,-6.306021
+TERM:LBN,Labuan,Tipe A,A3,Satuan Pelayanan Terminal Tipe A Labuan,105.842894,-6.393953
+TERM:ASB,Air Sebakul,Tipe A,,Satuan Pelayanan Terminal Tipe A Air Sebakul,102.34861,-3.8335
+TERM:PDB,Padang Bulan,Tipe A,,,99.840706,2.078321
+TERM:STJ,Sri Tanjung,Tipe A,,Unit Pelaksana Teknis Terminal Sri Tanjung,114.398344,-8.118311

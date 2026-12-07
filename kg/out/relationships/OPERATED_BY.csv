@@ -1,0 +1,1036 @@
+from_type,from_key,to_type,to_key
+SeaPort,SEA:LKO,Organization,PT. PELINDO III (PERSERO) BENOA
+SeaPort,SEA:ONN,Organization,PT. PELINDO I (PERSERO) SIBOLGA
+SeaPort,SEA:TBR,Organization,PT. PELINDO II (PERSERO) TELUK BAYUR
+SeaPort,SEA:KUA,Organization,PT. PELINDO I (PERSERO) LHOKSEUMAWE
+SeaPort,SEA:ABS,Organization,PT. PELINDO II (PERSERO) TELUK BAYUR
+SeaPort,SEA:PRN,Organization,PT. PELINDO III (PERSERO) TANJUNG TEMBAGA
+SeaPort,SEA:CON,Organization,PT. PELINDO II (PERSERO) TELUK BAYUR
+SeaPort,SEA:MEQ,Organization,PT. PELINDO I (PERSERO) MEULABOH
+SeaPort,SEA:RGT,Organization,PT. PELINDO I (PERSERO) PEKANBARU
+SeaPort,SEA:SBG,Organization,PT. PELINDO I (PERSERO) SABANG
+SeaPort,SEA:TSH,Organization,PT. PELINDO I (PERSERO) TANJUNG BALAI ASAHAN
+SeaPort,SEA:BKS,Organization,PT. PELINDO II (PERSERO) BENGKULU
+SeaPort,SEA:BTM,Organization,BADAN OTORITA BATAM
+SeaPort,SEA:SUB,Organization,PT. PELINDO III (PERSERO) TANJUNG PERAK
+SeaPort,SEA:TJQ,Organization,PT. PELINDO II (PERSERO) TANJUNG PANDAN
+SeaPort,SEA:SLG,Organization,PT. PELINDO I (PERSERO) SIBOLGA
+SeaPort,SEA:BLW,Organization,PT. PELINDO I (PERSERO) BELAWAN
+SeaPort,SEA:GNS,Organization,PT. PELINDO I (PERSERO) GUNUNG SITOLI
+SeaPort,SEA:BPN,Organization,PT. PELINDO IV (PERSERO) BALIKPAPAN
+SeaPort,SEA:BDJ,Organization,PT. PELINDO III (PERSERO) BANJARMASIN
+SeaPort,SEA:BTG,Organization,PT. PELINDO IV (PERSERO) CABANG BITUNG
+SeaPort,SEA:SRI,Organization,PT. PELINDO IV (PERSERO) SAMARINDA
+SeaPort,SEA:PNK,Organization,PT. PELINDO II (PERSERO) PONTIANAK
+SeaPort,SEA:SKE,Organization,PT. PELINDO II (PERSERO) SUNDA KELAPA
+SeaPort,SEA:JKT,Organization,PT. PELINDO II (PERSERO) TANJUNG PRIOK
+SeaPort,SEA:CBN,Organization,PT. PELINDO II (PERSERO) CIREBON
+SeaPort,SEA:MMA,Organization,PT. PELINDO III (PERSERO) KUPANG
+SeaPort,SEA:MOF,Organization,PT. PELINDO III (PERSERO) MAUMERE
+SeaPort,SEA:WRG,Organization,PT. PELINDO III (PERSERO) MAUMERE
+SeaPort,SEA:KBH,Organization,PT. PELINDO III (PERSERO) KUPANG
+SeaPort,SEA:MRG,Organization,PT. PELINDO III (PERSERO) KUPANG
+SeaPort,SEA:KNY,Organization,PT. PELINDO III (PERSERO) KUPANG
+SeaPort,SEA:PBB,Organization,PT. PELINDO III (PERSERO) BIMA
+SeaPort,SEA:ENE,Organization,PT. PELINDO III (PERSERO) KUPANG
+SeaPort,SEA:IPI,Organization,PT. PELINDO III (PERSERO) KUPANG
+SeaPort,SEA:MUE,Organization,PT. PELINDO III (PERSERO) KUPANG
+SeaPort,SEA:PAE,Organization,PT. PELINDO III (PERSERO) MAUMERE
+SeaPort,SEA:WGP,Organization,PT. PELINDO III (PERSERO) KUPANG
+SeaPort,SEA:BAG,Organization,PT. PELINDO III (PERSERO) KUPANG
+SeaPort,SEA:LBR,Organization,PT. PELINDO III (PERSERO) LEMBAR
+SeaPort,SEA:BTU,Organization,PT. PELINDO III (PERSERO) MAUMERE
+SeaPort,SEA:NUN,Organization,PT. PELINDO III (PERSERO) KUPANG
+SeaPort,SEA:KDL,Organization,PT. PELINDO III (PERSERO) TANJUNG EMAS
+SeaPort,SEA:BMU,Organization,PT. PELINDO III (PERSERO) BIMA
+SeaPort,SEA:CEB,Organization,PT. PELINDO III (PERSERO) CELUKAN BAWANG
+SeaPort,SEA:BIK,Organization,PT. PELINDO IV (PERSERO) BIAK
+SeaPort,SEA:MKQ,Organization,PT. PELINDO IV (PERSERO) MERAUKE
+SeaPort,SEA:KAT,Organization,PT. PELINDO III (PERSERO) GRESIK
+SeaPort,SEA:DPE,Organization,PT. PELINDO IV (PERSERO) JAYAPURA
+SeaPort,SEA:SET,Organization,PT. PELINDO IV (PERSERO) SORONG
+SeaPort,SEA:DJJ,Organization,PT. PELINDO IV (PERSERO) JAYAPURA
+SeaPort,SEA:FKQ,Organization,PT. PELINDO IV (PERSERO) FAK-FAK
+SeaPort,SEA:MKW,Organization,PT. PELINDO IV (PERSERO) MANOKWARI
+SeaPort,SEA:SOQ,Organization,PT. PELINDO IV (PERSERO) SORONG
+SeaPort,SEA:GRE,Organization,PT. PELINDO III (PERSERO) GRESIK
+SeaPort,SEA:BJU,Organization,PT. PELINDO III (PERSERO) TANJUNG WANGI
+SeaPort,SEA:BWB,Organization,PT. PELINDO III (PERSERO) TANJUNG WANGI
+SeaPort,SEA:BOA,Organization,PT. PELINDO III (PERSERO) BENOA
+SeaPort,SEA:AMQ,Organization,PT. PELINDO IV (PERSERO) AMBON
+SeaPort,SEA:TEG,Organization,PT. PELINDO III (PERSERO) TANJUNG EMAS
+SeaPort,SEA:PAZ,Organization,PT. PELINDO III (PERSERO) TANJUNG TEMBAGA
+SeaPort,SEA:KDI,Organization,PT. PELINDO IV (PERSERO) KENDARI
+SeaPort,SEA:PRO,Organization,PT. PELINDO III (PERSERO) TANJUNG TEMBAGA
+SeaPort,SEA:MAK,Organization,PT. PELINDO IV (PERSERO) MAKASSAR
+SeaPort,SEA:TLI,Organization,PT. PELINDO IV (PERSERO) TOLI-TOLI
+SeaPort,SEA:BIT,Organization,PT. PELINDO IV (PERSERO) CABANG BITUNG
+SeaPort,SEA:MJU,Organization,UNIT PENYELENGGARA PELABUHAN
+SeaPort,SEA:GTO,Organization,PT. PELINDO IV (PERSERO) GORONTALO
+SeaPort,SEA:PTL,Organization,PT. PELINDO IV (PERSERO) PANTOLOAN
+SeaPort,SEA:KTJ,Organization,PT. PELINDO I (PERSERO) KUALA TANJUNG
+SeaPort,SEA:SMQ,Organization,PT. PELINDO III (PERSERO) SAMPIT
+SeaPort,SEA:KUM,Organization,PT. PELINDO III (PERSERO) KUMAI
+SeaPort,SEA:PKS,Organization,PT. PELINDO I (PERSERO) BELAWAN
+SeaPort,SEA:PKR,Organization,PT. PELINDO I (PERSERO) BELAWAN
+SeaPort,SEA:BII,Organization,PT. PELINDO I (PERSERO) DUMAI
+SeaPort,SEA:LSW,Organization,PT. PELINDO I (PERSERO) LHOKSEUMAWE
+SeaPort,SEA:SEQ,Organization,PT. PELINDO I (PERSERO) SEI PAKNING
+SeaPort,SEA:BKI,Organization,PT. PELINDO I (PERSERO) DUMAI
+SeaPort,SEA:ENO,Organization,PT. PELINDO I (PERSERO) TEMBILAHAN
+SeaPort,SEA:TLN,Organization,PT. PELINDO I (PERSERO) TEMBILAHAN
+SeaPort,SEA:DUM,Organization,PT. PELINDO I (PERSERO) DUMAI
+SeaPort,SEA:MLH,Organization,PT. PELINDO I (PERSERO) MALAHAYATI
+SeaPort,SEA:PGX,Organization,PT. PELINDO II (PERSERO) PANGKAL BALAM
+SeaPort,SEA:PNJ,Organization,PT. PELINDO II (PERSERO) PANJANG
+RailStation,RAIL:CIJ,Organization,PT KAI
+RailStation,RAIL:PND,Organization,PT KAI
+RailStation,RAIL:CKG,Organization,PT KAI
+RailStation,RAIL:SPA,Organization,PT KAI
+RailStation,RAIL:CWD,Organization,PT KAI
+RailStation,RAIL:MJA,Organization,PT KAI
+RailStation,RAIL:DYK,Organization,PT KAI
+RailStation,RAIL:KGB,Organization,PT KAI
+RailStation,RAIL:BKA,Organization,PT KAI
+RailStation,RAIL:KRP,Organization,PT KAI
+RailStation,RAIL:IM,Organization,PT KAI
+RailStation,RAIL:GDR,Organization,PT KAI
+RailStation,RAIL:PS5,Organization,PT KAI
+RailStation,RAIL:PUB,Organization,PT KAI
+RailStation,RAIL:TPU,Organization,PT KAI
+RailStation,RAIL:SUA,Organization,PT KAI
+RailStation,RAIL:MLI,Organization,PT KAI
+RailStation,RAIL:KAG,Organization,PT KAI
+RailStation,RAIL:S04,Organization,PT KAI
+RailStation,RAIL:KAD,Organization,PT KAI
+RailStation,RAIL:S17,Organization,PT KAI
+RailStation,RAIL:LT,Organization,PT KAI
+RailStation,RAIL:PNW,Organization,PT KAI
+RailStation,RAIL:TNB,Organization,PT KAI
+RailStation,RAIL:S05,Organization,PT KAI
+RailStation,RAIL:MDI,Organization,PT KAI
+RailStation,RAIL:PMM,Organization,PT KAI
+RailStation,RAIL:BL,Organization,PT KAI
+RailStation,RAIL:DD,Organization,PT KAI
+RailStation,RAIL:DL,Organization,PT KAI
+RailStation,RAIL:MGW,Organization,PT KAI
+RailStation,RAIL:PL,Organization,PT KAI
+RailStation,RAIL:RJ,Organization,PT KAI
+RailStation,RAIL:SK,Organization,PT KAI
+RailStation,RAIL:TES,Organization,PT KAI
+RailStation,RAIL:WJ,Organization,PT KAI
+RailStation,RAIL:PTR,Organization,PT KAI
+RailStation,RAIL:KL,Organization,PT KAI
+RailStation,RAIL:PY,Organization,PT KAI
+RailStation,RAIL:MRI,Organization,PT KAI
+RailStation,RAIL:MRS,Organization,BPKA SULAWESI SELATAN
+RailStation,RAIL:SMT,Organization,PT KAI
+RailStation,RAIL:LGK,Organization,PT KAI
+RailStation,RAIL:NONE,Organization,PT KAI
+RailStation,RAIL:PME,Organization,PT KAI
+RailStation,RAIL:S16,Organization,PT KCIC
+RailStation,RAIL:TJH,Organization,KAI
+RailStation,RAIL:AK,Organization,PT KAI
+RailStation,RAIL:AMP,Organization,PT KAI
+RailStation,RAIL:ASH,Organization,PT KAI
+RailStation,RAIL:BB,Organization,PT KAI
+RailStation,RAIL:BDR,Organization,PT KAI
+RailStation,RAIL:BDT,Organization,PT KAI
+RailStation,RAIL:BIJ,Organization,PT KAI
+RailStation,RAIL:BJL,Organization,PT KAI
+RailStation,RAIL:BJR,Organization,PT KAI
+RailStation,RAIL:BKH,Organization,PT KAI
+RailStation,RAIL:BKST,Organization,PT KAI
+RailStation,RAIL:BMB,Organization,PT KAI
+RailStation,RAIL:BNW,Organization,PT KAI
+RailStation,RAIL:BOI,Organization,PT KAI
+RailStation,RAIL:BOO,Organization,PT KAI
+RailStation,RAIL:BOP,Organization,PT KAI
+RailStation,RAIL:BPR,Organization,PT KAI
+RailStation,RAIL:BST,Organization,PT KAI
+RailStation,RAIL:BTG,Organization,PT KAI
+RailStation,RAIL:BTK,Organization,PT KAI
+RailStation,RAIL:BTT,Organization,PT KAI
+RailStation,RAIL:BUA,Organization,PT KAI
+RailStation,RAIL:BUS,Organization,PT KAI
+RailStation,RAIL:CA,Organization,PT KAI
+RailStation,RAIL:CB,Organization,PT KAI
+RailStation,RAIL:CBB,Organization,PT KAI
+RailStation,RAIL:CBR,Organization,PT KAI
+RailStation,RAIL:CD,Organization,PT KAI
+RailStation,RAIL:CE,Organization,PT KAI
+RailStation,RAIL:CID,Organization,PT KAI
+RailStation,RAIL:CIL,Organization,PT KAI
+RailStation,RAIL:CIT,Organization,PT KAI
+RailStation,RAIL:CJ,Organization,PT KAI
+RailStation,RAIL:CJT,Organization,PT KAI
+RailStation,RAIL:CK1,Organization,PT KAI
+RailStation,RAIL:CK2,Organization,PT KAI
+RailStation,RAIL:CKI,Organization,PT KAI
+RailStation,RAIL:CKK,Organization,PT KAI
+RailStation,RAIL:CKP,Organization,PT KAI
+RailStation,RAIL:CKR,Organization,PT KAI
+RailStation,RAIL:CKY,Organization,PT KAI
+RailStation,RAIL:CLE,Organization,PT KAI
+RailStation,RAIL:CLG,Organization,PT KAI
+RailStation,RAIL:CLT,Organization,PT KAI
+RailStation,RAIL:CMD,Organization,PT KAI
+RailStation,RAIL:CME,Organization,PT KAI
+RailStation,RAIL:CMI,Organization,PT KAI
+RailStation,RAIL:CMK,Organization,PT KAI
+RailStation,RAIL:CN,Organization,PT KAI
+RailStation,RAIL:CND,Organization,PT KAI
+RailStation,RAIL:CNP,Organization,PT KAI
+RailStation,RAIL:CP,Organization,PT KAI
+RailStation,RAIL:CPD,Organization,PT KAI
+RailStation,RAIL:CPT,Organization,PT KAI
+RailStation,RAIL:CPY,Organization,PT KAI
+RailStation,RAIL:CRC,Organization,PT KAI
+RailStation,RAIL:CRG,Organization,PT KAI
+RailStation,RAIL:CRJ,Organization,PT KAI
+RailStation,RAIL:CSK,Organization,PT KAI
+RailStation,RAIL:CT,Organization,PT KAI
+RailStation,RAIL:CTA,Organization,PT KAI
+RailStation,RAIL:CTH,Organization,PT KAI
+RailStation,RAIL:CTR,Organization,PT KAI
+RailStation,RAIL:CUK,Organization,PT KAI
+RailStation,RAIL:CPH,Organization,PT KAI
+RailStation,RAIL:DAR,Organization,PT KAI
+RailStation,RAIL:DIS,Organization,PT KAI
+RailStation,RAIL:DJKA,Organization,PT KAI
+RailStation,RAIL:DKA,Organization,PT KAI
+RailStation,RAIL:DMG,Organization,PT KAI
+RailStation,RAIL:DMR,Organization,PT KAI
+RailStation,RAIL:CW,Organization,PT KAI
+RailStation,RAIL:DP,Organization,PT KAI
+RailStation,RAIL:DPB,Organization,PT KAI
+RailStation,RAIL:DPL,Organization,PT KAI
+RailStation,RAIL:DRN,Organization,PT KAI
+RailStation,RAIL:DU,Organization,PT KAI
+RailStation,RAIL:DWN,Organization,PT KAI
+RailStation,RAIL:GAD,Organization,PT KAI
+RailStation,RAIL:GB,Organization,PT KAI
+RailStation,RAIL:GD,Organization,PT KAI
+RailStation,RAIL:GDB,Organization,PT KAI
+RailStation,RAIL:GDD,Organization,PT KAI
+RailStation,RAIL:GDG,Organization,PT KAI
+RailStation,RAIL:GDS,Organization,PT KAI
+RailStation,RAIL:GHM,Organization,PT KAI
+RailStation,RAIL:GK,Organization,PT KAI
+RailStation,RAIL:GMR,Organization,PT KAI
+RailStation,RAIL:GRK,Organization,PT KAI
+RailStation,RAIL:GRM,Organization,PT KAI
+RailStation,RAIL:GRT,Organization,PT KAI
+RailStation,RAIL:GST,Organization,PT KAI
+RailStation,RAIL:GUB,Organization,PT KAI
+RailStation,RAIL:GW,Organization,PT KAI
+RailStation,RAIL:DUK,Organization,PT KAI
+RailStation,RAIL:HAR,Organization,PT KAI
+RailStation,RAIL:HGL,Organization,PT KAI
+RailStation,RAIL:HLM,Organization,PT KAI
+RailStation,RAIL:HRP,Organization,PT KAI
+RailStation,RAIL:IDO,Organization,PT KAI
+RailStation,RAIL:JAB,Organization,PT KAI
+RailStation,RAIL:HJP,Organization,PT KAI
+RailStation,RAIL:JAY,Organization,PT KAI
+RailStation,RAIL:JBN,Organization,PT KAI
+RailStation,RAIL:JBU,Organization,PT KAI
+RailStation,RAIL:JG,Organization,PT KAI
+RailStation,RAIL:JMU,Organization,PT KAI
+RailStation,RAIL:JNG,Organization,PT KAI
+RailStation,RAIL:JR,Organization,PT KAI
+RailStation,RAIL:JRL,Organization,PT KAI
+RailStation,RAIL:JTB,Organization,PT KAI
+RailStation,RAIL:JTM,Organization,PT KAI
+RailStation,RAIL:JTU,Organization,PT KAI
+RailStation,RAIL:JUA,Organization,PT KAI
+RailStation,RAIL:KA,Organization,PT KAI
+RailStation,RAIL:KAC,Organization,PT KAI
+RailStation,RAIL:KAM,Organization,PT KAI
+RailStation,RAIL:JAKK,Organization,PT KAI
+RailStation,RAIL:KB,Organization,PT KAI
+RailStation,RAIL:KBG,Organization,PT KAI
+RailStation,RAIL:KBL,Organization,PT KAI
+RailStation,RAIL:KBY,Organization,PT KAI
+RailStation,RAIL:KD,Organization,PT KAI
+RailStation,RAIL:KDA,Organization,PT KAI
+RailStation,RAIL:KDH,Organization,PT KAI
+RailStation,RAIL:KDO,Organization,PT KAI
+RailStation,RAIL:KDS,Organization,PT KAI
+RailStation,RAIL:KEJ,Organization,PT KAI
+RailStation,RAIL:KEN,Organization,PT KAI
+RailStation,RAIL:KGG,Organization,PT KAI
+RailStation,RAIL:KGT,Organization,PT KAI
+RailStation,RAIL:KIS,Organization,PT KAI
+RailStation,RAIL:KK,Organization,PT KAI
+RailStation,RAIL:KLD,Organization,PT KAI
+RailStation,RAIL:KLDB,Organization,PT KAI
+RailStation,RAIL:KLI,Organization,PT KAI
+RailStation,RAIL:KLT,Organization,PT KAI
+RailStation,RAIL:KM,Organization,PT KAI
+RailStation,RAIL:KMO,Organization,PT KAI
+RailStation,RAIL:KMT,Organization,PT KAI
+RailStation,RAIL:KNM,Organization,PT KAI
+RailStation,RAIL:KI,Organization,PT KAI
+RailStation,RAIL:KNN,Organization,PT KAI
+RailStation,RAIL:KOS,Organization,PT KAI
+RailStation,RAIL:KPB,Organization,PT KAI
+RailStation,RAIL:KPN,Organization,PT KAI
+RailStation,RAIL:KPS,Organization,PT KAI
+RailStation,RAIL:KRA,Organization,PT KAI
+RailStation,RAIL:KRG,Organization,PT KAI
+RailStation,RAIL:KRI,Organization,PT KAI
+RailStation,RAIL:KRM,Organization,PT KAI
+RailStation,RAIL:KRN,Organization,PT KAI
+RailStation,RAIL:KRR,Organization,PT KAI
+RailStation,RAIL:KRS,Organization,PT KAI
+RailStation,RAIL:KSB,Organization,PT KAI
+RailStation,RAIL:KSO,Organization,PT KAI
+RailStation,RAIL:KT,Organization,PT KAI
+RailStation,RAIL:KTA,Organization,PT KAI
+RailStation,RAIL:KTN,Organization,PT KAI
+RailStation,RAIL:KTS,Organization,PT KAI
+RailStation,RAIL:KUA,Organization,PT KAI
+RailStation,RAIL:KW,Organization,PT KAI
+RailStation,RAIL:KWN,Organization,PT KAI
+RailStation,RAIL:KYA,Organization,PT KAI
+RailStation,RAIL:LAG,Organization,PT KAI
+RailStation,RAIL:KTG,Organization,PT KAI
+RailStation,RAIL:LA,Organization,PT KAI
+RailStation,RAIL:LAR,Organization,PT KAI
+RailStation,RAIL:LBP,Organization,PT KAI
+RailStation,RAIL:LDT,Organization,PT KAI
+RailStation,RAIL:LKK,Organization,BPKA SULAWESI SELATAN
+RailStation,RAIL:LL,Organization,PT KAI
+RailStation,RAIL:LLG,Organization,PT KAI
+RailStation,RAIL:LMB,Organization,PT KAI
+RailStation,RAIL:LMG,Organization,PT KAI
+RailStation,RAIL:LMP,Organization,PT KAI
+RailStation,RAIL:LNA,Organization,PT KAI
+RailStation,RAIL:LO,Organization,PT KAI
+RailStation,RAIL:LP,Organization,PT KAI
+RailStation,RAIL:LPN,Organization,PT KAI
+RailStation,RAIL:LSR,Organization,PT KAI
+RailStation,RAIL:MA,Organization,PT KAI
+RailStation,RAIL:MAG,Organization,PT KAI
+RailStation,RAIL:MBM,Organization,PT KAI
+RailStation,RAIL:MBU,Organization,PT KAI
+RailStation,RAIL:MDL,Organization,BPKA SULAWESI SELATAN
+RailStation,RAIL:MDN,Organization,PT KAI
+RailStation,RAIL:LMA,Organization,PT KAI
+RailStation,RAIL:LBY,Organization,PT KAI
+RailStation,RAIL:ME,Organization,PT KAI
+RailStation,RAIL:MER,Organization,PT KAI
+RailStation,RAIL:MGB,Organization,PT KAI
+RailStation,RAIL:MGU,Organization,BPKA SULAWESI SELATAN
+RailStation,RAIL:MP,Organization,PT KAI
+RailStation,RAIL:NGW,Organization,PT KAI
+RailStation,RAIL:PSI,Organization,PT KAI
+RailStation,RAIL:SBL,Organization,PT KAI
+RailStation,RAIL:SDA,Organization,PT KAI
+RailStation,RAIL:SDR,Organization,PT KAI
+RailStation,RAIL:SMO,Organization,PT KAI
+RailStation,RAIL:STA,Organization,PT KAI
+RailStation,RAIL:TA,Organization,PT KAI
+RailStation,RAIL:TAL,Organization,PT KAI
+RailStation,RAIL:TGA,Organization,PT KAI
+RailStation,RAIL:TGL,Organization,PT KAI
+RailStation,RAIL:TLN,Organization,PT KAI
+RailStation,RAIL:TRK,Organization,PT KAI
+RailStation,RAIL:TSM,Organization,PT KAI
+RailStation,RAIL:WDU,Organization,PT KAI
+RailStation,RAIL:TAB,Organization,PT KAI
+RailStation,RAIL:TDM,Organization,PT KAI
+RailStation,RAIL:SLM,Organization,PT KAI
+RailStation,RAIL:PSJ,Organization,PT KAI
+RailStation,RAIL:WG,Organization,PT KAI
+RailStation,RAIL:WLR,Organization,PT KAI
+RailStation,RAIL:WNR,Organization,PT KAI
+RailStation,RAIL:WO,Organization,PT KAI
+RailStation,RAIL:WR,Organization,PT KAI
+RailStation,RAIL:YIA,Organization,PT KAI
+RailStation,RAIL:POS,Organization,PT KAI
+RailStation,RAIL:ABU,Organization,PT KAI
+RailStation,RAIL:GMM,Organization,PT KAI
+RailStation,RAIL:KMP,Organization,PT KAI
+RailStation,RAIL:KKL,Organization,PT KAI
+RailStation,RAIL:BUG,Organization,PT KAI
+RailStation,RAIL:SGJ,Organization,PT KAI
+RailStation,RAIL:SWD,Organization,PT KAI
+RailStation,RAIL:GLM,Organization,PT KAI
+RailStation,RAIL:MRW,Organization,PT KAI
+RailStation,RAIL:GRN,Organization,PT KAI
+RailStation,RAIL:KBT,Organization,PT KAI
+RailStation,RAIL:DPA,Organization,PT KAI
+RailStation,RAIL:BW,Organization,PT KAI
+RailStation,RAIL:PSR,Organization,PT KAI
+RailStation,RAIL:PET,Organization,PT KAI
+RailStation,RAIL:BWI,Organization,PT KAI
+RailStation,RAIL:KBR,Organization,PT KAI
+RailStation,RAIL:KSL,Organization,PT KAI
+RailStation,RAIL:RGP,Organization,PT KAI
+RailStation,RAIL:TGR,Organization,PT KAI
+RailStation,RAIL:BSS,Organization,PT KAI
+RailStation,RAIL:SPL,Organization,PT KAI
+RailStation,RAIL:MI,Organization,PT KAI
+RailStation,RAIL:AGO,Organization,PT KAI
+RailStation,RAIL:LDO,Organization,PT KAI
+RailStation,RAIL:AJ,Organization,PT KAI
+RailStation,RAIL:KTK,Organization,PT KAI
+RailStation,RAIL:NB,Organization,PT KAI
+RailStation,RAIL:NT,Organization,PT KAI
+RailStation,RAIL:KWE,Organization,PT KAI
+RailStation,RAIL:SBS,Organization,PT KAI
+RailStation,RAIL:LM,Organization,PT KAI
+RailStation,RAIL:SBB,Organization,PT KAI
+RailStation,RAIL:KLO,Organization,PT KAI
+RailStation,RAIL:SIT,Organization,PT KAI
+RailStation,RAIL:JTR,Organization,PT KAI
+RailStation,RAIL:PGJ,Organization,PT KAI
+RailStation,RAIL:RBP,Organization,PT KAI
+RailStation,RAIL:SBP,Organization,PT KAI
+RailStation,RAIL:RDA,Organization,PT KAI
+RailStation,RAIL:RN,Organization,PT KAI
+RailStation,RAIL:BO,Organization,PT KAI
+RailStation,RAIL:ML,Organization,PT KAI
+RailStation,RAIL:MLK,Organization,PT KAI
+RailStation,RAIL:NDL,Organization,PT KAI
+RailStation,RAIL:SLH,Organization,PT KAI
+RailStation,RAIL:SKW,Organization,PT KAI
+RailStation,RAIL:BWK,Organization,PT KAI
+RailStation,RAIL:TMN,Organization,PT KAI
+RailStation,RAIL:GRJ,Organization,PT KAI
+RailStation,RAIL:S19,Organization,PT KAI
+RailStation,RAIL:BRO,Organization,PT KAI
+RailStation,RAIL:BMG,Organization,PT KAI
+RailStation,RAIL:PLP,Organization,PT KAI
+RailStation,RAIL:S02,Organization,PT KAI
+RailStation,RAIL:NJG,Organization,PT KAI
+RailStation,RAIL:MLS,Organization,PT KAI
+RailStation,RAIL:KDG,Organization,PT KAI
+RailStation,RAIL:LEC,Organization,PT KAI
+RailStation,RAIL:STL,Organization,PT KAI
+RailStation,RAIL:RWL,Organization,PT KAI
+RailStation,RAIL:PTN,Organization,PT KAI
+RailStation,RAIL:SGS,Organization,PT KAI
+RailStation,RAIL:JN,Organization,PT KAI
+RailStation,RAIL:WNG,Organization,PT KAI
+RailStation,RAIL:WT,Organization,PT KAI
+RailStation,RAIL:PO,Organization,PT KAI
+RailStation,RAIL:BNS,Organization,PT KAI
+RailStation,RAIL:TAP,Organization,PT KAI
+RailStation,RAIL:JOR,Organization,PT KAI
+RailStation,RAIL:PRJ,Organization,PT KAI
+RailStation,RAIL:NTN,Organization,PT KAI
+RailStation,RAIL:KLR,Organization,PT KAI
+RailStation,RAIL:SDY,Organization,PT KAI
+RailStation,RAIL:NBN,Organization,PT KAI
+RailStation,RAIL:TPN,Organization,PT KAI
+RailStation,RAIL:S10,Organization,PT KAI
+RailStation,RAIL:LW,Organization,PT KAI
+RailStation,RAIL:SS,Organization,PT KAI
+RailStation,RAIL:SN,Organization,PT KAI
+RailStation,RAIL:BYM,Organization,PT KAI
+RailStation,RAIL:MGN,Organization,PT KAI
+RailStation,RAIL:PRB,Organization,PT KAI
+RailStation,RAIL:BTH,Organization,PT KAI
+RailStation,RAIL:SKJ,Organization,PT KAI
+RailStation,RAIL:GI,Organization,PT KAI
+RailStation,RAIL:PB,Organization,PT KAI
+RailStation,RAIL:PNT,Organization,PT KAI
+RailStation,RAIL:PE,Organization,PT KAI
+RailStation,RAIL:JI,Organization,PT KAI
+RailStation,RAIL:NL,Organization,PT KAI
+RailStation,RAIL:SEN,Organization,PT KAI
+RailStation,RAIL:TER,Organization,PT KAI
+RailStation,RAIL:KLS,Organization,PT KAI
+RailStation,RAIL:KTU,Organization,PT KAI
+RailStation,RAIL:SWT,Organization,PT KAI
+RailStation,RAIL:BBN,Organization,PT KAI
+RailStation,RAIL:YK,Organization,PT KAI
+RailStation,RAIL:PWR,Organization,PT KAI
+RailStation,RAIL:WNS,Organization,PT KAI
+RailStation,RAIL:RO,Organization,PT KAI
+RailStation,RAIL:KRL,Organization,PT KAI
+RailStation,RAIL:SOA,Organization,PT KAI
+RailStation,RAIL:KKD,Organization,PT KAI
+RailStation,RAIL:WN,Organization,PT KAI
+RailStation,RAIL:SRW,Organization,PT KAI
+RailStation,RAIL:KLC,Organization,PT KAI
+RailStation,RAIL:PPR,Organization,PT KAI
+RailStation,RAIL:PS,Organization,PT KAI
+RailStation,RAIL:PJI,Organization,PT KAI
+RailStation,RAIL:PNR,Organization,PT KAI
+RailStation,RAIL:KEH,Organization,PT KAI
+RailStation,RAIL:SMN,Organization,PT KAI
+RailStation,RAIL:KET,Organization,PT KAI
+RailStation,RAIL:PWA,Organization,PT KAI
+RailStation,RAIL:TPL,Organization,PT KAI
+RailStation,RAIL:SKH,Organization,PT KAI
+RailStation,RAIL:GM,Organization,PT KAI
+RailStation,RAIL:SKP,Organization,PT KAI
+RailStation,RAIL:LBG,Organization,PT KAI
+RailStation,RAIL:KJ,Organization,PT KAI
+RailStation,RAIL:KH,Organization,PT KAI
+RailStation,RAIL:IJ,Organization,PT KAI
+RailStation,RAIL:TBK,Organization,PT KAI
+RailStation,RAIL:BRN,Organization,PT KAI
+RailStation,RAIL:SKM,Organization,PT KAI
+RailStation,RAIL:KWG,Organization,PT KAI
+RailStation,RAIL:MN,Organization,PT KAI
+RailStation,RAIL:NJ,Organization,PT KAI
+RailStation,RAIL:SPH,Organization,PT KAI
+RailStation,RAIL:KN,Organization,PT KAI
+RailStation,RAIL:KIM,Organization,PT KAI
+RailStation,RAIL:SEM,Organization,PT KAI
+RailStation,RAIL:DNY,Organization,PT KAI
+RailStation,RAIL:KNL,Organization,PT KAI
+RailStation,RAIL:BG,Organization,PT KAI
+RailStation,RAIL:BBD,Organization,PT KAI
+RailStation,RAIL:BGR,Organization,PT KAI
+RailStation,RAIL:RDN,Organization,PT KAI
+RailStation,RAIL:SRD,Organization,PT KAI
+RailStation,RAIL:KMR,Organization,PT KAI
+RailStation,RAIL:KBS,Organization,PT KAI
+RailStation,RAIL:CRB,Organization,PT KAI
+RailStation,RAIL:PR,Organization,PT KAI
+RailStation,RAIL:GLP,Organization,PT KAI
+RailStation,RAIL:MTN,Organization,PT KAI
+RailStation,RAIL:TSI,Organization,PT KAI
+RailStation,RAIL:BAB,Organization,PT KAI
+RailStation,RAIL:SIL,Organization,PT KAI
+RailStation,RAIL:PWS,Organization,PT KAI
+RailStation,RAIL:SLO,Organization,PT KAI
+RailStation,RAIL:GG,Organization,PT KAI
+RailStation,RAIL:NTG,Organization,PT KAI
+RailStation,RAIL:MSR,Organization,PT KAI
+RailStation,RAIL:KO,Organization,PT KAI
+RailStation,RAIL:PWJ,Organization,PT KAI
+RailStation,RAIL:SOK,Organization,PT KAI
+RailStation,RAIL:CPI,Organization,PT KAI
+RailStation,RAIL:MR,Organization,PT KAI
+RailStation,RAIL:CRM,Organization,PT KAI
+RailStation,RAIL:MTY,Organization,PT KAI
+RailStation,RAIL:BLD,Organization,PT KAI
+RailStation,RAIL:GP,Organization,PT KAI
+RailStation,RAIL:MGP,Organization,PT KAI
+RailStation,RAIL:SIW,Organization,PT KAI
+RailStation,RAIL:MG,Organization,PT KAI
+RailStation,RAIL:MRJ,Organization,PT KAI
+RailStation,RAIL:PKT,Organization,PT KAI
+RailStation,RAIL:BJRS,Organization,PT KAI
+RailStation,RAIL:KRO,Organization,PT KAI
+RailStation,RAIL:KG,Organization,PT KAI
+RailStation,RAIL:KDB,Organization,PT KAI
+RailStation,RAIL:MLW,Organization,PT KAI
+RailStation,RAIL:PBG,Organization,PT KAI
+RailStation,RAIL:KGD,Organization,PT KAI
+RailStation,RAIL:BA,Organization,PT KAI
+RailStation,RAIL:LN,Organization,PT KAI
+RailStation,RAIL:WS,Organization,PT KAI
+RailStation,RAIL:PWT,Organization,PT KAI
+RailStation,RAIL:PYM,Organization,PT KAI
+RailStation,RAIL:SOR,Organization,PT KAI
+RailStation,RAIL:SCA,Organization,PT KAI
+RailStation,RAIL:KDN,Organization,PT KAI
+RailStation,RAIL:BH,Organization,PT KAI
+RailStation,RAIL:SR,Organization,PT KAI
+RailStation,RAIL:WK,Organization,PT KAI
+RailStation,RAIL:AW,Organization,PT KAI
+RailStation,RAIL:KNP,Organization,PT KAI
+RailStation,RAIL:MNJ,Organization,PT KAI
+RailStation,RAIL:BJG,Organization,PT KAI
+RailStation,RAIL:PAT,Organization,PT KAI
+RailStation,RAIL:SUM,Organization,PT KAI
+RailStation,RAIL:BDN,Organization,PT KAI
+RailStation,RAIL:IH,Organization,PT KAI
+RailStation,RAIL:KRT,Organization,PT KAI
+RailStation,RAIL:JMB,Organization,PT KAI
+RailStation,RAIL:GPK,Organization,PT KAI
+RailStation,RAIL:CSN,Organization,PT KAI
+RailStation,RAIL:CI,Organization,PT KAI
+RailStation,RAIL:SGU,Organization,PT KAI
+RailStation,RAIL:KAH,Organization,PT KAI
+RailStation,RAIL:NBG,Organization,PT KAI
+RailStation,RAIL:BLK,Organization,PT KAI
+RailStation,RAIL:RCL,Organization,PT KAI
+RailStation,RAIL:TMG,Organization,PT KAI
+RailStation,RAIL:PRN,Organization,PT KAI
+RailStation,RAIL:SPJ,Organization,PT KAI
+RailStation,RAIL:ABR,Organization,PT KAI
+RailStation,RAIL:TTG,Organization,PT KAI
+RailStation,RAIL:MST,Organization,PT KAI
+RailStation,RAIL:SDT,Organization,PT KAI
+RailStation,RAIL:BET,Organization,PT KAI
+RailStation,RAIL:KLM,Organization,PT KAI
+RailStation,RAIL:RJP,Organization,PT KAI
+RailStation,RAIL:SB,Organization,PT KAI
+RailStation,RAIL:SBI,Organization,PT KAI
+RailStation,RAIL:TJN,Organization,PT KAI
+RailStation,RAIL:BRT,Organization,PT KAI
+RailStation,RAIL:KDU,Organization,PT KAI
+RailStation,RAIL:TGK,Organization,PT KAI
+RailStation,RAIL:KTPG,Organization,PT KAI
+RailStation,RAIL:PEE,Organization,PT KAI
+RailStation,RAIL:BRI,Organization,PT KAI
+RailStation,RAIL:GGD,Organization,PT KAI
+RailStation,RAIL:BMA,Organization,PT KAI
+RailStation,RAIL:KPA,Organization,PT KAI
+RailStation,RAIL:LG,Organization,PT KAI
+RailStation,RAIL:PDS,Organization,PT KAI
+RailStation,RAIL:SL,Organization,PT KAI
+RailStation,RAIL:TBO,Organization,PT KAI
+RailStation,RAIL:RBG,Organization,PT KAI
+RailStation,RAIL:TLW,Organization,PT KAI
+RailStation,RAIL:LKP,Organization,PT KAI
+RailStation,RAIL:SPG,Organization,PT KAI
+RailStation,RAIL:MDG,Organization,PT KAI
+RailStation,RAIL:BNE,Organization,PT KAI
+RailStation,RAIL:KEI,Organization,PT KAI
+RailStation,RAIL:BAH,Organization,PT KAI
+RailStation,RAIL:PM,Organization,PT KAI
+RailStation,RAIL:KML,Organization,PT KAI
+RailStation,RAIL:PAE,Organization,PT KAI
+RailStation,RAIL:KNB,Organization,PT KAI
+RailStation,RAIL:KSE,Organization,PT KAI
+RailStation,RAIL:KWR,Organization,PT KAI
+RailStation,RAIL:TRJ,Organization,PT KAI
+RailStation,RAIL:BJ,Organization,PT KAI
+RailStation,RAIL:CAW,Organization,PT KAI
+RailStation,RAIL:PNL,Organization,PT KAI
+RailStation,RAIL:GBN,Organization,PT KAI
+RailStation,RAIL:CAA,Organization,PT KAI
+RailStation,RAIL:KIT,Organization,PT KAI
+RailStation,RAIL:GEB,Organization,PT KAI
+RailStation,RAIL:NBO,Organization,PT KAI
+RailStation,RAIL:PPK,Organization,PT KAI
+RailStation,RAIL:SDI,Organization,PT KAI
+RailStation,RAIL:SLL,Organization,PT KAI
+RailStation,RAIL:TKD,Organization,PT KAI
+RailStation,RAIL:BGA,Organization,PT KAI
+RailStation,RAIL:JRE,Organization,PT KAI
+RailStation,RAIL:ADK,Organization,PT KAI
+RailStation,RAIL:KPD,Organization,PT KAI
+RailStation,RAIL:PDU,Organization,PT KAI
+RailStation,RAIL:CEK,Organization,PT KAI
+RailStation,RAIL:BBT,Organization,PT KAI
+RailStation,RAIL:SBN,Organization,PT KAI
+RailStation,RAIL:KRAI,Organization,PT KAI
+RailStation,RAIL:TGG,Organization,PT KAI
+RailStation,RAIL:WB,Organization,PT KAI
+RailStation,RAIL:BMW,Organization,PT KAI
+RailStation,RAIL:LBJ,Organization,PT KAI
+RailStation,RAIL:TGW,Organization,PT KAI
+RailStation,RAIL:SGG,Organization,PT KAI
+RailStation,RAIL:SRG,Organization,PT KAI
+RailStation,RAIL:KLG,Organization,PT KAI
+RailStation,RAIL:TBN,Organization,PT KAI
+RailStation,RAIL:MAN,Organization,PT KAI
+RailStation,RAIL:PMG,Organization,PT KAI
+RailStation,RAIL:RAG,Organization,PT KAI
+RailStation,RAIL:MGS,Organization,PT KAI
+RailStation,RAIL:WRS,Organization,PT KAI
+RailStation,RAIL:PW,Organization,PT KAI
+RailStation,RAIL:KDR,Organization,PT KAI
+RailStation,RAIL:BLP,Organization,PT KAI
+RailStation,RAIL:GOG,Organization,PT KAI
+RailStation,RAIL:NG,Organization,PT KAI
+RailStation,RAIL:BBG,Organization,PT KAI
+RailStation,RAIL:LRA,Organization,PT KAI
+RailStation,RAIL:JRK,Organization,PT KAI
+RailStation,RAIL:KBD,Organization,PT KAI
+RailStation,RAIL:MKG,Organization,PT KAI
+RailStation,RAIL:KLN,Organization,PT KAI
+RailStation,RAIL:KNS,Organization,PT KAI
+RailStation,RAIL:SMP,Organization,PT KAI
+RailStation,RAIL:BSK,Organization,PT KAI
+RailStation,RAIL:WPO,Organization,PT KAI
+RailStation,RAIL:JON,Organization,PT KAI
+RailStation,RAIL:NA,Organization,PT KAI
+RailStation,RAIL:BLA,Organization,PT KAI
+RailStation,RAIL:SMG,Organization,PT KAI
+RailStation,RAIL:GNK,Organization,PT KAI
+RailStation,RAIL:SMH,Organization,PT KAI
+RailStation,RAIL:ATA,Organization,PT KAI
+RailStation,RAIL:CEL,Organization,PT KAI
+RailStation,RAIL:RCK,Organization,PT KAI
+RailStation,RAIL:SLW,Organization,PT KAI
+RailStation,RAIL:SMC,Organization,PT KAI
+RailStation,RAIL:SRI,Organization,PT KAI
+RailStation,RAIL:PLB,Organization,PT KAI
+RailStation,RAIL:CO,Organization,PT KAI
+RailStation,RAIL:UJN,Organization,PT KAI
+RailStation,RAIL:AND,Organization,PT KAI
+RailStation,RAIL:PTA,Organization,PT KAI
+RailStation,RAIL:TAS,Organization,PT KAI
+RailStation,RAIL:PK,Organization,PT KAI
+RailStation,RAIL:TN,Organization,PT KAI
+RailStation,RAIL:SAY,Organization,PT KAI
+RailStation,RAIL:BJN,Organization,PT KAI
+RailStation,RAIL:DM,Organization,PT KAI
+RailStation,RAIL:BD,Organization,PT KAI
+RailStation,RAIL:CIR,Organization,PT KAI
+RailStation,RAIL:SD,Organization,PT KAI
+RailStation,RAIL:PDL,Organization,PT KAI
+RailStation,RAIL:LR,Organization,PT KAI
+RailStation,RAIL:SDU,Organization,PT KAI
+RailStation,RAIL:TAU,Organization,PT KAI
+RailStation,RAIL:KRW,Organization,PT KAI
+RailStation,RAIL:RM,Organization,PT KAI
+RailStation,RAIL:MLB,Organization,PT KAI
+RailStation,RAIL:SLJ,Organization,PT KAI
+RailStation,RAIL:NLR,Organization,PT KAI
+RailStation,RAIL:MNT,Organization,PT KAI
+RailStation,RAIL:KS,Organization,PT KAI
+RailStation,RAIL:BKN,Organization,PT KAI
+RailStation,RAIL:PML,Organization,PT KAI
+RailStation,RAIL:TG,Organization,PT KAI
+RailStation,RAIL:TGP,Organization,PT KAI
+RailStation,RAIL:WDW,Organization,PT KAI
+RailStation,RAIL:LWG,Organization,PT KAI
+RailStation,RAIL:CG,Organization,PT KAI
+RailStation,RAIL:CNK,Organization,PT KAI
+RailStation,RAIL:BDW,Organization,PT KAI
+RailStation,RAIL:AWN,Organization,PT KAI
+RailStation,RAIL:KLW,Organization,PT KAI
+RailStation,RAIL:WLH,Organization,PT KAI
+RailStation,RAIL:PMT,Organization,PT KAI
+RailStation,RAIL:PT,Organization,PT KAI
+RailStation,RAIL:MY,Organization,PT KAI
+RailStation,RAIL:JU,Organization,PT KAI
+RailStation,RAIL:DEK,Organization,PT KAI
+RailStation,RAIL:LS,Organization,PT KAI
+RailStation,RAIL:BIS,Organization,PT KAI
+RailStation,RAIL:S15,Organization,PT KAI
+RailStation,RAIL:MSI,Organization,PT KAI
+RailStation,RAIL:PLD,Organization,PT KAI
+RailStation,RAIL:RH,Organization,PT KAI
+RailStation,RAIL:SKT,Organization,PT KAI
+RailStation,RAIL:SUT,Organization,PT KAI
+RailStation,RAIL:KTM,Organization,PT KAI
+RailStation,RAIL:SAD,Organization,PT KAI
+RailStation,RAIL:GPI,Organization,PT KAI
+RailStation,RAIL:KAB,Organization,PT KAI
+RailStation,RAIL:TLS,Organization,PT KAI
+RailStation,RAIL:CLH,Organization,PT KAI
+RailStation,RAIL:CRA,Organization,PT KAI
+RailStation,RAIL:CKM,Organization,PT KAI
+RailStation,RAIL:PAS,Organization,PT KAI
+RailStation,RAIL:PRI,Organization,PT KAI
+RailStation,RAIL:PAB,Organization,PT KAI
+RailStation,RAIL:TJS,Organization,PT KAI
+RailStation,RAIL:TAY,Organization,PT KAI
+RailStation,RAIL:PDRG,Organization,PT KAI
+RailStation,RAIL:BJD,Organization,PT KAI
+RailStation,RAIL:NMO,Organization,PT KAI
+RailStation,RAIL:PGB,Organization,PT KAI
+RailStation,RAIL:PWK,Organization,PT KAI
+RailStation,RAIL:TIS,Organization,PT KAI
+RailStation,RAIL:POC,Organization,PT KAI
+RailStation,RAIL:MJ,Organization,PT KAI
+RailStation,RAIL:CC,Organization,PT KAI
+RailStation,RAIL:PRP,Organization,PT KAI
+RailStation,RAIL:RK,Organization,PT KAI
+RailStation,RAIL:RU,Organization,PT KAI
+RailStation,RAIL:SDM,Organization,PT KAI
+RailStation,RAIL:SRP,Organization,PT KAI
+RailStation,RAIL:TEJ,Organization,PT KAI
+RailStation,RAIL:TGS,Organization,PT KAI
+RailStation,RAIL:TNT,Organization,PT KAI
+RailStation,RAIL:UI,Organization,PT KAI
+RailStation,RAIL:UP,Organization,PT KAI
+RailStation,RAIL:CWG,Organization,PT KAI
+RailStation,RAIL:MTM,Organization,PT KAI
+RailStation,RAIL:BEK,Organization,PT KAI
+RailStation,RAIL:NS17 BLA,Organization,PT MRT JAKARTA
+RailStation,RAIL:NS18 HJN,Organization,PT MRT JAKARTA
+RailStation,RAIL:NS19 CPR,Organization,PT MRT JAKARTA
+RailStation,RAIL:NS20 FTM,Organization,PT MRT JAKARTA
+RailStation,RAIL:NS21 LBB,Organization,PT MRT JAKARTA
+RailStation,RAIL:PDJ,Organization,PT KAI
+RailStation,RAIL:PSM,Organization,PT KAI
+RailStation,RAIL:PSMB,Organization,PT KAI
+RailStation,RAIL:TMI,Organization,PT KAI
+RailStation,RAIL:CPN,Organization,PT KAI
+RailStation,RAIL:BKS,Organization,PT KAI
+RailStation,RAIL:CKL,Organization,PT KAI
+RailStation,RAIL:MTR,Organization,PT KAI
+RailStation,RAIL:NS11 STB,Organization,PT MRT JAKARTA
+RailStation,RAIL:NS12 BNH,Organization,PT MRT JAKARTA
+RailStation,RAIL:NS13 IST,Organization,PT MRT JAKARTA
+RailStation,RAIL:NS14 SNY,Organization,PT MRT JAKARTA
+RailStation,RAIL:NS15 SSM,Organization,PT MRT JAKARTA
+RailStation,RAIL:NS16 BLM,Organization,PT MRT JAKARTA
+RailStation,RAIL:PAN,Organization,PT KAI
+RailStation,RAIL:RAS,Organization,PT KAI
+RailStation,RAIL:TEB,Organization,PT KAI
+RailStation,RAIL:S-06 VEL,Organization,PT LRT JAKARTA
+RailStation,RAIL:S-05 EQS,Organization,PT LRT JAKARTA
+RailStation,RAIL:S-03 BVS,Organization,PT LRT JAKARTA
+RailStation,RAIL:NS09 BHI,Organization,PT MRT JAKARTA
+RailStation,RAIL:NS10 DKA,Organization,PT MRT JAKARTA
+RailStation,RAIL:PI,Organization,PT KAI
+RailStation,RAIL:PLM,Organization,PT KAI
+RailStation,RAIL:POK,Organization,PT KAI
+RailStation,RAIL:PSE,Organization,PT KAI
+RailStation,RAIL:SET,Organization,PT KAI
+RailStation,RAIL:SUD,Organization,PT KAI
+RailStation,RAIL:SUDB,Organization,PT KAI
+RailStation,RAIL:THB,Organization,PT KAI
+RailStation,RAIL:TNG,Organization,PT KAI
+RailStation,RAIL:S20,Organization,PT KCIC
+RailStation,RAIL:S-01 PGD,Organization,PT LRT JAKARTA
+RailStation,RAIL:S-02 BVU,Organization,PT LRT JAKARTA
+RailStation,RAIL:S-04 PUM,Organization,PT LRT JAKARTA
+RailStation,RAIL:JAKG,Organization,PT KAI
+RailStation,RAIL:SAO,Organization,PT KAI
+RailStation,RAIL:JIS,Organization,PT KAI
+RailStation,RAIL:AC,Organization,PT KAI
+RailStation,RAIL:PSG,Organization,PT KAI
+RailStation,RAIL:RJW,Organization,PT KAI
+RailStation,RAIL:RW,Organization,PT KAI
+RailStation,RAIL:SG,Organization,PT KAI
+RailStation,RAIL:SW,Organization,PT KAI
+RailStation,RAIL:TB,Organization,PT KAI
+RailStation,RAIL:TKO,Organization,PT KAI
+RailStation,RAIL:TPK,Organization,PT KAI
+RailStation,RAIL:WLT,Organization,PT KAI
+RailStation,RAIL:POO,Organization,PT KAI
+RailStation,RAIL:JICT,Organization,PT KAI
+RailStation,RAIL:CGD,Organization,PT KAI
+RailStation,RAIL:GR,Organization,PT KAI
+RailStation,RAIL:THN,Organization,PT KAI
+RailStation,RAIL:SKN,Organization,PT KAI
+RailStation,RAIL:BKI,Organization,PT KAI
+RailStation,RAIL:RJS,Organization,PT KAI
+RailStation,RAIL:RMG,Organization,BPKA SULAWESI SELATAN
+RailStation,RAIL:BTI,Organization,PT KAI
+RailStation,RAIL:RGS,Organization,PT KAI
+RailStation,RAIL:SLS,Organization,PT KAI
+RailStation,RAIL:TGI,Organization,PT KAI
+RailStation,RAIL:BBA,Organization,PT KAI
+RailStation,RAIL:TNK,Organization,PT KAI
+RailStation,RAIL:TKS,Organization,BPKA SULAWESI SELATAN
+RailStation,RAIL:TOJB,Organization,PT KAI
+RailStation,RAIL:KTP,Organization,PT KAI
+RailStation,RAIL:CMS,Organization,PT KAI
+RailStation,RAIL:MRG,Organization,BPKA SULAWESI SELATAN
+RailStation,RAIL:CEP,Organization,PT KAI
+RailStation,RAIL:NGN,Organization,PT KAI
+RailStation,RAIL:BBU,Organization,PT KAI
+RailStation,RAIL:NRR,Organization,PT KAI
+RailStation,RAIL:TJO,Organization,PT KAI
+RailStation,RAIL:WAP,Organization,PT KAI
+RailStation,RAIL:PKJ,Organization,BPKA SULAWESI SELATAN
+RailStation,RAIL:TAN,Organization,BPKA SULAWESI SELATAN
+RailStation,RAIL:TLY,Organization,PT KAI
+RailStation,RAIL:WAY,Organization,PT KAI
+RailStation,RAIL:S09,Organization,PT KAI
+RailStation,RAIL:BAR,Organization,BPKA SULAWESI SELATAN
+RailStation,RAIL:GAR,Organization,BPKA SULAWESI SELATAN
+RailStation,RAIL:SCT,Organization,PT KAI
+RailStation,RAIL:TMB,Organization,PT KAI
+RailStation,RAIL:BGM,Organization,PT KAI
+RailStation,RAIL:BJI,Organization,PT KAI
+RailStation,RAIL:SGT,Organization,PT KAI
+RailStation,RAIL:GLS,Organization,PT KAI
+RailStation,RAIL:AER,Organization,PT KAI
+RailStation,RAIL:SPC,Organization,PT KAI
+RailStation,RAIL:KMK,Organization,PT KAI
+RailStation,RAIL:LBT,Organization,PT KAI
+RailStation,RAIL:BLT,Organization,PT KAI
+RailStation,RAIL:KPY,Organization,PT KAI
+RailStation,RAIL:BIK,Organization,PT KAI
+RailStation,RAIL:DUR/DAN,Organization,PT KAI
+RailStation,RAIL:LRM,Organization,PT KAI
+RailStation,RAIL:TLB,Organization,PT KAI
+RailStation,RAIL:MET,Organization,PT KAI
+RailStation,RAIL:KBU,Organization,PT KAI
+RailStation,RAIL:PGG,Organization,PT KAI
+RailStation,RAIL:MNS,Organization,BPKA SULAWESI SELATAN
+RailStation,RAIL:PLO,Organization,BPKA SULAWESI SELATAN
+RailStation,RAIL:BTA,Organization,PT KAI
+RailStation,RAIL:TI,Organization,PT KAI
+RailStation,RAIL:PBM,Organization,PT KAI
+RailStation,RAIL:SNA,Organization,PT KAI
+RailStation,RAIL:MRL,Organization,PT KAI
+RailStation,RAIL:UJM,Organization,PT KAI
+RailStation,RAIL:PNG,Organization,PT KAI
+RailStation,RAIL:X5,Organization,PT KAI
+RailStation,RAIL:NRU,Organization,PT KAI
+RailStation,RAIL:S01,Organization,PT KAI
+RailStation,RAIL:GNM,Organization,PT KAI
+RailStation,RAIL:S03,Organization,PT KAI
+RailStation,RAIL:KOP,Organization,PT KAI
+RailStation,RAIL:TLP,Organization,PT KAI
+RailStation,RAIL:S18,Organization,PT KAI
+RailStation,RAIL:PNM,Organization,PT KAI
+RailStation,RAIL:BIB,Organization,PT KAI
+RailStation,RAIL:PBR,Organization,PT KAI
+RailStation,RAIL:S12,Organization,PT KAI
+RailStation,RAIL:MSL,Organization,PT KAI
+RailStation,RAIL:LEB,Organization,PT KAI
+RailStation,RAIL:KED,Organization,PT KAI
+RailStation,RAIL:ASM,Organization,PT KAI
+RailStation,RAIL:SKU,Organization,PT KAI
+RailStation,RAIL:TJR,Organization,PT KAI
+RailStation,RAIL:TTR,Organization,PT KAI
+RailStation,RAIL:S14,Organization,PT KAI
+RailStation,RAIL:KPT,Organization,PT KAI
+RailStation,RAIL:POL,Organization,PT KAI
+RailStation,RAIL:GLB,Organization,PT KAI
+RailStation,RAIL:SDN,Organization,PT KAI
+RailStation,RAIL:IDR,Organization,PT KAI
+RailStation,RAIL:KAS,Organization,PT KAI
+RailStation,RAIL:SIG,Organization,PT KAI
+RailStation,RAIL:PUK,Organization,PT KAI
+RailStation,RAIL:S13,Organization,PT KAI
+RailStation,RAIL:PYK,Organization,PT KAI
+RailStation,RAIL:RSU,Organization,PT KAI
+RailStation,RAIL:PRM,Organization,PT KAI
+RailStation,RAIL:S06,Organization,PT KAI
+RailStation,RAIL:PGT,Organization,PT KAI
+RailStation,RAIL:BSO,Organization,PT KAI
+RailStation,RAIL:BKT,Organization,PT KAI
+RailStation,RAIL:KOB,Organization,PT KAI
+RailStation,RAIL:PP,Organization,PT KAI
+RailStation,RAIL:KKR,Organization,PT KAI
+RailStation,RAIL:KDP,Organization,PT KAI
+RailStation,RAIL:SPR,Organization,PT KAI
+RailStation,RAIL:BTL,Organization,PT KAI
+RailStation,RAIL:NRS,Organization,PT KAI
+RailStation,RAIL:PAK,Organization,PT KAI
+RailStation,RAIL:PMN,Organization,PT KAI
+RailStation,RAIL:S07,Organization,PT KAI
+RailStation,RAIL:MRO,Organization,PT KAI
+RailStation,RAIL:SWL,Organization,PT KAI
+RailStation,RAIL:BIM,Organization,PT KAI
+RailStation,RAIL:MKL,Organization,PT KAI
+RailStation,RAIL:SLN,Organization,PT KAI
+RailStation,RAIL:SNL,Organization,PT KAI
+RailStation,RAIL:SCN,Organization,PT KAI
+RailStation,RAIL:PRU,Organization,PT KAI
+RailStation,RAIL:PD,Organization,PT KAI
+RailStation,RAIL:AI,Organization,PT KAI
+RailStation,RAIL:PLA,Organization,PT KAI
+RailStation,RAIL:SLK,Organization,PT KAI
+RailStation,RAIL:IDA,Organization,PT KAI
+RailStation,RAIL:KAJ,Organization,PT KAI
+RailStation,RAIL:AT,Organization,PT KAI
+RailStation,RAIL:SKA,Organization,PT KAI
+RailStation,RAIL:TBY,Organization,PT KAI
+RailStation,RAIL:BKP,Organization,PT KAI
+RailStation,RAIL:AKN,Organization,PT KAI
+RailStation,RAIL:DAB,Organization,PT KAI
+RailStation,RAIL:RAPB,Organization,PT KAI
+RailStation,RAIL:SIU,Organization,PT KAI
+RailStation,RAIL:PHA,Organization,PT KAI
+RailStation,RAIL:AKB,Organization,PT KAI
+RailStation,RAIL:TUK,Organization,PT KAI
+RailStation,RAIL:HL,Organization,PT KAI
+RailStation,RAIL:PUR,Organization,PT KAI
+RailStation,RAIL:RAP,Organization,PT KAI
+RailStation,RAIL:SIR,Organization,PT KAI
+RailStation,RAIL:TBI,Organization,PT KAI
+RailStation,RAIL:BUU,Organization,PT KAI
+RailStation,RAIL:PBA,Organization,PT KAI
+RailStation,RAIL:DSU,Organization,PT KAI
+RailStation,RAIL:SMK,Organization,PT KAI
+RailStation,RAIL:GNB,Organization,PT KAI
+RailStation,RAIL:PRA,Organization,PT KAI
+RailStation,RAIL:RPH,Organization,PT KAI
+RailStation,RAIL:CBN,Organization,PT KAI
+RailStation,RAIL:BLI,Organization,PT KAI
+RailStation,RAIL:LTD,Organization,PT KAI
+RailStation,RAIL:SBJ,Organization,PT KAI
+RailStation,RAIL:BAP,Organization,PT KAI
+RailStation,RAIL:ARB,Organization,PT KAI
+RailStation,RAIL:TTP,Organization,PT KAI
+RailStation,RAIL:SBT,Organization,PT KAI
+RailStation,RAIL:LBU,Organization,PT KAI
+RailStation,RAIL:UB,Organization,PT KAI
+RailStation,RAIL:GBA,Organization,PT KAI
+RailStation,RAIL:PBD,Organization,PT KAI
+RailStation,RAIL:BSG,Organization,PT KAI
+RailStation,RAIL:SSR,Organization,PT KAI
+RailStation,RAIL:HLB,Organization,PT KAI
+RailStation,RAIL:KRJ,Organization,PT KAI
+RailStation,RAIL:SLP,Organization,PT KAI
+RailStation,RAIL:MASIH USULAN,Organization,PT KAI
+RailStation,RAIL:BLW,Organization,PT KAI
+RailStation,RAIL:SI,Organization,PT KAI
+RailStation,RAIL:CS,Organization,PT KAI
+RailStation,RAIL:S11,Organization,PT KAI
+RailStation,RAIL:CBD,Organization,PT KAI
+RailStation,RAIL:CCR,Organization,PT KAI
+RailStation,RAIL:PC,Organization,PT KAI
+RailStation,RAIL:SBO,Organization,PT KAI
+RailStation,RAIL:SRJ,Organization,PT KAI
+RailStation,RAIL:BWO,Organization,PT KAI
+RailStation,RAIL:CU,Organization,PT KAI
+RailStation,RAIL:CGB,Organization,PT KAI
+RailStation,RAIL:CSA,Organization,PT KAI
+RailStation,RAIL:KE,Organization,PT KAI
+RailStation,RAIL:MSG,Organization,PT KAI
+RailStation,RAIL:PRK,Organization,PT KAI
+RailStation,RAIL:GRG,Organization,PT KAI
+RailStation,RAIL:KAT,Organization,PT KAI
+RailStation,RAIL:TTI,Organization,PT KAI
+RailStation,RAIL:SMB,Organization,PT KAI
+RailStation,RAIL:GS,Organization,PT KAI
+RailStation,RAIL:RB,Organization,PT KAI
+RailStation,RAIL:KCN,Organization,PT KAI
+RailStation,RAIL:KTJ,Organization,PT KAI
+RailStation,RAIL:TKE,Organization,PT KAI
+RailStation,RAIL:TGD,Organization,PT KAI
+ShippingService,PELNI:0:NGGAPULU,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:1:NGGAPULU,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:2:NGGAPULU,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:3:NGGAPULU,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:4:NGGAPULU,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:5:NGGAPULU,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:6:NGGAPULU,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:7:NGGAPULU,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:8:NGGAPULU,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:9:NGGAPULU,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:10:LABOBAR,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:11:LABOBAR,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:12:LABOBAR,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:13:LABOBAR,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:14:LABOBAR,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:15:UMSINI,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:16:KERINCI,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:17:TIDAR,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:18:DOBONSOLO,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:19:CIREMAI,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:20:LAMBELU,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:21:SINABUNG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:22:SINABUNG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:23:SINABUNG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:24:SINABUNG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:25:SINABUNG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:26:SINABUNG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:27:SINABUNG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:28:DOROLONDA,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:29:SINABUNG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:30:SINABUNG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:31:SINABUNG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:32:SINABUNG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:33:SINABUNG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:34:KELUD,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:35:KELUD,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:36:KELUD,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:37:BUKIT SIGUNTANG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:38:BUKIT SIGUNTANG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:39:BUKIT SIGUNTANG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:40:BUKIT SIGUNTANG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:41:BUKIT SIGUNTANG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:42:BUKIT SIGUNTANG,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:43:DOROLONDA,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:44:DOROLONDA,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:45:DOROLONDA,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:46:DOROLONDA,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:47:DOROLONDA,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:48:DOROLONDA,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:49:DOROLONDA,Organization,PT PELNI (PERSERO)
+ShippingService,PELNI:50:NGGAPULU,Organization,PT PELNI (PERSERO)
