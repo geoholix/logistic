@@ -24,11 +24,36 @@ window.APP_CONFIG = {
     // Road cost assumption (SupplyChain/config/cost_parameters.csv truck_rp_per_ton_km)
     roadCostRpPerTonKm: 500,
     travelModes: [
-      { id: "Trucking Time", label: "Truck — fastest", color: "#34ac46", icon: "car" },
+      { id: "Trucking Time", label: "Truck only", color: "#34ac46", icon: "car" },
+      { id: "Truck + rail (KAI)", label: "Truck + rail (KAI Logistik)", color: "#a066d3", icon: "train", kind: "rail" },
       { id: "Trucking Distance", label: "Truck — shortest", color: "#50a7da", icon: "measure" },
       { id: "Driving Time", label: "Van — fastest", color: "#f2b134", icon: "car" },
     ],
-    defaultModes: ["Trucking Time", "Trucking Distance"],
+    defaultModes: ["Trucking Time", "Truck + rail (KAI)"],
+  },
+
+  // Rail option for the ArcGIS Online provider: truck first mile → KAI rail → truck last mile.
+  // Terminals and services from the KAI Logistik meeting (7 Dec 2026); other rail links come from the graph (CONNECTS_TO RAIL).
+  rail: {
+    links: [
+      // Kalog 1 & 2 daily round trips, Kalog 3 every two days
+      { name: "Kalog (Kalimas – Sungai Lagoa)", a: { name: "Kalimas", x: 112.7351, y: -7.2197 }, b: { name: "Sungai Lagoa", x: 106.8781, y: -6.1119 }, km: null },
+    ],
+    circuity: 1.12, // rail km ≈ straight line × this, when the graph has no rail km for the link
+    maxAccessKm: 120, // max straight-line truck distance to/from a rail terminal
+  },
+
+  // Cost and emission assumptions (Rp per ton; SupplyChain/config/cost_parameters.csv) — not quotes
+  costs: {
+    truckRpPerTonKm: 500,
+    railRpPerTonKm: 300,
+    railHandlingRpPerTon: 50000, // lift on/off per terminal
+    railSpeedKmh: 45,
+    railTransferMin: 360, // per terminal
+    // Policy factors raised by KAI Logistik: VAT on rail 12%, on trucking 1.2% (yellow-plate trucks 0%)
+    vat: { rail: 0.12, truck: 0.012 },
+    // kg CO2 per ton-km (typical values, to be replaced with KAI / GLEC factors)
+    co2KgPerTonKm: { ROAD: 0.062, RAIL: 0.022, SEA: 0.016, FERRY: 0.03, AIR: 0.6 },
   },
 
   // Multimodal web tool — to use it, rename this to routeService (and the one above to something else).
@@ -54,9 +79,10 @@ window.APP_CONFIG = {
   geocodeUrl: "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer",
 
   // Example trip shown on first load
+  // Surabaya exporter shipping through a Tanjung Priok sailing (KAI Logistik's container imbalance question)
   exampleTrip: {
-    origin: { name: "Lampung Tengah (sugar belt)", x: 105.21, y: -4.87 },
-    destination: { name: "Denpasar", x: 115.2167, y: -8.65 },
+    origin: { name: "SIER Rungkut industrial estate, Surabaya", x: 112.772, y: -7.33 },
+    destination: { name: "Tg. Priok (Sea port)", x: 106.8882, y: -6.1017 },
     tons: 20,
   },
 

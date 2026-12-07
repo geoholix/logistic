@@ -105,7 +105,7 @@ export function initMultiStop(d) {
     stopsLayer.removeAll();
     st.stops.forEach((s, i) => stopsLayer.add(new Graphic({
       geometry: pt(s),
-      symbol: { type: "simple-marker", size: 9, color: s.type ? typeInfo(s.type).color : "#ffffff", outline: { color: "#1a1a1a", width: 1 } },
+      symbol: s.type ? d.facilityMarker(s.type, 16, 9) : { type: "simple-marker", size: 9, color: "#ffffff", outline: { color: "#1a1a1a", width: 1 } },
       attributes: { name: s.name, n: i + 1 },
       popupTemplate: { title: "Stop {n}: {name}" },
     })));
@@ -169,14 +169,20 @@ export function initMultiStop(d) {
   async function graphFacilities(key, province, limit = 100) {
     const c = FACILITY_CHOICES[key];
     if (!c) throw new Error(`Unknown facility type ${key}`);
-    const where = [c.where, province ? `r.province = ${d.litS(province)}` : null, "n.shape IS NOT NULL"].filter(Boolean).join(" AND ");
-    const q = province
-      ? `MATCH (n:${c.type})-[:LOCATED_IN]->(r:Regency) WHERE ${where} RETURN n.globalid, n.name, n.shape LIMIT ${limit}`
-      : `MATCH (n:${c.type}) WHERE ${where} RETURN n.globalid, n.name, n.shape LIMIT ${limit}`;
-    return (await d.queryRows(q)).map(([id, name, shape]) => {
-      const p = d.asPoint(shape);
-      return p ? { id: String(id), name, type: c.type, x: p.x, y: p.y } : null;
-    }).filter(Boolean);
+    const base = [c.where, "n.shape IS NOT NULL"].filter(Boolean).join(" AND ");
+    // Facilities are LOCATED_IN a Regency (ports, stations, cold storage) or directly in a Province (most TERSUS terminals)
+    const queries = province
+      ? [`MATCH (n:${c.type})-[:LOCATED_IN]->(r:Regency) WHERE ${base} AND r.province = ${d.litS(province)} RETURN n.globalid, n.name, n.shape LIMIT ${limit}`,
+         `MATCH (n:${c.type})-[:LOCATED_IN]->(v:Province) WHERE ${base} AND v.name = ${d.litS(province)} RETURN n.globalid, n.name, n.shape LIMIT ${limit}`]
+      : [`MATCH (n:${c.type}) WHERE ${base} RETURN n.globalid, n.name, n.shape LIMIT ${limit}`];
+    const seen = new Map();
+    for (const q of queries) {
+      for (const [id, name, shape] of await d.queryRows(q)) {
+        const p = d.asPoint(shape);
+        if (p && !seen.has(String(id))) seen.set(String(id), { id: String(id), name, type: c.type, x: p.x, y: p.y });
+      }
+    }
+    return [...seen.values()].slice(0, limit);
   }
   async function loadFromGraph(key = $("ms-g-type").value, province = [].concat($("ms-g-prov").value ?? [])[0], limit = Number($("ms-g-limit").value) || 30) {
     if (!province) throw new Error("Choose a province.");
@@ -188,9 +194,27 @@ export function initMultiStop(d) {
   }
   $("ms-g-load").addEventListener("click", () => loadFromGraph().catch((e) => msg(e.message)));
 
-  // Example: cold-chain distribution from Tanjung Priok to cold storage in Jawa Barat
-  $("ms-sample").addEventListener("click", async () => {
-    try {
+  // Examples (KAI Logistik meeting, 7 Dec 2026, plus the cold-chain VRP)
+  const EXAMPLES = {
+    // Planned dry port: which freight sources a truck reaches in 1 and 2 hours
+    klari: async () => {
+      setType("service");
+      const st = (await d.facilityPoints("RailStation")).find((f) => /^KLARI$/i.test(f.name));
+      setDepot(st ? { name: "Klari (planned dry port)", x: st.x, y: st.y, id: st.id, type: "RailStation" } : { name: "Klari (planned dry port)", x: 107.3453, y: -6.3499 });
+      $("ms-breaks").value = "1, 2";
+      return "Klari dry port: press Run analysis to see the 1 h and 2 h truck catchment and the facilities inside it.";
+    },
+    // First mile: industry terminals in Jawa Timur → nearest active freight rail station
+    firstmile: async () => {
+      setType("closest");
+      st.stops = [];
+      await loadFromGraph("SpecialTerminal:Industry", "Jawa Timur", 30);
+      $("ms-c-type").value = "RailStation:freight";
+      $("ms-c-count").value = "1";
+      return "First mile: press Run analysis to find the nearest freight rail station by road for each industry terminal in Jawa Timur.";
+    },
+    // Cold chain from Tanjung Priok to the cold storages in Jawa Barat (2 trucks)
+    cold: async () => {
       setType("vrp");
       const priok = (await d.facilityPoints("SeaPort")).find((f) => /priok/i.test(f.name));
       if (priok) setDepot({ name: `${priok.name} (Sea port)`, x: priok.x, y: priok.y, id: priok.id, type: "SeaPort" });
@@ -200,7 +224,12 @@ export function initMultiStop(d) {
       $("ms-capacity").value = "15";
       $("ms-demand").value = "1";
       $("ms-maxhours").value = "16";
-      msg("Example loaded: 2 trucks (15 t, 16 h) from Tanjung Priok to the cold storages in Jawa Barat. Press Run analysis.");
+      return "Example loaded: 2 trucks (15 t, 16 h) from Tanjung Priok to the cold storages in Jawa Barat. Press Run analysis.";
+    },
+  };
+  $("ms-sample").addEventListener("click", async () => {
+    try {
+      msg(await EXAMPLES[$("ms-example").value || "klari"]());
     } catch (e) {
       msg(e.message);
     }
@@ -340,7 +369,7 @@ export function initMultiStop(d) {
       return { site: site?.name, facility: fac?.name, rank: a.FacilityRank, km: Math.round(kmOf(a)), hours: Math.round((minutesOf(a) / 60) * 10) / 10, fac, color };
     }).sort((x, y) => String(x.site).localeCompare(String(y.site)) || x.rank - y.rank);
     for (const r of rows) if (r.fac && r.rank === 1) outLayer.add(new Graphic({
-      geometry: pt(r.fac), symbol: { type: "simple-marker", style: "diamond", size: 14, color: typeInfo(r.fac.type).color, outline: { color: "#fff", width: 1.5 } },
+      geometry: pt(r.fac), symbol: d.facilityMarker(r.fac.type, 22, 14),
       attributes: { name: r.fac.name }, popupTemplate: { title: "{name}" },
     }));
     st.entities = [...new Map(rows.filter((r) => r.fac).map((r) => [r.fac.id, r.fac])).values()];

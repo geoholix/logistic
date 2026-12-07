@@ -1,3 +1,22 @@
+// ---- loading screen -----------------------------------------------------------
+const loading = (() => {
+  const el = document.getElementById("app-loading");
+  const step = document.getElementById("app-loading-step");
+  const bar = document.getElementById("app-loading-progress");
+  let done = false;
+  const hide = () => {
+    if (done || !el) return;
+    done = true;
+    el.classList.add("done");
+    setTimeout(() => el.remove(), 600);
+  };
+  // Never leave the user stuck behind the screen (slow service or an error during start-up)
+  setTimeout(() => { if (!done) { step.textContent = "Some services are still loading…"; setTimeout(hide, 2500); } }, 45000);
+  window.addEventListener("error", () => setTimeout(hide, 1500));
+  window.addEventListener("unhandledrejection", () => setTimeout(hide, 1500));
+  return { step: (text, pct) => { if (step) step.textContent = text; if (bar && pct != null) bar.style.width = `${pct}%`; }, hide };
+})();
+loading.step("Loading map and UI components…", 10);
 // Multimodal Logistics Explorer
 //  Route planner (GP web tool MultimodalRoute, travel modes T1–T6) + logistics knowledge graph
 //  (ArcGIS Knowledge: map, link chart, openCypher) + AI assistant (custom SkillAgent).
@@ -49,6 +68,10 @@ const TYPES = {
   PortWatchPort: { label: "PortWatch port", color: "#80cbc4" },
 };
 const typeInfo = (t) => TYPES[t] ?? { label: t ?? "?", color: "#8a8a8a" };
+const { facilitySymbol } = await import("./icons.js");
+/** Facility icon in its type colour, or a plain dot for types without a glyph (regency, operator, …). */
+const facilityMarker = (type, size, fallbackSize = size * 0.6) =>
+  facilitySymbol(type, typeInfo(type).color, size) ?? { type: "simple-marker", style: "circle", size: fallbackSize, color: typeInfo(type).color, outline: { color: [255, 255, 255, 0.8], width: 0.75 } };
 const MODE_TYPE = { SEA: "SeaPort", FERRY: "FerryPort", RAIL: "RailStation", AIR: "Airport" };
 const MODE_COLOR = { ROAD: "#bdbdbd", SEA: "#0079c2", FERRY: "#50a7da", RAIL: "#a066d3", AIR: "#f2b134" };
 
@@ -61,7 +84,45 @@ const lowS = (v) => litS(String(v).toLowerCase().trim());
 const PROVINCE = (def, allowAll = false) => ({ key: "province", label: "Province", type: "province", default: def, allowAll });
 
 // Each preset: params (shown under the list), q(values) → openCypher, ask(values) → prompt for the AI assistant
+const JAVA = "['Banten','Dki Jakarta','Jawa Barat','Jawa Tengah','Daerah Istimewa Yogyakarta','Jawa Timur']";
 const PRESETS = [
+  // ── KAI Logistik: Java rail freight (from the KAI Logistik – NUS – Esri meeting, 7 Dec 2026) ──
+  {
+    id: "kai-ports", group: "KAI Logistik — Java rail freight", icon: "train",
+    title: "Rail access at Priok, Tanjung Emas and Tanjung Perak",
+    desc: "Stations within 10 km of the three ports KAI Logistik serves (Sungai Lagoa, Semarang Tawang, Kalimas…).",
+    params: [{ key: "port", label: "Port", type: "select", default: "All three", options: ["All three", "Tg. Priok", "Tanjung Emas", "Tanjung Perak"] }],
+    pattern: ["SeaPort", "TRANSFER_NEAR", "RailStation"],
+    q: (v) => `MATCH path=(p:SeaPort)-[t:TRANSFER_NEAR]->(s:RailStation) WHERE ${v.port === "All three" ? "p.name IN ['Tg. Priok','Tanjung Emas','Tanjung Perak']" : `p.name = ${litS(v.port)}`} RETURN path`,
+    ask: (v) => `Which rail stations near ${v.port === "All three" ? "Tanjung Priok, Tanjung Emas and Tanjung Perak" : v.port} handle freight (function "Bongkar Muat Barang")? Which port has the best rail access for KAI Logistik container trains?`,
+  },
+  {
+    id: "kai-services", group: "KAI Logistik — Java rail freight", icon: "freight",
+    title: "Rail freight services in Java and what they carry",
+    desc: "Kemenhub rail freight relations starting or ending in Java, with commodities and tons per year.",
+    params: [{ key: "commodity", label: "Commodity", type: "select", default: "Any", options: ["Any", "Container", "Coal", "Cement", "Fuel", "General logistics", "Fertilizer", "Consumables"] }],
+    pattern: ["Commodity", "CARRIES", "RailFreightService", "ORIGIN/DESTINATION", "RailStation", "LOCATED_IN", "Regency"],
+    q: (v) => `MATCH path=(c:Commodity)<-[:CARRIES]-(f:RailFreightService)-[:ORIGIN|DESTINATION]->(s:RailStation)-[:LOCATED_IN]->(r:Regency) WHERE r.province IN ${JAVA}${v.commodity !== "Any" ? ` AND c.name = ${litS(v.commodity)}` : ""} RETURN path`,
+    ask: (v) => `Rank the Java rail freight services${v.commodity !== "Any" ? ` carrying ${v.commodity}` : ""} by tons per year and chart the top 10. Where is rail volume concentrated, and which corridors are missing?`,
+  },
+  {
+    id: "kai-dryports", group: "KAI Logistik — Java rail freight", icon: "home",
+    title: "Planned dry ports: Klari, Weleri and Batang",
+    desc: "What lies in the same regency as each planned dry-port station — ports, stations, cold storage, industry.",
+    params: [{ key: "site", label: "Dry port", type: "select", default: "All three", options: ["All three", "Klari", "Weleri", "Batang"] }],
+    pattern: ["RailStation (dry port)", "LOCATED_IN", "Regency", "LOCATED_IN", "Facility"],
+    q: (v) => `MATCH path=(s:RailStation)-[:LOCATED_IN]->(r:Regency)<-[:LOCATED_IN]-(n) WHERE s.code IN ${v.site === "All three" ? "['KLI','WLR','BTG']" : `['${{ Klari: "KLI", Weleri: "WLR", Batang: "BTG" }[v.site]}']`} AND n <> s RETURN path LIMIT 300`,
+    ask: (v) => `For the planned dry port at ${v.site === "All three" ? "Klari, Weleri and Batang" : v.site}, what freight sources are nearby (ports, industrial terminals, cold storage)? Then show what trucks reach within 2 hours of it.`,
+  },
+  {
+    id: "kai-priok-flood", group: "KAI Logistik — Java rail freight", icon: "exclamation-mark-triangle",
+    title: "North Jakarta corridor at risk (Priok flooding)",
+    desc: "Ports, stations and terminals in North Jakarta, which carries about 85% of KAI Logistik's volume.",
+    params: [],
+    pattern: ["Facility", "LOCATED_IN", "Regency (Kota Jakarta Utara)"],
+    q: () => "MATCH path=(n)-[:LOCATED_IN]->(r:Regency) WHERE r.name = 'Kota Jakarta Utara' RETURN path",
+    ask: () => "If the Tanjung Priok area floods, which rail freight stations and ports in North Jakarta are affected? Which alternative ports and rail terminals (e.g. Patimban, Klari) could take the cargo, and how far are they by road?",
+  },
   // ── Mode shift & intermodal ─────────────────────────────────────────────
   {
     id: "sea-chain", group: "Mode shift & intermodal", icon: "routes",
@@ -134,8 +195,8 @@ const PRESETS = [
     title: "Industrial terminals by sector and owner",
     desc: "Private terminals (TERSUS) with their owners — who controls the supply chain.",
     params: [{ key: "sector", label: "Sector", type: "select", default: "Mining", options: ["Mining", "Industry", "Energy", "Shipyard", "Agriculture", "Forestry", "Plantation"] }, PROVINCE("Kalimantan Timur")],
-    pattern: ["Organization", "OWNED_BY", "SpecialTerminal", "LOCATED_IN", "Regency"],
-    q: (v) => `MATCH path=(o:Organization)<-[:OWNED_BY]-(t:SpecialTerminal)-[:LOCATED_IN]->(r:Regency) WHERE t.category = ${litS(v.sector)} AND r.province = ${litS(v.province)} RETURN path LIMIT 300`,
+    pattern: ["Organization", "OWNED_BY", "SpecialTerminal", "LOCATED_IN", "Province"],
+    q: (v) => `MATCH path=(o:Organization)<-[:OWNED_BY]-(t:SpecialTerminal)-[:LOCATED_IN]->(p:Province) WHERE t.category = ${litS(v.sector)} AND p.name = ${litS(v.province)} RETURN path LIMIT 300`,
     ask: (v) => `Which owners control the most ${v.sector.toLowerCase()} terminals in ${v.province}? Chart the top 10, then find the nearest main port by road for those terminals.`,
   },
   {
@@ -245,6 +306,8 @@ toggleBtn.addEventListener("click", () => setAssistantOpen(assistantPanel.collap
 // ---------------------------------------------------------------------------
 // Auth (before anything that can stop): app tokens for KG (APCOP) + route service (gis), OAuth for AI
 // ---------------------------------------------------------------------------
+await Promise.all(["calcite-shell", "calcite-tabs", "calcite-autocomplete", "arcgis-map", "arcgis-link-chart", "arcgis-assistant"].map((t) => customElements.whenDefined(t)));
+loading.step("Signing in…", 25);
 const { initAuth } = await import("./auth.js");
 const auth = await initAuth({
   services: [
@@ -255,6 +318,7 @@ const auth = await initAuth({
 
 const mapEl = document.querySelector("arcgis-map");
 const chartEl = document.querySelector("arcgis-link-chart");
+loading.step("Loading the map…", 40);
 await mapEl.viewOnReady();
 const view = mapEl.view;
 view.goTo({ center: CONFIG.center, zoom: CONFIG.zoom }).catch(() => {});
@@ -269,6 +333,7 @@ const barrierLayer = new GraphicsLayer({ title: "Avoided facilities", listMode: 
 // ---------------------------------------------------------------------------
 let knowledgeGraph = null;
 try {
+  loading.step("Connecting to the knowledge graph…", 55);
   knowledgeGraph = await KGModule.fetchKnowledgeGraph(KG.serviceUrl);
   const n = knowledgeGraph.dataModel?.entityTypes?.length ?? "?";
   setStatus(`Connected · ${n} entity types`, "brand");
@@ -298,11 +363,12 @@ const POPUPS = {
 };
 if (knowledgeGraph) {
   const kgLayer = new KnowledgeGraphLayer({ url: KG.serviceUrl, title: "Logistics knowledge graph", visible: false }); // off by default — turn on in the layer list
+  loading.step("Loading facilities…", 65);
   await kgLayer.load().catch((e) => console.warn("KG layer", e));
   for (const sub of kgLayer.layers ?? []) {
     sub.labelsVisible = false;
     sub.visible = VISIBLE_ON_MAP.has(sub.title);
-    if (sub.geometryType === "point") sub.renderer = { type: "simple", symbol: dot(typeInfo(sub.title).color, sub.title === "SeaPort" ? 7 : 6) };
+    if (sub.geometryType === "point") sub.renderer = { type: "simple", symbol: facilityMarker(sub.title, sub.title === "SeaPort" ? 16 : 14) };
     const tpl = POPUPS[sub.title] ? { ...POPUPS[sub.title] } : sub.createPopupTemplate?.() ?? sub.popupTemplate;
     if (tpl && sub.geometryType === "point") tpl.actions = ROUTE_ACTIONS;
     sub.popupTemplate = tpl;
@@ -350,7 +416,7 @@ async function updateLinkChart(rows) {
   });
   await layer.load();
   for (const sub of layer.layers ?? []) {
-    if (sub.graphType === "entity") sub.renderer = { type: "simple", symbol: dot(typeInfo(sub.title).color, 16, { color: [0, 0, 0, 0.35], width: 1 }) };
+    if (sub.graphType === "entity") sub.renderer = { type: "simple", symbol: facilitySymbol(sub.title, typeInfo(sub.title).color, 26, "rgba(0,0,0,0.35)") ?? dot(typeInfo(sub.title).color, 16, { color: [0, 0, 0, 0.35], width: 1 }) };
   }
   const old = linkChart.allLayers.find((l) => l.type === "link-chart");
   if (old) linkChart.remove(old);
@@ -569,7 +635,7 @@ function drawGraphOnMap({ zoom = true } = {}) {
   for (const { rec, x, y } of located.values()) {
     graphMapLayer.add(new Graphic({
       geometry: { type: "point", x, y, spatialReference: { wkid: 4326 } },
-      symbol: { type: "simple-marker", size: 12, color: typeInfo(rec.typeName).color, outline: { color: "#ffffff", width: 2 } },
+      symbol: facilityMarker(rec.typeName, 22, 12),
       attributes: { name: entityName(rec), type: typeInfo(rec.typeName).label, typeName: rec.typeName, id: rec.id },
       popupTemplate: { title: "{name}", content: "{type} — from the graph query" },
     }));
@@ -1084,8 +1150,136 @@ function agolSegments(stopGraphics, stopList, mode, km, minutes, tons) {
   return st.slice(1).map((b, i) => seg(i, st[i].Name, b.Name, b.Cumul_Kilometers - st[i].Cumul_Kilometers, cumT(b) - cumT(st[i])));
 }
 
+// ---- Truck + rail (KAI Logistik): truck first mile → rail → truck last mile -------------------------
+const COSTS = CONFIG.costs ?? {};
+const straightKm = (a, b) => {
+  const k = 111.32 * Math.cos((((a.y + b.y) / 2) * Math.PI) / 180);
+  return Math.hypot((a.x - b.x) * k, (a.y - b.y) * 110.57);
+};
+const titleCase = (s) => String(s ?? "").toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase());
+let railLinksP;
+function railLinks() {
+  railLinksP ??= (async () => {
+    const links = (CONFIG.rail?.links ?? []).map((l) => ({ ...l, source: "KAI Logistik service" }));
+    if (knowledgeGraph) {
+      const rows = await queryRows("MATCH (a:RailStation)-[c:CONNECTS_TO]->(b:RailStation) RETURN a.name, a.shape, b.name, b.shape, c.km").catch(() => []);
+      for (const [an, as, bn, bs, km] of rows) {
+        const pa = asPoint(as), pb = asPoint(bs);
+        if (pa && pb) links.push({ name: `${titleCase(an)} – ${titleCase(bn)}`, a: { name: titleCase(an), x: pa.x, y: pa.y }, b: { name: titleCase(bn), x: pb.x, y: pb.y }, km, source: "rail freight relation (graph)" });
+      }
+    }
+    return links;
+  })();
+  return railLinksP;
+}
+async function solveTruckRail(mode, stopList, tons, barriers = [], roadBarriers = barriers) {
+  if (stopList.length !== 2) throw new Error("Truck + rail compares one origin with one destination — choose \"Separate trip to each\".");
+  const [o, d] = stopList;
+  const max = CONFIG.rail?.maxAccessKm ?? 120;
+  const cands = (await railLinks())
+    .flatMap((l) => [[l.a, l.b, l], [l.b, l.a, l]])
+    .map(([a, b, l]) => ({ a, b, l, fm: straightKm(o, a), lm: straightKm(b, d) }))
+    .filter((c) => c.fm <= max && c.lm <= max && straightKm(c.a, c.b) > straightKm(o, d) * 0.4)
+    // a closed facility (avoid) also closes rail terminals within 3 km of it (e.g. Priok flooding → Sungai Lagoa)
+    .filter((c) => !barriers.some((b) => straightKm(b, c.a) < 3 || straightKm(b, c.b) < 3))
+    .sort((x, y) => (x.fm + x.lm) - (y.fm + y.lm));
+  if (!cands.length) throw new Error(`No rail link with terminals within ${max} km of both the origin and the destination.`);
+  const c = cands[0];
+  const truck = (from, to) => (straightKm(from, to) < 1 ? null : solveAgol("Trucking Time", [from, to], tons, roadBarriers));
+  const [fm, lm] = await Promise.all([truck(o, c.a), truck(c.b, d)]);
+  const railKm = Math.round((c.l.km ?? straightKm(c.a, c.b) * (CONFIG.rail?.circuity ?? 1.12)) * 10) / 10;
+  const railMin = (railKm / (COSTS.railSpeedKmh ?? 45)) * 60;
+  const tr = COSTS.railTransferMin ?? 360;
+  const legs = [];
+  const roadLeg = (r, from, to) => r && legs.push({ mode: "ROAD", km: r.attributes.total_km, minutes: r.attributes.total_minutes, from_name: from, to_name: to });
+  roadLeg(fm, o.name, `${c.a.name} rail terminal`);
+  legs.push({ mode: "transfer@RAIL", minutes: tr, km: 0, from_name: `RAIL access ${c.a.name}`, to_name: c.a.name });
+  legs.push({ mode: "RAIL", km: railKm, minutes: Math.round(railMin), from_name: c.a.name, to_name: c.b.name, service: c.l.name, estimated: c.l.km == null });
+  legs.push({ mode: "transfer@RAIL", minutes: tr, km: 0, from_name: `RAIL access ${c.b.name}`, to_name: c.b.name });
+  roadLeg(lm, `${c.b.name} rail terminal`, d.name);
+  legs.forEach((l, i) => (l.seq = i + 1));
+  const km = legs.reduce((s, l) => s + (l.km || 0), 0);
+  const minutes = legs.reduce((s, l) => s + (l.minutes || 0), 0);
+  const paths = [...(fm?.geometry?.paths ?? []), ...(lm?.geometry?.paths ?? [])];
+  return {
+    mode,
+    attributes: { travel_mode: mode, mode_chain: `ROAD > RAIL (${c.l.name}) > ROAD`, rail_service: c.l.name, rail_source: c.l.source,
+      total_km: Math.round(km * 10) / 10, total_minutes: Math.round(minutes), hours: Math.round(minutes / 6) / 10, tons },
+    geometry: paths.length ? { type: "polyline", paths, spatialReference: { wkid: 4326 } } : null,
+    railLine: { type: "polyline", paths: [[[c.a.x, c.a.y], [c.b.x, c.b.y]]], spatialReference: { wkid: 4326 } },
+    legs,
+  };
+}
+
+const truckRate = () => Number($("pol-truck")?.value) || COSTS.truckRpPerTonKm || RS.roadCostRpPerTonKm || 500;
+const railRate = () => Number($("pol-rail")?.value) || COSTS.railRpPerTonKm || 300;
+/** Cost per ton with the policy settings (VAT, ODOL uplift on trucking) and CO2 per ton, from the segments. */
+function priceResult(r, tons) {
+  if (r.error || !r.legs) return r;
+  const vatOn = $("pol-vat")?.checked ?? true;
+  const odol = (Number($("pol-odol")?.value) || 0) / 100;
+  const vat = COSTS.vat ?? { rail: 0.12, truck: 0.012 };
+  const co2f = COSTS.co2KgPerTonKm ?? {};
+  let truck = 0, rail = 0, co2 = 0;
+  for (const l of r.legs) {
+    const m = String(l.mode);
+    if (m.startsWith("transfer")) {
+      if (m.endsWith("RAIL") && RS.provider === "agol") {
+        const v = COSTS.railHandlingRpPerTon ?? 50000;
+        rail += v;
+        l.cost_rp_ton = Math.round(v * (vatOn ? 1 + vat.rail : 1));
+      }
+    } else {
+      co2 += (l.km || 0) * (co2f[m] ?? 0);
+      if (RS.provider === "agol" && m === "ROAD") {
+        const v = l.km * truckRate() * (1 + odol);
+        truck += v;
+        l.cost_rp_ton = Math.round(v * (vatOn ? 1 + vat.truck : 1));
+      } else if (RS.provider === "agol" && m === "RAIL") {
+        const v = l.km * railRate();
+        rail += v;
+        l.cost_rp_ton = Math.round(v * (vatOn ? 1 + vat.rail : 1));
+      }
+    }
+    if (l.cost_rp_ton != null) l.cost_rp_total = l.cost_rp_ton * tons;
+  }
+  const a = r.attributes;
+  a.co2_kg_ton = Math.round(co2 * 10) / 10;
+  if (RS.provider === "agol") {
+    const total = truck * (vatOn ? 1 + vat.truck : 1) + rail * (vatOn ? 1 + vat.rail : 1);
+    Object.assign(a, { cost_rp_ton: Math.round(total), cost_rp_total: Math.round(total * tons),
+      vat_rp_ton: Math.round(vatOn ? truck * vat.truck + rail * vat.rail : 0), _truckBase: truck / (1 + odol), _railBase: rail });
+  }
+  return r;
+}
+/** Truck-only vs truck+rail: saving, CO2 and the ODOL uplift at which rail breaks even. */
+function railVerdict(results) {
+  const ok = results.filter((r) => !r.error);
+  const railR = ok.find((r) => modeInfo(r.mode).kind === "rail");
+  const truckR = ok.find((r) => r.mode === "Trucking Time") ?? ok.find((r) => modeInfo(r.mode).kind !== "rail");
+  if (!railR || !truckR) return null;
+  const vatOn = $("pol-vat")?.checked ?? true;
+  const vat = COSTS.vat ?? { rail: 0.12, truck: 0.012 };
+  const T = truckR.attributes, R = railR.attributes;
+  const diff = T.cost_rp_ton - R.cost_rp_ton; // > 0 → rail cheaper
+  const co2Saved = T.co2_kg_ton - R.co2_kg_ton;
+  // (1+u)(1+vt)(Tb - Rb) = Rrail(1+vr)  →  u
+  const vt = vatOn ? vat.truck : 0, vr = vatOn ? vat.rail : 0;
+  const gap = (T._truckBase ?? 0) - (R._truckBase ?? 0);
+  // _truckBase is per unit truck rate before ODOL; u = total truck cost change needed vs. the rate without ODOL
+  const breakEven = gap > 0 ? Math.round(((R._railBase * (1 + vr)) / ((1 + vt) * gap) - 1) * 100) : null;
+  return { rail_cheaper: diff > 0, saving_rp_ton: Math.round(diff), saving_pct: Math.round((diff / T.cost_rp_ton) * 100),
+    co2_saved_kg_ton: Math.round(co2Saved * 10) / 10, co2_saved_t_shipment: Math.round((co2Saved * (T.tons ?? 20)) / 100) / 10,
+    extra_hours: Math.round((R.hours - T.hours) * 10) / 10, break_even_truck_cost_increase_pct: breakEven };
+}
+
 async function solveOne(mode, stopList, tons, barriers = [], optimize = false) {
-  if (RS.provider === "agol") return solveAgol(mode, stopList, tons, barriers, optimize);
+  if (RS.provider === "agol") {
+    // A closed rail station closes the terminal only; ports and ferry ports also close the roads around them
+    const road = barriers.filter((b) => b.type !== "RailStation");
+    if (modeInfo(mode).kind === "rail") return solveTruckRail(mode, stopList, tons, barriers, road);
+    return solveAgol(mode, stopList, tons, road, optimize);
+  }
   const stops = {
     geometryType: "esriGeometryPoint",
     spatialReference: { wkid: 4326 },
@@ -1111,6 +1305,7 @@ async function solveOne(mode, stopList, tons, barriers = [], optimize = false) {
 
 let lastResults = [];
 let lastTrip = { trip: "order", stops: 1 };
+let lastTons = 20;
 let selectedMode = null;
 async function compareRoutes({ origin = od.origin, destinations, modes, tons, avoid = od.avoid ? [od.avoid] : [], trip } = {}) {
   modes ??= [...modesEl.querySelectorAll("calcite-checkbox")].filter((c) => c.checked).map((c) => c.value);
@@ -1129,8 +1324,9 @@ async function compareRoutes({ origin = od.origin, destinations, modes, tons, av
   const settled = await Promise.allSettled(jobs.map((j) => solveOne(j.mode, j.stops, tons, avoid, j.optimize)));
   barrierLayer.removeAll();
   for (const b of avoid) barrierLayer.add(new Graphic({
-    geometry: circle(b, 3),
-    symbol: { type: "simple-fill", color: [255, 59, 48, 0.25], outline: { color: "#ff3b30", width: 2 } },
+    geometry: b.type === "RailStation" ? { type: "point", x: b.x, y: b.y, spatialReference: { wkid: 4326 } } : circle(b, 3),
+    symbol: b.type === "RailStation" ? { type: "simple-marker", style: "x", size: 16, color: "#ff3b30", outline: { color: "#ff3b30", width: 3 } }
+      : { type: "simple-fill", color: [255, 59, 48, 0.25], outline: { color: "#ff3b30", width: 2 } },
     popupTemplate: { title: `Avoided: ${b.name}` },
   }));
   $("solve").loading = false;
@@ -1139,6 +1335,8 @@ async function compareRoutes({ origin = od.origin, destinations, modes, tons, av
     mode: jobs[i].mode, key: jobs[i].key, dest: jobs[i].dest, destIndex: jobs[i].destIndex,
   }));
   lastTrip = { trip: jobs[0]?.destIndex != null ? "separate" : trip, stops: destinations.length };
+  lastTons = tons;
+  lastResults.forEach((r) => priceResult(r, tons));
   const ok = lastResults.filter((r) => !r.error);
   setSvc("svc-route", ok.length > 0, ok.length ? "Route service OK" : `Route service: ${lastResults[0]?.error}`);
   $("route-msg").textContent = ok.length ? "" : `Route service error: ${lastResults[0]?.error}`;
@@ -1149,9 +1347,15 @@ async function compareRoutes({ origin = od.origin, destinations, modes, tons, av
       attributes: { ...r.attributes, mode: r.mode, key: r.key },
       popupTemplate: { title: `${modeInfo(r.mode).label}${r.dest ? ` → ${r.dest}` : ""}`, content: "{mode_chain}<br>{total_km} km · {hours} h" },
     }));
+    if (r.railLine) routesLayer.add(new Graphic({
+      geometry: r.railLine,
+      symbol: { type: "simple-line", color: MODE_COLOR.RAIL, width: 4, style: "dash" },
+      attributes: { mode: r.mode, key: r.key, part: "rail" },
+      popupTemplate: { title: `Rail: ${r.attributes.rail_service}`, content: "Drawn as a straight line between the terminals" },
+    }));
   }
   renderResults(tons);
-  if (!ok.length && avoid.length) {
+  if (!ok.length && avoid.some((b) => b.type !== "RailStation")) {
     // No road/ferry route around the closed facility → show the sea and ferry alternatives from the graph
     $("route-msg").textContent = `No road or ferry route avoids ${avoid.map((b) => b.name).join(", ")} — the road network has no other crossing. The link chart shows the sea and ferry alternatives from the knowledge graph.`;
     const alt = await alternativesAround(avoid[0]).catch(() => null);
@@ -1159,13 +1363,16 @@ async function compareRoutes({ origin = od.origin, destinations, modes, tons, av
   }
   if (routesLayer.graphics.length) view.goTo(routesLayer.graphics.toArray()).catch(() => {});
   if (ok.length) await selectRoute(ok.reduce((a, b) => (a.attributes.cost_rp_ton <= b.attributes.cost_rp_ton ? a : b)).key);
-  return lastResults.map((r) => (r.error ? { mode: r.mode, ...(r.dest ? { destination: r.dest } : {}), error: r.error } : {
+  const verdict = railVerdict(lastResults);
+  const out = lastResults.map((r) => (r.error ? { mode: r.mode, ...(r.dest ? { destination: r.dest } : {}), error: r.error } : {
     mode: r.mode, ...(r.dest ? { destination: r.dest } : {}), chain: r.attributes.mode_chain, km: r.attributes.total_km, hours: r.attributes.hours,
     cost_rp_per_ton: r.attributes.cost_rp_ton, cost_rp_total: r.attributes.cost_rp_total, tons,
+    co2_kg_per_ton: r.attributes.co2_kg_ton, vat_rp_per_ton: r.attributes.vat_rp_ton,
     ...(avoid.length ? { avoided: avoid.map((b) => b.name) } : {}),
     segments: r.legs.filter((l) => !String(l.mode).startsWith("transfer")).map((l) => `${l.mode} ${l.km} km (${l.from_name} → ${l.to_name})`),
     ...(r.corridor ? { facilities_along: r.corridor.map((f) => `${typeInfo(f.type).label} ${f.name} @ km ${Math.round(f.along)}`) } : {}),
   }));
+  return verdict ? { routes: out, truck_vs_rail: verdict, policy: { vat: $("pol-vat").checked, truck_cost_increase_pct: Number($("pol-odol").value) || 0 } } : out;
 }
 /** Ferry and sea connections leaving the province of a closed facility (link chart + summary). */
 async function alternativesAround(b) {
@@ -1182,6 +1389,14 @@ async function alternativesAround(b) {
   const res = await executeQuery({ queries });
   return { province: prov, counts: res.counts_per_type };
 }
+function repricePolicy() {
+  if (!lastResults.length) return;
+  lastResults.forEach((r) => priceResult(r, lastTons));
+  renderResults(lastTons);
+  if (selectedMode) selectRoute(selectedMode);
+}
+$("pol-vat").addEventListener("calciteCheckboxChange", repricePolicy);
+for (const id of ["pol-odol", "pol-truck", "pol-rail"]) $(id).addEventListener("calciteInputNumberChange", repricePolicy);
 $("solve").addEventListener("click", () => compareRoutes().catch((e) => ($("route-msg").textContent = e.message)));
 
 function renderResults(tons) {
@@ -1195,26 +1410,35 @@ function renderResults(tons) {
   }
   const rowHtml = (r, cheapest, fastest) => {
     const m = modeInfo(r.mode);
-    if (r.error) return `<tr class="err"><td><span class="dot" style="background:${m.color}"></span>${esc(m.label)}</td><td colspan="4">${esc(r.error)}</td></tr>`;
+    if (r.error) return `<tr class="err"><td><span class="dot" style="background:${m.color}"></span>${esc(m.label)}</td><td colspan="5">${esc(r.error)}</td></tr>`;
     const a = r.attributes;
     return `<tr data-key="${esc(r.key)}" tabindex="0">
       <td><span class="dot" style="background:${m.color}"></span>${esc(m.label)}<br><small>${esc(a.mode_chain)}</small></td>
       <td>${fmtInt.format(Math.round(a.total_km))}</td>
       <td class="${a.hours === fastest ? "best" : ""}">${a.hours}</td>
       <td class="${a.cost_rp_ton === cheapest ? "best" : ""}">${fmtRp(a.cost_rp_ton)}</td>
-      <td>${fmtRp(a.cost_rp_total)}</td></tr>`;
+      <td>${fmtRp(a.cost_rp_total)}</td>
+      <td>${a.co2_kg_ton ?? "–"}</td></tr>`;
   };
   const body = [...groups].map(([g, rows]) => {
     const ok = rows.filter((r) => !r.error);
     const cheapest = Math.min(...ok.map((r) => r.attributes.cost_rp_ton));
     const fastest = Math.min(...ok.map((r) => r.attributes.hours));
-    const head = g >= 0 ? `<tr class="grp"><td colspan="5"><span class="dest-n">${g + 1}</span> To ${esc(rows[0].dest)}</td></tr>` : "";
+    const head = g >= 0 ? `<tr class="grp"><td colspan="6"><span class="dest-n">${g + 1}</span> To ${esc(rows[0].dest)}</td></tr>` : "";
     return head + rows.map((r) => rowHtml(r, cheapest, fastest)).join("");
   }).join("");
   const tripNote = lastTrip.trip === "separate" ? `Separate trip from the origin to each of the ${lastTrip.stops} destinations.`
     : lastTrip.stops > 1 ? `One trip through ${lastTrip.stops} destinations${lastTrip.trip === "best" ? " in the best order" : " in the order listed"}; cost assumes the full load travels the whole trip.` : "";
-  $("results").innerHTML = `<table class="res-table"><thead><tr><th>Mode</th><th>km</th><th>Hours</th><th>Rp/ton</th><th>Total (${fmtInt.format(tons)} t)</th></tr></thead><tbody>${body}</tbody></table>
-    <span class="muted small">${tripNote} ${RS.provider === "agol" ? `ArcGIS Online road routing (ferries included where the road network has them). Cost = km × Rp ${fmtInt.format(RS.roadCostRpPerTonKm ?? 500)}/ton-km (assumed).` : "Costs use the assumed tariffs in config/cost_parameters.csv (not calibrated)."}</span>`;
+  const v = railVerdict(lastResults);
+  const vatOn = $("pol-vat").checked, odol = Number($("pol-odol").value) || 0;
+  const verdict = v ? `<div class="verdict ${v.rail_cheaper ? "good" : "bad"}">
+      <strong>${v.rail_cheaper ? `Rail is ${fmtRp(v.saving_rp_ton)}/t cheaper (${v.saving_pct}%)` : `Rail costs ${fmtRp(-v.saving_rp_ton)}/t more (${-v.saving_pct}%)`}</strong>
+      and saves ${v.co2_saved_kg_ton} kg CO₂ per ton (${v.co2_saved_t_shipment} t for this shipment), taking ${v.extra_hours >= 0 ? `${v.extra_hours} h longer` : `${-v.extra_hours} h less`}.
+      ${v.break_even_truck_cost_increase_pct == null ? "Rail cannot break even on this lane by raising truck costs (the truck legs to and from the terminals are as long as the trucking route)."
+        : v.rail_cheaper ? (v.break_even_truck_cost_increase_pct < 0 ? `Rail stays cheaper unless truck costs fall by more than ${-v.break_even_truck_cost_increase_pct}%.` : `Break-even is a ${v.break_even_truck_cost_increase_pct}% truck cost increase; the ODOL setting is above that.`)
+        : `Rail breaks even if truck costs rise by ${v.break_even_truck_cost_increase_pct}% (e.g. ODOL enforcement).`}</div>` : "";
+  $("results").innerHTML = `${verdict}<table class="res-table"><thead><tr><th>Mode</th><th>km</th><th>Hours</th><th>Rp/ton</th><th>Total (${fmtInt.format(tons)} t)</th><th>CO₂ kg/t</th></tr></thead><tbody>${body}</tbody></table>
+    <span class="muted small">${tripNote} ${RS.provider === "agol" ? `Truck Rp ${fmtInt.format(truckRate())}/ton-km${odol ? ` +${odol}% (ODOL)` : ""}; rail Rp ${fmtInt.format(railRate())}/ton-km + Rp ${fmtInt.format(COSTS.railHandlingRpPerTon ?? 50000)}/t per terminal; ${vatOn ? "VAT rail 12%, truck 1.2%" : "no VAT"}. Rail km estimated where the graph has none. Assumptions, not quotes.` : "Costs use the assumed tariffs in config/cost_parameters.csv (not calibrated)."}</span>`;
   $("results").querySelectorAll("tr[data-key]").forEach((tr) => {
     tr.addEventListener("click", () => selectRoute(tr.dataset.key));
     tr.addEventListener("keydown", (e) => e.key === "Enter" && selectRoute(tr.dataset.key));
@@ -1230,6 +1454,10 @@ async function selectRoute(key) {
   $("results").querySelectorAll("tr[data-key]").forEach((tr) => tr.classList.toggle("sel", tr.dataset.key === key));
   for (const g of routesLayer.graphics) {
     const sel = g.attributes.key === key;
+    if (g.attributes.part === "rail") {
+      g.symbol = { type: "simple-line", color: MODE_COLOR.RAIL, width: sel ? 5 : 2, style: "dash" };
+      continue;
+    }
     g.symbol = { type: "simple-line", color: modeInfo(g.attributes.mode).color, width: sel ? 5 : 2, style: sel ? "solid" : "short-dash" };
   }
   $("legs").innerHTML = `<span class="section-label">Route segments — ${esc(modeInfo(mode).label)}${r.dest ? ` → ${esc(r.dest)}` : ""}</span>` + r.legs.map((l) => {
@@ -1242,7 +1470,7 @@ async function selectRoute(key) {
     </div>`;
   }).join("");
   if (knowledgeGraph) {
-    const routeGraphic = routesLayer.graphics.find((g) => g.attributes.key === key);
+    const routeGraphic = routesLayer.graphics.find((g) => g.attributes.key === key && g.attributes.part !== "rail");
     r.corridor ??= await corridorFacilities(routeGraphic?.geometry).catch((e) => (console.warn("[corridor]", e), []));
     renderCorridor(r.corridor);
     const queries = [...chainQueries(r.legs), ...corridorQueries(r.corridor)];
@@ -1330,7 +1558,7 @@ function drawCorridor(items) {
   for (const f of items) {
     corridorLayer.add(new Graphic({
       geometry: { type: "point", x: f.x, y: f.y, spatialReference: { wkid: 4326 } },
-      symbol: { type: "simple-marker", style: "diamond", size: 11, color: typeInfo(f.type).color, outline: { color: "#fff", width: 1.5 } },
+      symbol: facilityMarker(f.type, 20, 11),
       attributes: { name: f.name, type: typeInfo(f.type).label, along: Math.round(f.along), dist: f.dist.toFixed(1) },
       popupTemplate: { title: "{name}", content: "{type} · {along} km along the route ({dist} km off it)", actions: ROUTE_ACTIONS },
     }));
@@ -1423,9 +1651,10 @@ if (knowledgeGraph) {
 // ===========================================================================
 // Multi-stop analysis (VRP, optimized tour, nearest facility, drive-time hinterland)
 // ===========================================================================
+loading.step("Preparing the analysis tools…", 80);
 const { initMultiStop, FACILITY_CHOICES } = await import("./multistop.js");
 const multiStop = initMultiStop({
-  view, map: mapEl.map, $, esc, fmtInt, typeInfo, queryRows, asPoint, facilityPoints, provinces, litS,
+  view, map: mapEl.map, $, esc, fmtInt, typeInfo, facilityMarker, queryRows, asPoint, facilityPoints, provinces, litS,
   ensureAgolAuth, travelMode: agolTravelMode, attachPlaceSuggest, geocode, setStatus,
   showEntities: async (items, title) => {
     const queries = corridorQueries(items);
@@ -1438,6 +1667,7 @@ const multiStop = initMultiStop({
   },
 });
 
+loading.step("Preparing the AI assistant…", 90);
 const { buildAgent, renderChart, renderFollowups, AGENT_ID } = await import("./agent.js");
 let assistant = document.querySelector("arcgis-assistant");
 const agent = await buildAgent({
@@ -1456,7 +1686,11 @@ const agent = await buildAgent({
       return { error: err.message };
     }
   },
-  planRoute: async ({ origin, destination, destinations, trip, modes, tons, avoid }) => {
+  planRoute: async ({ origin, destination, destinations, trip, modes, tons, avoid, vat, truck_cost_increase_pct, truck_rate, rail_rate }) => {
+    if (truck_rate) $("pol-truck").value = String(truck_rate);
+    if (rail_rate) $("pol-rail").value = String(rail_rate);
+    if (vat != null) $("pol-vat").checked = !!vat;
+    if (truck_cost_increase_pct != null) $("pol-odol").value = String(truck_cost_increase_pct);
     const names = destinations?.length ? destinations : [destination].filter(Boolean);
     const [o, ...ds] = await Promise.all([geocode(origin), ...names.map((n) => geocode(n))]);
     setStop("origin", o);
@@ -1498,11 +1732,11 @@ function askFollowup(q) {
   assistant.submitMessage(q).catch((err) => console.warn("[assistant] follow-up failed", err));
 }
 const SUGGESTED_PROMPTS = [
-  "Trucks go from Cikarang to Makassar. Could part of the trip move to sea? Compare and explain.",
-  "Merak ferry port is closed. Route Lampung Tengah to Jakarta around it and show the alternative crossings.",
-  "Plan cold-chain deliveries from Tanjung Priok to the cold storages in Jawa Barat with 2 trucks of 10 tons",
-  "For the mining terminals in Kalimantan Timur, which main sea port is closest by road?",
-  "What can a truck reach within 4 hours of Tanjung Perak, and which rail stations are inside?",
+  "A Surabaya exporter sends 20 t to a Tanjung Priok sailing. Compare truck only with truck + KAI rail, with VAT. Is rail competitive, and by how much would truck costs have to rise for rail to win?",
+  "How much CO2 per ton does moving Surabaya – Jakarta cargo from truck to rail save, and for 1,000 TEU a month?",
+  "Which industrial terminals and ports are within 2 hours by truck of the planned Klari dry port?",
+  "If the Tanjung Priok area floods, which rail stations and ports in North Jakarta are affected, and what are the alternatives?",
+  "For the industry terminals in Jawa Timur, which freight rail station is closest by road (first mile to KAI)?",
 ]
 const BLOCK_RENDERERS = {
   "kg-chart": (data) => renderChart(data),
@@ -1544,6 +1778,14 @@ const [IdentityManager] = await $arcgis.import(["@arcgis/core/identity/IdentityM
 IdentityManager.on("credential-create", ({ credential }) => {
   if (/arcgis\.com/i.test(credential?.server ?? "")) setTimeout(remountAssistant, 300);
 });
+
+// All components ready: wait for the map to finish drawing, then remove the loading screen
+loading.step("Almost ready…", 100);
+await Promise.race([
+  reactiveUtils.whenOnce(() => !view.updating),
+  new Promise((r) => setTimeout(r, 8000)),
+]);
+loading.hide();
 
 // Debug handle for the browser console
 window.logisticsApp = { queryRows, corridorFacilities, lastResults: () => lastResults };

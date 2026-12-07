@@ -668,3 +668,24 @@ body {
 
 /* Explain with AI in the result summary */
 .detail-actions { display: flex; gap: 4px; align-items: center; }
+
+/* Policy and truck-vs-rail verdict */
+.policy { display: grid; gap: 4px; margin-bottom: 8px; }
+.policy calcite-input-number { width: 90px; }
+.verdict { font-size: 12px; line-height: 1.45; padding: 8px 10px; margin-bottom: 8px; border-left: 3px solid; background: var(--calcite-color-foreground-2); }
+.verdict.good { border-color: #34ac46; }
+.verdict.bad { border-color: #f2b134; }
+
+
+/* Loading screen (plain CSS so it shows before the Calcite components load) */
+.app-loading { position: fixed; inset: 0; z-index: 10000; display: grid; place-items: center; background: #151515; color: #f3f3f3;
+  font-family: "Avenir Next", "Segoe UI", sans-serif; transition: opacity 0.4s ease, visibility 0.4s ease; }
+.app-loading.done { opacity: 0; visibility: hidden; }
+.app-loading-box { display: grid; justify-items: center; gap: 10px; width: min(360px, 80vw); text-align: center; }
+.app-loading-spinner { width: 44px; height: 44px; border-radius: 50%; border: 3px solid rgba(255, 255, 255, 0.15); border-top-color: #00a0ff; animation: app-spin 0.9s linear infinite; }
+.app-loading-title { font-size: 18px; font-weight: 600; }
+.app-loading-step { font-size: 13px; color: #b5b5b5; min-height: 1.3em; }
+.app-loading-bar { width: 100%; height: 3px; background: rgba(255, 255, 255, 0.12); border-radius: 2px; overflow: hidden; }
+.app-loading-bar span { display: block; height: 100%; width: 5%; background: #00a0ff; transition: width 0.4s ease; }
+@keyframes app-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .app-loading-spinner { animation-duration: 3s; } }
