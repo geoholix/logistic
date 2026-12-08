@@ -26,10 +26,11 @@ window.APP_CONFIG = {
     travelModes: [
       { id: "Trucking Time", label: "Truck only", color: "#34ac46", icon: "car" },
       { id: "Truck + rail (KAI)", label: "Truck + rail (KAI Logistik)", color: "#a066d3", icon: "train", kind: "rail" },
+      { id: "Truck + sea", label: "Truck + sea (short sea shipping)", color: "#0079c2", icon: "sea", kind: "sea" },
       { id: "Trucking Distance", label: "Truck — shortest", color: "#50a7da", icon: "measure" },
       { id: "Driving Time", label: "Van — fastest", color: "#f2b134", icon: "car" },
     ],
-    defaultModes: ["Trucking Time", "Truck + rail (KAI)"],
+    defaultModes: ["Trucking Time", "Truck + rail (KAI)", "Truck + sea"],
   },
 
   // Rail option for the ArcGIS Online provider: truck first mile → KAI rail → truck last mile.
@@ -50,8 +51,15 @@ window.APP_CONFIG = {
     railHandlingRpPerTon: 50000, // lift on/off per terminal
     railSpeedKmh: 45,
     railTransferMin: 360, // per terminal
+    // Short sea shipping (cost_parameters.csv): port-to-port on the network's sea lanes
+    seaRpPerTonKm: 300,
+    seaHandlingRpPerTon: 75000, // THC + stevedoring per port call
+    seaSpeedKmh: 22,
+    seaTransferMin: 1440, // port dwell per port
+    seaMaxAccessKm: 150, // max straight-line truck distance to/from a port
+    seaPorts: "n.hierarchy IN ['Main','Collector']", // ports considered for the sea option
     // Policy factors raised by KAI Logistik: VAT on rail 12%, on trucking 1.2% (yellow-plate trucks 0%)
-    vat: { rail: 0.12, truck: 0.012 },
+    vat: { rail: 0.12, truck: 0.012, sea: 0 }, // sea: not discussed with KAI Logistik — set when known
     // kg CO2 per ton-km (typical values, to be replaced with KAI / GLEC factors)
     co2KgPerTonKm: { ROAD: 0.062, RAIL: 0.022, SEA: 0.016, FERRY: 0.03, AIR: 0.6 },
   },

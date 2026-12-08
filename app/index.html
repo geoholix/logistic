@@ -89,11 +89,13 @@
                 <div id="modes" class="mode-chips"></div>
                 <span class="section-label">Policy &amp; assumptions</span>
                 <div class="policy">
-                  <calcite-label layout="inline" scale="s"><calcite-checkbox id="pol-vat" checked></calcite-checkbox>Apply VAT (rail 12%, truck 1.2%)</calcite-label>
+                  <calcite-label layout="inline" scale="s"><calcite-checkbox id="pol-vat" checked></calcite-checkbox>Apply VAT (rail 12%, truck 1.2%, sea 0%)</calcite-label>
                   <calcite-label layout="inline-space-between" scale="s">Truck rate (Rp/ton-km)
                     <calcite-input-number id="pol-truck" value="500" min="50" max="5000" step="10" scale="s"></calcite-input-number></calcite-label>
                   <calcite-label layout="inline-space-between" scale="s">Rail tariff (Rp/ton-km)
                     <calcite-input-number id="pol-rail" value="300" min="50" max="5000" step="10" scale="s"></calcite-input-number></calcite-label>
+                  <calcite-label layout="inline-space-between" scale="s">Sea tariff (Rp/ton-km)
+                    <calcite-input-number id="pol-sea" value="300" min="20" max="5000" step="10" scale="s"></calcite-input-number></calcite-label>
                   <calcite-label layout="inline-space-between" scale="s">ODOL enforcement: truck cost +%
                     <calcite-input-number id="pol-odol" value="0" min="0" max="300" step="5" scale="s"></calcite-input-number></calcite-label>
                 </div>

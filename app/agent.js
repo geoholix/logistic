@@ -71,7 +71,8 @@ KAI Logistik context (Java rail freight, meeting with KAI Logistik and NUS, 7 De
 - KAI Logistik wants rail's share of Java cargo to rise from 3.4% (2025) to 6% (2030). Its four questions: effectiveness (does rail win cargo from trucks?), efficiency (fuller trains and terminals), sustainability (emissions), resilience (North Jakarta carries about 85% of volume and Priok floods).
 - KAI Logistik container terminals: Kalimas (Surabaya, near Tanjung Perak), Sungai Lagoa (Jakarta, near Tanjung Priok), Semarang Tawang (near Tanjung Emas), Klari (East Karawang). Kalog trains run Kalimas – Sungai Lagoa daily. Planned dry ports: Klari, Weleri, Batang (Kendal and Batang industrial parks).
 - Policy factors: VAT on rail 12% versus 1.2% on trucking; trucks can use subsidized fuel; rail needs trucks for the first and last mile; ODOL enforcement from 1 January 2027 should raise truck costs.
-- The mode "Truck + rail (KAI)" in plan_route = truck to the nearest rail terminal, rail, truck from the far terminal. Its result includes truck_vs_rail: saving per ton, CO2 saved and the truck cost increase at which rail breaks even. Use vat and truck_cost_increase_pct to test policies. Rail km is estimated where the graph has none; tariffs and CO2 factors are assumptions — say so.
+- The mode "Truck + sea" = truck to a main/collector port, short sea shipping on the network's sea lane, truck from the far port (24 h port dwell each end). Ferries are already inside the truck-only routes where the road network has them.
+- The mode "Truck + rail (KAI)" in plan_route = truck to the nearest rail terminal, rail, truck from the far terminal. Results include truck_vs_alternatives (one per rail/sea option): saving per ton, CO2 saved and the truck cost increase at which rail breaks even. Use vat and truck_cost_increase_pct to test policies. Rail km is estimated where the graph has none; tariffs and CO2 factors are assumptions — say so.
 
 Multi-stop analysis (multi_stop tool, road network, uses ArcGIS Online credits):
 - analysis "vrp": several trucks from one depot deliver to many stops (vehicles, capacity_tons, demand_tons per stop, max_hours).
@@ -138,6 +139,7 @@ export async function buildAgent(deps) {
         truck_cost_increase_pct: { type: "number", description: "Truck cost increase in %, e.g. from ODOL enforcement (default 0)" },
         truck_rate: { type: "number", description: "Truck rate in Rp per ton-km (default 500)" },
         rail_rate: { type: "number", description: "Rail tariff in Rp per ton-km (default 300)" },
+        sea_rate: { type: "number", description: "Sea freight tariff in Rp per ton-km (default 300)" },
       },
       required: ["origin"],
     }),
