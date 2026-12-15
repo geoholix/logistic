@@ -129,7 +129,8 @@ createServer(async (req, res) => {
   }
   try {
     if (!(await stat(file)).isFile()) throw new Error();
-    res.writeHead(200, { "Content-Type": TYPES[extname(file)] ?? "application/octet-stream" });
+    // no-cache: browsers revalidate each load, so code updates show without a hard refresh
+    res.writeHead(200, { "Content-Type": TYPES[extname(file)] ?? "application/octet-stream", "Cache-Control": "no-cache" });
     res.end(await readFile(file));
   } catch {
     res.writeHead(404); res.end("Not found");

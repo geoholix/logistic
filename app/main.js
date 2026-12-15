@@ -2084,6 +2084,14 @@ function remountAssistant() {
 }
 setupAssistant(assistant);
 if (auth.tigerSignedIn) remountAssistant();
+// Suggested questions only on an empty chat; once a conversation starts, the follow-up questions take over.
+// Polls the message count (typed, suggested and follow-up questions all land there); restores on a new chat.
+setInterval(() => {
+  const started = (assistant.messages?.length ?? 0) > 0;
+  const showing = (assistant.suggestedPrompts?.length ?? 0) > 0;
+  if (started && showing) assistant.suggestedPrompts = [];
+  else if (!started && !showing) assistant.suggestedPrompts = SUGGESTED_PROMPTS;
+}, 400);
 const [IdentityManager] = await $arcgis.import(["@arcgis/core/identity/IdentityManager.js"]);
 IdentityManager.on("credential-create", ({ credential }) => {
   if (/arcgis\.com/i.test(credential?.server ?? "")) setTimeout(remountAssistant, 300);
