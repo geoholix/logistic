@@ -1,0 +1,14 @@
+from_key,to_key,km,name
+RAIL:X_PDB,RAIL:X_PKG,,Padang Besar - Port Klang (land bridge)
+RAIL:X_PDB,RAIL:X_BWH,,Padang Besar - Butterworth
+RAIL:X_BWH,RAIL:X_PKG,,Butterworth - Port Klang
+RAIL:X_IPH,RAIL:X_PKG,,Ipoh - Port Klang
+RAIL:X_IPH,RAIL:X_BWH,,Ipoh - Butterworth
+RAIL:X_NIL,RAIL:X_PKG,,Nilai - Port Klang
+RAIL:X_NIL,RAIL:X_TPP,,Nilai - Tanjung Pelepas
+RAIL:X_PKG,RAIL:X_PGU,,Port Klang - Pasir Gudang
+RAIL:X_PKG,RAIL:X_TPP,,Port Klang - Tanjung Pelepas
+RAIL:X_PKG,RAIL:X_KMB,,Port Klang - Kempas Baru
+RAIL:X_SGT,RAIL:X_PGU,,Segamat - Pasir Gudang
+RAIL:X_SGT,RAIL:X_TPP,,Segamat - Tanjung Pelepas
+RAIL:X_GMS,RAIL:X_PKG,,Gemas - Port Klang

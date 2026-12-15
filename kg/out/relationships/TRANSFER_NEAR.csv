@@ -353,3 +353,6 @@ SeaPort,SEA:MGS,FerryPort,FERRY:132.0,0.55,SeaPort->FerryPort
 SeaPort,SEA:SEQ,FerryPort,FERRY:32.0,0.09,SeaPort->FerryPort
 SeaPort,SEA:DUM,FerryPort,FERRY:31.0,4.26,SeaPort->FerryPort
 SeaPort,SEA:DUM,FerryPort,FERRY:34.0,4.68,SeaPort->FerryPort
+SeaPort,SEA:X_MYTPP,RailStation,RAIL:X_TPP,0.0,SeaPort->RailStation
+SeaPort,SEA:X_MYPGU,RailStation,RAIL:X_PGU,1.24,SeaPort->RailStation
+SeaPort,SEA:X_MYPEN,RailStation,RAIL:X_BWH,1.74,SeaPort->RailStation

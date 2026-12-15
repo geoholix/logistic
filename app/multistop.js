@@ -35,6 +35,7 @@ export const ANALYSES = {
   closest: "For each stop (a factory, terminal or town), finds the nearest facility of the chosen type by road — e.g. the closest main sea port or international airport.",
   service: "Shows how far trucks get from the depot in the given hours, and lists the ports, stations, airports and cold storage from the knowledge graph inside each zone.",
 };
+const ANALYSES_TITLE = { vrp: "Fleet routing (VRP)", tsp: "Optimized delivery tour", closest: "Nearest facility", service: "Drive-time hinterland" };
 
 // Facility types (and filters) from the knowledge graph — for loading stops and as closest-facility targets
 export const FACILITY_CHOICES = {
@@ -476,7 +477,25 @@ export function initMultiStop(d) {
     if (st.entities.length) await d.showEntities(st.entities, `Multi-stop: ${st.entities.length} facilities`);
     return summary;
   }
-  return { runFromAgent, loadFromGraph, setType };
+  /** Remove the depot, stops and result graphics (menu: Clear → Multi-stop). */
+  function clearAll() {
+    st.stops = [];
+    st.entities = [];
+    st.summary = null;
+    setDepot(null);
+    outLayer.removeAll();
+    $("ms-results").innerHTML = "";
+    $("ms-results-block").hidden = true;
+    renderStops();
+    msg("");
+  }
+  /** Last analysis for the PDF report, or null. */
+  function reportData() {
+    if (!st.summary || $("ms-results-block").hidden) return null;
+    return { title: ANALYSES_TITLE[st.type] ?? st.type, description: ANALYSES[st.type], depot: st.depot?.name ?? null, stops: st.stops.length,
+      vehicle: $("ms-mode").selectedOption?.textContent ?? $("ms-mode").value, resultsEl: $("ms-results") };
+  }
+  return { runFromAgent, loadFromGraph, setType, clearAll, reportData };
 }
 
 function hexRgb(h) {

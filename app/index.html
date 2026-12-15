@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
     <title>Multimodal Logistics Explorer — Indonesia</title>
     <script src="./config.js"></script>
+    <script>
+      // Theme chosen in the header menu (main.js); applied before the page draws to avoid a flash
+      { const t = localStorage.getItem("theme"); if (t === "dark" || t === "light") document.documentElement.classList.add(`calcite-mode-${t}`); }
+    </script>
     <script type="module" src="https://js.arcgis.com/5.2/"></script>
     <link rel="stylesheet" href="./style.css" />
   </head>
@@ -26,6 +30,25 @@
         <div slot="content-end" class="header-tools">
           <span id="svc-route" class="svc" data-ok="pending" title="Route service">Route service</span>
           <span id="svc-kg" class="svc" data-ok="pending" title="Knowledge graph">Knowledge graph</span>
+          <calcite-dropdown id="clear-menu" placement="bottom-end" width="m" scale="s">
+            <calcite-button slot="trigger" appearance="transparent" kind="neutral" icon-start="erase" icon-end="chevron-down" scale="s">Clear</calcite-button>
+            <calcite-dropdown-group group-title="Remove from the map and panels" selection-mode="none">
+              <calcite-dropdown-item data-clear="routes" icon-start="route-to">Route comparison</calcite-dropdown-item>
+              <calcite-dropdown-item data-clear="multi" icon-start="pins">Multi-stop analysis</calcite-dropdown-item>
+              <calcite-dropdown-item data-clear="graph" icon-start="link-chart">Graph results (link chart)</calcite-dropdown-item>
+            </calcite-dropdown-group>
+            <calcite-dropdown-group selection-mode="none">
+              <calcite-dropdown-item data-clear="all" icon-start="trash">Clear everything (incl. origin and destinations)</calcite-dropdown-item>
+            </calcite-dropdown-group>
+          </calcite-dropdown>
+          <calcite-button id="report-pdf" appearance="transparent" kind="neutral" icon-start="file-pdf" scale="s" title="Download a PDF report with the map, the link chart and the analysis">Report (PDF)</calcite-button>
+          <calcite-dropdown id="theme-menu" placement="bottom-end" scale="s">
+            <calcite-action slot="trigger" id="theme-trigger" icon="brightness" text="Theme" scale="s"></calcite-action>
+            <calcite-dropdown-group group-title="Theme" selection-mode="single">
+              <calcite-dropdown-item data-theme="light" icon-start="brightness">Light</calcite-dropdown-item>
+              <calcite-dropdown-item data-theme="dark" icon-start="moon">Dark</calcite-dropdown-item>
+            </calcite-dropdown-group>
+          </calcite-dropdown>
           <calcite-button id="toggle-assistant" appearance="outline" icon-start="speech-bubbles" kind="brand">AI assistant</calcite-button>
         </div>
       </calcite-navigation>
@@ -85,11 +108,15 @@
                 <calcite-label layout="inline-space-between" scale="s">Cargo (tons)
                   <calcite-input-number id="tons" value="20" min="1" max="100000" scale="s" style="width:110px"></calcite-input-number>
                 </calcite-label>
+                <calcite-label layout="inline-space-between" scale="s">Currency
+                  <calcite-select id="currency" scale="s" label="Currency" style="width:110px"></calcite-select>
+                </calcite-label>
                 <span class="section-label">Travel modes to compare</span>
                 <div id="modes" class="mode-chips"></div>
                 <span class="section-label">Policy &amp; assumptions</span>
                 <div class="policy">
                   <calcite-label layout="inline" scale="s"><calcite-checkbox id="pol-vat" checked></calcite-checkbox>Apply VAT (rail 12%, truck 1.2%, sea 0%)</calcite-label>
+                  <span class="muted small">Rates are entered in Rp; results show in the selected currency.</span>
                   <calcite-label layout="inline-space-between" scale="s">Truck rate (Rp/ton-km)
                     <calcite-input-number id="pol-truck" value="500" min="50" max="5000" step="10" scale="s"></calcite-input-number></calcite-label>
                   <calcite-label layout="inline-space-between" scale="s">Rail tariff (Rp/ton-km)
@@ -232,9 +259,27 @@
         </div>
         <div class="panes">
           <section class="pane pane-map" aria-label="Map">
-            <span class="pane-tag"><calcite-icon icon="map" scale="s"></calcite-icon>Map · routes &amp; facilities</span>
+            <!-- Map search: places, roads and addresses (World geocoder), terminals / rail / ports from the graph, coordinates, my location -->
+            <div class="map-search" role="search">
+              <calcite-select id="map-search-scope" class="scope" scale="s" label="Search in">
+                <calcite-option value="all">All</calcite-option>
+                <calcite-option value="place">Places &amp; roads</calcite-option>
+                <calcite-option value="SpecialTerminal">Terminals</calcite-option>
+                <calcite-option value="RailStation">Rail stations</calcite-option>
+                <calcite-option value="SeaPort">Sea ports</calcite-option>
+                <calcite-option value="FerryPort">Ferry ports</calcite-option>
+                <calcite-option value="Airport">Airports</calcite-option>
+                <calcite-option value="ColdStorage">Cold storage</calcite-option>
+              </calcite-select>
+              <calcite-autocomplete id="map-search" scale="s" icon="search" label="Search the map"
+                placeholder="Go to a place, road, terminal, station or lat, long"></calcite-autocomplete>
+              <calcite-action id="map-search-locate" icon="gps-on" text="Go to my location (GPS / network)" scale="s"></calcite-action>
+              <calcite-action id="map-search-clear" icon="x" text="Clear the search pin" scale="s"></calcite-action>
+            </div>
             <arcgis-map basemap="dark-gray-vector">
               <arcgis-zoom slot="top-right"></arcgis-zoom>
+              <!-- My location: browser geolocation (GPS on devices that have it, otherwise Wi-Fi / network) -->
+              <arcgis-locate slot="top-right" id="locate" scale="25000"></arcgis-locate>
               <arcgis-expand slot="top-right" expand-icon="layers" expand-tooltip="Layers">
                 <arcgis-layer-list visibility-appearance="checkbox"></arcgis-layer-list>
               </arcgis-expand>

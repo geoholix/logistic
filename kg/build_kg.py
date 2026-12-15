@@ -342,6 +342,9 @@ def build(sc: Path, out: Path, kg_raw: Path):
                 if tid in tmap:
                     add_rel("USES_HUB", "RouteScenario", key, tmap[tid][0], tmap[tid][1], seq=n)
 
+    # --- Optional: foreign ports (Malaysia, Singapore) + cross-border sea links
+    foreign_ports(kg_raw)
+
     # --- Optional: IMF PortWatch enrichment
     pw = kg_raw / "portwatch_idn_ports.csv"
     if pw.exists():
@@ -360,6 +363,89 @@ def build(sc: Path, out: Path, kg_raw: Path):
                 add_rel("SAME_AS", "PortWatchPort", key, "SeaPort", pk, distance_km=round(dkm, 2))
 
     write(out)
+
+
+# ----------------------------------------------------------------- foreign facilities (Malaysia, Singapore)
+# Same rules as the network's SEA / RAIL edges (SupplyChain/config/cost_parameters.csv):
+# 300 Rp/t-km; 22 km/h by sea, 45 km/h by rail; generalised cost = cost + 500 Rp/t per hour.
+LINK_RULES = {"SEA": dict(rp_km=300, kmh=22, circuity=1.15),    # sea km ≈ great circle × circuity
+              "RAIL": dict(rp_km=300, kmh=45, circuity=1.25)}   # when the links CSV gives no km
+RP_PER_TON_HOUR = 500
+
+
+def _foreign_links(path: Path, etype: str, mode: str):
+    """links CSV (from_key, to_key, km, name) → CONNECTS_TO between two entities of etype."""
+    if not path.exists():
+        return 0
+    rule, n, missing = LINK_RULES[mode], 0, set()
+    for _, e in pd.read_csv(path).iterrows():
+        a, b = ENT[etype].get(e.from_key), ENT[etype].get(e.to_key)
+        if not a or not b:
+            missing |= {k for k, v in ((e.from_key, a), (e.to_key, b)) if not v}
+            continue
+        km = num(e.km) if "km" in e else None
+        km = km or float(hav_km(a["lat"], a["lon"], b["lat"], b["lon"])) * rule["circuity"]
+        minutes = km / rule["kmh"] * 60
+        cost = km * rule["rp_km"]
+        add_rel("CONNECTS_TO", etype, e.from_key, etype, e.to_key, mode=mode,
+                name=clean(e["name"]) or f"{a['name']} - {b['name']}", km=round(km, 2),
+                minutes=round(minutes, 1), cost_rp_ton=round(cost),
+                gencost_rp_ton=round(cost + minutes / 60 * RP_PER_TON_HOUR), one_way=None)
+        n += 1
+    if missing:
+        print(f"  {path.name}: unknown keys {sorted(missing)}")
+    return n
+
+
+def foreign_ports(kg_raw: Path):
+    """kg/raw/foreign_*.csv → SeaPort / RailStation / SpecialTerminal entities, CONNECTS_TO SEA and RAIL
+    links, and TRANSFER_NEAR port→rail station (10 km). Uses only the existing properties of each type,
+    so the loader needs no data model change (coord_source / locode columns are not loaded).
+    net_term_id = 'X_<code>' marks them as network facilities (no drawn path: straight line on the map)."""
+    pf = kg_raw / "foreign_ports.csv"
+    rf = kg_raw / "foreign_rail_stations.csv"
+    tf = kg_raw / "foreign_terminals.csv"
+    fp = pd.read_csv(pf) if pf.exists() else pd.DataFrame()
+    for _, r in fp.iterrows():
+        add_ent("SeaPort", r.kg_key, name=r["name"], code=r.code, hierarchy=r.hierarchy, status="Active",
+                operator=clean(r.operator), lon=float(r.lon), lat=float(r.lat),
+                net_term_id=f"X_{r.code}", in_network=True)
+        o = org(r.operator, "Port operator")
+        if o:
+            add_rel("OPERATED_BY", "SeaPort", r.kg_key, "Organization", o)
+    fr = pd.read_csv(rf) if rf.exists() else pd.DataFrame()
+    for _, r in fr.iterrows():
+        linked = str(r.in_network) == "True"
+        add_ent("RailStation", r.kg_key, name=r["name"], code=r.code, class_=r["class"],
+                function=r.function, status=r.status, operating_area=r.operating_area,
+                lon=float(r.lon), lat=float(r.lat),
+                net_term_id=f"X_RAIL_{r.code}" if linked else None, in_network=linked)
+        o = org(r.operating_area.split(" (")[0], "Rail operator")
+        if o:
+            add_rel("OPERATED_BY", "RailStation", r.kg_key, "Organization", o)
+    ft = pd.read_csv(tf) if tf.exists() else pd.DataFrame()
+    for _, r in ft.iterrows():
+        add_ent("SpecialTerminal", r.kg_key, name=r["name"], category=r.category, owner=clean(r.owner),
+                lon=float(r.lon), lat=float(r.lat))
+    cf = kg_raw / "foreign_cold_storage.csv"
+    fc = pd.read_csv(cf) if cf.exists() else pd.DataFrame()
+    for _, r in fc.iterrows():   # capacity in tonnes, like the Indonesian cold stores (blank when unknown)
+        cap = num(r.capacity)
+        add_ent("ColdStorage", r.kg_key, name=r["name"], capacity=None if cap is None else str(int(cap)),
+                storage_type=clean(r.storage_type), lon=float(r.lon), lat=float(r.lat))
+    ns = _foreign_links(kg_raw / "foreign_sea_links.csv", "SeaPort", "SEA")
+    nr = _foreign_links(kg_raw / "foreign_rail_links.csv", "RailStation", "RAIL")
+    # port ↔ freight rail station transfers (same 10 km rule as Indonesian main/collector ports)
+    nt = 0
+    for _, p in fp.iterrows():
+        for _, s in fr[fr.function == "Bongkar Muat Barang"].iterrows():
+            d = float(hav_km(p.lat, p.lon, s.lat, s.lon))
+            if d <= 10:
+                add_rel("TRANSFER_NEAR", "SeaPort", p.kg_key, "RailStation", s.kg_key,
+                        distance_km=round(d, 2), transfer="SeaPort->RailStation")
+                nt += 1
+    print(f"Foreign: {len(fp)} ports, {len(fr)} rail stations, {len(ft)} terminals, {len(fc)} cold stores, "
+          f"{ns} sea links, {nr} rail links, {nt} port-rail transfers")
 
 
 # ----------------------------------------------------------------- output

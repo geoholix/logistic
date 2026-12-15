@@ -1956,3 +1956,19 @@ TERSUS:TERSUS_PT.1954,PT. PELAYARAN PUTRA HARAPAN MANDIRI,Energy,DWI SOETJIPTO,1
 TERSUS:TERSUS_PT.1955,PT.DUTA TAMBANG REKAYASA,Mining,ARI PRABOWO ARIOTEDJO,117.2634722,4.08941667
 TERSUS:TERSUS_PT.1956,PT INHUTANI I (TENTAGU),Forestry,,117.4428889,4.02111111
 TERSUS:TERSUS_PT.1957,PT ADINDO HUTAN LESTARI (GUNUNG PATAK),Forestry,,117.168786,3.904063
+TERSUS:X_SG_TUAS,Tuas Port – Singapore,Container terminal,PSA Singapore,103.6121,1.24203
+TERSUS:X_SG_PPT,Pasir Panjang Terminal – Singapore,Container terminal,PSA Singapore,103.76406,1.2723
+TERSUS:X_SG_KEP,Keppel Terminal – Singapore,Container terminal,PSA Singapore,103.82528,1.265
+TERSUS:X_SG_JUR,Jurong Port – Singapore,Multipurpose terminal,Jurong Port Pte Ltd,103.72042,1.32046
+TERSUS:X_MY_WPT,Westports (Port Klang) – Malaysia,Container terminal,Westports Malaysia,101.29784,2.93412
+TERSUS:X_MY_NPT,Northport (Port Klang) – Malaysia,Container terminal,Northport (Malaysia) Bhd,101.35995,3.01999
+TERSUS:X_MY_PTP,Tanjung Pelepas container terminal – Malaysia,Container terminal,Pelabuhan Tanjung Pelepas,103.55359,1.34076
+TERSUS:X_MY_NIP,Nilai Inland Port – Malaysia,Inland port,Nilai Inland Port,101.8,2.81
+TERSUS:X_MY_PDB,Padang Besar cargo terminal – Malaysia,Inland port,KTMB,100.31814,6.6612
+TERSUS:X_MY_BKH,Bukit Kayu Hitam ICQS (Thai border) – Malaysia,Border terminal,Government of Malaysia,100.4204,6.5097
+TERSUS:X_SG_KDP,Keppel Distripark (free trade zone) – Singapore,Free zone,PSA Singapore,103.82861,1.27133
+TERSUS:X_SG_ACC,Changi Airfreight Centre (free trade zone) – Singapore,Free zone,Changi Airport Group,103.99939,1.38251
+TERSUS:X_SG_ALPS,Airport Logistics Park of Singapore (free trade zone) – Singapore,Free zone,Changi Airport Group,104.00315,1.3747
+TERSUS:X_SG_SBW,Sembawang Wharves (free trade zone) – Singapore,Free zone,,103.83639,1.4625
+TERSUS:X_MY_PKFZ,Port Klang Free Zone – Malaysia,Free zone,Port Klang Free Zone Sdn Bhd,101.29446,2.91944
+TERSUS:X_MY_PTPFZ,PTP Free Zone (Tanjung Pelepas) – Malaysia,Free zone,Pelabuhan Tanjung Pelepas,103.5468,1.358

@@ -13,6 +13,13 @@ privileges to create knowledge graphs, arcgis >= 2.4.
 Entity ids are deterministic (uuid5 of type|key), so relationships can be added
 without querying ids back. To reload from scratch, delete the knowledge graph
 item in the portal and run again (re-adding existing ids fails).
+
+To add new records to a graph that is already loaded (e.g. the Malaysia/Singapore
+facilities from kg/raw/foreign_*.csv) without touching what is there:
+    propy.bat load_to_arcgis_knowledge.py --use-pro --only-new --dry-run   # report only
+    propy.bat load_to_arcgis_knowledge.py --use-pro --only-new
+--only-new adds entities whose kg_key is not in the graph yet and only the relationships
+that touch one of them; it never deletes or updates existing records.
 """
 import argparse
 import math
@@ -56,6 +63,23 @@ def batched(items, n=BATCH):
         yield items[i:i + n]
 
 
+def cypher_str(v):
+    """openCypher string literal: double quotes when the value has an apostrophe (e.g. DATO' ...)."""
+    v = str(v).replace("\\", "\\\\")
+    return '"' + v.replace('"', '\\"') + '"' if "'" in v else "'" + v + "'"
+
+
+def type_names(kg):
+    """Names of the graph's entity and relationship types. arcgis 2.4 returns lists of type objects
+    (as_dict=False) where older versions returned dicts keyed by name; handle both."""
+    dm = kg.query_data_model(as_dict=False)
+    def names(x):
+        if isinstance(x, dict):
+            return set(x.keys())
+        return {getattr(t, "name", None) or (t.get("name") if isinstance(t, dict) else None) for t in (x or [])} - {None}
+    return names(getattr(dm, "entity_types", None)), names(getattr(dm, "relationship_types", None))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--portal", default="https://gis.esriindonesia.co.id/portal")
@@ -63,6 +87,10 @@ def main():
     ap.add_argument("--client-id", help="OAuth client id (named-user sign-in)")
     ap.add_argument("--service-name", default="Indonesia_Logistics_KG")
     ap.add_argument("--url", help="Existing KnowledgeGraphServer URL (skip creation)")
+    ap.add_argument("--only-new", action="store_true",
+                    help="Add only entities whose kg_key is not yet in the graph, and only relationships that "
+                         "touch one of them. Never deletes or changes existing records.")
+    ap.add_argument("--dry-run", action="store_true", help="With --only-new: report what would be added, add nothing")
     a = ap.parse_args()
 
     gis = GIS("pro") if a.use_pro else (GIS(a.portal, client_id=a.client_id) if a.client_id else GIS(a.portal))
@@ -87,10 +115,38 @@ def main():
     ents = {f.stem: pd.read_csv(f, low_memory=False) for f in ent_files}
     rels = {f.stem: pd.read_csv(f, low_memory=False) for f in rel_files}
 
+    # ---------------- incremental load: keep only what the graph does not have yet
+    if a.only_new:
+        types0, _ = type_names(kg)
+        if not types0:
+            raise SystemExit("--only-new: could not read any entity types from the graph; stopping")
+        new_keys = set()
+        for t, df in list(ents.items()):
+            keys = df["kg_key"].astype(str).tolist()
+            have = set()
+            if t in types0:
+                # small IN-list chunks: short GET URLs and no max-record-count truncation.
+                # A failed lookup stops the run (treating keys as new would re-add existing records).
+                for chunk in batched(keys, 60):
+                    lst = "[" + ",".join(cypher_str(k) for k in chunk) + "]"
+                    have |= {str(r[0]) for r in kg.query(f"MATCH (n:{t}) WHERE n.kg_key IN {lst} RETURN n.kg_key")}
+            ents[t] = df[~df["kg_key"].astype(str).isin(have)]
+            new_keys |= {(t, k) for k in ents[t]["kg_key"].astype(str)}
+            print(f"  {t}: {len(df)} in kg/out, {len(have)} already in graph, {len(ents[t])} to add")
+        for t, df in list(rels.items()):
+            if not len(df):
+                continue
+            touch = [(ft, str(fk)) in new_keys or (tt, str(tk)) in new_keys
+                     for ft, fk, tt, tk in zip(df.from_type, df.from_key, df.to_type, df.to_key)]
+            rels[t] = df[touch]
+            print(f"  {t}: {len(rels[t])} relationships to add (touching new entities)")
+        ents = {t: df for t, df in ents.items() if len(df)}
+        rels = {t: df for t, df in rels.items() if len(df)}
+        if a.dry_run:
+            raise SystemExit("dry run: nothing added")
+
     # ---------------- data model
-    dm = kg.query_data_model()
-    have_e = set(dm.entity_types.keys()) if hasattr(dm, "entity_types") else set()
-    have_r = set(dm.relationship_types.keys()) if hasattr(dm, "relationship_types") else set()
+    have_e, have_r = type_names(kg)
     new_e, new_r = [], []
     for t, df in ents.items():
         if t in have_e:

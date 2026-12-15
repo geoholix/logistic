@@ -1,0 +1,13 @@
+kg_key,name,capacity,storage_type,lon,lat,coord_source
+COLD:X_SG_LINEAGE,Lineage Logistics (Mandai Link) – Singapore,24000,"Automated cold store, frozen/chilled (>24,000 t)",103.75670,1.41060,"ArcGIS World Geocoder: Lineage Logistics, 2 Mandai Link (Storage)"
+COLD:X_SG_NCS,NCS Cold Stores – Singapore,,"Public cold store, 26 cold rooms (Jurong Fishery Port)",103.72410,1.31290,"ArcGIS World Geocoder: NCS Cold Stores, Fishery Port Road (Warehouse)"
+COLD:X_SG_JCS,Jurong Cold Store – Singapore,,"Cold chain storage, clearance and distribution",103.71512,1.33756,"ArcGIS World Geocoder: Jurong Cold Store, 11 Chin Bee Drive"
+COLD:X_SG_JFH,Jurong Food Hub – Singapore,,"Food warehouse with cold stores (SFA licensed)",103.72218,1.30887,"ArcGIS World Geocoder: Jurong Food Hub, 15 Jalan Tepong (Warehouse)"
+COLD:X_SG_COOL,SATS Coolport (Changi Airfreight Centre) – Singapore,,"On-airport perishables centre, about 8,000 m2",103.99939,1.38251,ArcGIS World Geocoder: Changi Airfreight Centre (approx. - Coolport not geocoded)
+COLD:X_MY_ZUELLIG,Zuellig Pharma (Bukit Jelutong) – Malaysia,,Pharma cold chain warehouse (NPRA cold chain list),101.55047,3.11256,"ArcGIS World Geocoder: 15 Persiaran Pasak Bumi, Seksyen U8 (address point); address from NPRA list Aug 2026"
+COLD:X_MY_SCHENKER,Schenker Logistics (Bukit Jelutong) – Malaysia,,Pharma cold chain warehouse (NPRA cold chain list),101.55701,3.11161,"ArcGIS World Geocoder: 5 Persiaran Pasak Bumi, Seksyen U8 (address point); address from NPRA list Aug 2026"
+COLD:X_MY_DKSH,DKSH Malaysia (HICOM Seksyen 26) – Malaysia,,Pharma cold chain warehouse (NPRA cold chain list),101.56026,3.02540,"ArcGIS World Geocoder: Jalan Sepintas 26/13 (street level); address from NPRA list Aug 2026"
+COLD:X_MY_PHARMANIAGA,Pharmaniaga Logistics (Bukit Raja) – Malaysia,,Pharma cold chain warehouse (NPRA cold chain list),101.47718,3.06321,"ArcGIS World Geocoder: Lorong Keluli 1B, Bukit Raja Selatan (street level); address from NPRA list Aug 2026"
+COLD:X_MY_TASCO,Tasco Yusen Gold Cold (Shah Alam) – Malaysia,,"Cold chain warehouse, about 26,000 pallets",101.50830,2.98378,"ArcGIS World Geocoder: Jalan Sungai Kayu Ara 32/40 (street level); address from job listing, capacity from MIDF Research"
+COLD:X_MY_GLOBALPHARMA,Global Pharma (Bintawa Kuching) – Malaysia,,Pharma cold chain warehouse (NPRA cold chain list),110.39747,1.56978,"ArcGIS World Geocoder: Jalan Keluli, Bintawa (street level); address from NPRA list Aug 2026"
+COLD:X_MY_PHARMEX,Pharmex (Penampang Kota Kinabalu) – Malaysia,,Pharma cold store (NPRA cold chain list),116.10279,5.94276,"ArcGIS World Geocoder: Jalan Bundusan (street level); address from NPRA list Aug 2026"

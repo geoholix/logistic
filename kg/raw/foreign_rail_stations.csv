@@ -1,0 +1,12 @@
+kg_key,name,code,class,function,status,operating_area,lon,lat,in_network,coord_source
+RAIL:X_PDB,Padang Besar (cargo terminal) – Malaysia,PDB,Besar,Bongkar Muat Barang,Beroperasi,KTMB (Malaysia),100.31814,6.66120,True,ArcGIS World Geocoder: Padang Besar International Railway Station
+RAIL:X_BWH,Butterworth (NBCT rail siding) – Malaysia,BWH,Besar,Bongkar Muat Barang,Beroperasi,KTMB (Malaysia),100.36664,5.39336,True,ArcGIS World Geocoder: Butterworth Railway Station
+RAIL:X_IPH,Ipoh (cargo terminal) – Malaysia,IPH,Besar,Bongkar Muat Barang,Beroperasi,KTMB (Malaysia),101.07354,4.59730,True,ArcGIS World Geocoder: Ipoh Railway Station
+RAIL:X_PKG,Port Klang (Northport rail terminal) – Malaysia,PKG,Besar,Bongkar Muat Barang,Beroperasi,KTMB (Malaysia),101.39287,2.99959,True,ArcGIS World Geocoder: Pelabuhan Klang locality (approx.)
+RAIL:X_NIL,Nilai (Nilai Inland Port) – Malaysia,NIL,Sedang,Bongkar Muat Barang,Beroperasi,KTMB (Malaysia),101.79994,2.80243,True,ArcGIS World Geocoder: Nilai Railway Station
+RAIL:X_GMS,Gemas (junction) – Malaysia,GMS,Sedang,Bongkar Muat Barang,Beroperasi,KTMB (Malaysia),102.61189,2.58002,True,ArcGIS World Geocoder: Gemas Railway Station
+RAIL:X_SGT,Segamat (inland container depot) – Malaysia,SGT,Sedang,Bongkar Muat Barang,Beroperasi,KTMB (Malaysia),102.81412,2.50703,True,ArcGIS World Geocoder: Stesen Keretapi Segamat
+RAIL:X_KMB,Kempas Baru (freight yard) – Malaysia,KMB,Sedang,Bongkar Muat Barang,Beroperasi,KTMB (Malaysia),103.72173,1.53568,True,ArcGIS World Geocoder: Kempas Baru Railway Station
+RAIL:X_PGU,Pasir Gudang (Johor Port rail terminal) – Malaysia,PGU,Sedang,Bongkar Muat Barang,Beroperasi,KTMB (Malaysia),103.91060,1.43799,True,ArcGIS World Geocoder: Johor Port locality (approx.)
+RAIL:X_TPP,Tanjung Pelepas (rail terminal) – Malaysia,TPP,Sedang,Bongkar Muat Barang,Beroperasi,KTMB (Malaysia),103.55359,1.34076,True,ArcGIS World Geocoder: Tanjung Pelepas port (approx. for rail terminal)
+RAIL:X_WDL,Woodlands Train Checkpoint – Singapore,WDL,Sedang,Naik Turun Penumpang,Beroperasi,KTMB (Singapore),103.76961,1.44473,False,"ArcGIS World Geocoder: Woodlands Train Checkpoint, 11 Woodlands Crossing"

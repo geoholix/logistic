@@ -128,3 +128,15 @@ COLD:2044,KOPERASI PRODUSEN SAMBER BINYERI MAJU,10,Cold Storage (CS) - Gudang be
 COLD:2046,UD HASIL LAUT,100,Cold Storage (CS) - Gudang beku,110.37454155,-7.8692469
 COLD:2049,KOPERASI BERKAH SAMUDERA KENDARI,10,Cold Storage (CS) - Gudang beku,122.603666,-3.987132
 COLD:2057,ANEKA FISH,100,<Null>,110.35939071,-7.84817627
+COLD:X_SG_LINEAGE,Lineage Logistics (Mandai Link) – Singapore,24000,"Automated cold store, frozen/chilled (>24,000 t)",103.7567,1.4106
+COLD:X_SG_NCS,NCS Cold Stores – Singapore,,"Public cold store, 26 cold rooms (Jurong Fishery Port)",103.7241,1.3129
+COLD:X_SG_JCS,Jurong Cold Store – Singapore,,"Cold chain storage, clearance and distribution",103.71512,1.33756
+COLD:X_SG_JFH,Jurong Food Hub – Singapore,,Food warehouse with cold stores (SFA licensed),103.72218,1.30887
+COLD:X_SG_COOL,SATS Coolport (Changi Airfreight Centre) – Singapore,,"On-airport perishables centre, about 8,000 m2",103.99939,1.38251
+COLD:X_MY_ZUELLIG,Zuellig Pharma (Bukit Jelutong) – Malaysia,,Pharma cold chain warehouse (NPRA cold chain list),101.55047,3.11256
+COLD:X_MY_SCHENKER,Schenker Logistics (Bukit Jelutong) – Malaysia,,Pharma cold chain warehouse (NPRA cold chain list),101.55701,3.11161
+COLD:X_MY_DKSH,DKSH Malaysia (HICOM Seksyen 26) – Malaysia,,Pharma cold chain warehouse (NPRA cold chain list),101.56026,3.0254
+COLD:X_MY_PHARMANIAGA,Pharmaniaga Logistics (Bukit Raja) – Malaysia,,Pharma cold chain warehouse (NPRA cold chain list),101.47718,3.06321
+COLD:X_MY_TASCO,Tasco Yusen Gold Cold (Shah Alam) – Malaysia,,"Cold chain warehouse, about 26,000 pallets",101.5083,2.98378
+COLD:X_MY_GLOBALPHARMA,Global Pharma (Bintawa Kuching) – Malaysia,,Pharma cold chain warehouse (NPRA cold chain list),110.39747,1.56978
+COLD:X_MY_PHARMEX,Pharmex (Penampang Kota Kinabalu) – Malaysia,,Pharma cold store (NPRA cold chain list),116.10279,5.94276

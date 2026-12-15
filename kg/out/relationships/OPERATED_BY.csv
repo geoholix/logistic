@@ -1034,3 +1034,24 @@ ShippingService,PELNI:47:DOROLONDA,Organization,PT PELNI (PERSERO)
 ShippingService,PELNI:48:DOROLONDA,Organization,PT PELNI (PERSERO)
 ShippingService,PELNI:49:DOROLONDA,Organization,PT PELNI (PERSERO)
 ShippingService,PELNI:50:NGGAPULU,Organization,PT PELNI (PERSERO)
+SeaPort,SEA:X_SGSIN,Organization,PSA SINGAPORE
+SeaPort,SEA:X_MYPKG,Organization,WESTPORTS MALAYSIA
+SeaPort,SEA:X_MYTPP,Organization,PELABUHAN TANJUNG PELEPAS
+SeaPort,SEA:X_MYPGU,Organization,JOHOR PORT BERHAD
+SeaPort,SEA:X_MYPEN,Organization,PENANG PORT
+SeaPort,SEA:X_MYKUA,Organization,KUANTAN PORT CONSORTIUM
+SeaPort,SEA:X_MYKCH,Organization,KUCHING PORT AUTHORITY
+SeaPort,SEA:X_MYBTU,Organization,BINTULU PORT
+SeaPort,SEA:X_MYBKI,Organization,SABAH PORTS
+SeaPort,SEA:X_MYTWU,Organization,SABAH PORTS
+RailStation,RAIL:X_PDB,Organization,KTMB
+RailStation,RAIL:X_BWH,Organization,KTMB
+RailStation,RAIL:X_IPH,Organization,KTMB
+RailStation,RAIL:X_PKG,Organization,KTMB
+RailStation,RAIL:X_NIL,Organization,KTMB
+RailStation,RAIL:X_GMS,Organization,KTMB
+RailStation,RAIL:X_SGT,Organization,KTMB
+RailStation,RAIL:X_KMB,Organization,KTMB
+RailStation,RAIL:X_PGU,Organization,KTMB
+RailStation,RAIL:X_TPP,Organization,KTMB
+RailStation,RAIL:X_WDL,Organization,KTMB

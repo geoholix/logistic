@@ -64,6 +64,17 @@ window.APP_CONFIG = {
     co2KgPerTonKm: { ROAD: 0.062, RAIL: 0.022, SEA: 0.016, FERRY: 0.03, AIR: 0.6 },
   },
 
+  // Display currency. All costs are computed in IDR; SGD and MYR are converted with these
+  // indicative rates (Rp per unit, mid-2026 levels) — update them before a demo.
+  currency: {
+    default: "IDR",
+    list: [
+      { code: "IDR", symbol: "Rp", label: "IDR — Indonesian rupiah", idrPerUnit: 1 },
+      { code: "SGD", symbol: "S$", label: "SGD — Singapore dollar", idrPerUnit: 13000 },
+      { code: "MYR", symbol: "RM", label: "MYR — Malaysian ringgit", idrPerUnit: 4300 },
+    ],
+  },
+
   // Multimodal web tool — to use it, rename this to routeService (and the one above to something else).
   // Copies: APCOP https://apcop-ags.bd.esri.com/server/rest/services/Indonesia_MultimodalRoute_v2/GPServer/Solve%20Multimodal%20Route (tokenKey "apcop", auth "oauth")
   //         VM    https://gis.esriindonesia.co.id/server/rest/services/Logistics/MultimodalRoute/GPServer/Solve%20Multimodal%20Route (tokenKey "gis", auth "proxy")
@@ -85,6 +96,8 @@ window.APP_CONFIG = {
 
   // Geocoder for origin/destination search (uses the signed-in ArcGIS Online user, non-stored = no credits)
   geocodeUrl: "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer",
+  // Countries the place search covers (ISO 3166-1 alpha-3, comma separated)
+  geocodeCountries: "IDN,MYS,SGP",
 
   // Example trip shown on first load
   // Surabaya exporter shipping through a Tanjung Priok sailing (KAI Logistik's container imbalance question)

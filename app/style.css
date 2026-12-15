@@ -635,6 +635,13 @@ body {
 .corridor-item { cursor: pointer; }
 .corridor-item:hover, .corridor-item:focus { background: var(--calcite-color-foreground-2); outline: none; }
 
+/* Map search (replaces the map pane tag) */
+.map-search { position: absolute; z-index: 3; top: 12px; left: 12px; display: flex; align-items: center; gap: 4px;
+  width: min(440px, calc(100% - 80px)); padding: 4px; background: var(--calcite-color-foreground-1); border: 1px solid var(--line);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25); }
+.map-search .scope { flex: 0 0 112px; }
+.map-search calcite-autocomplete { flex: 1 1 auto; min-width: 0; }
+
 /* Place search with suggestions */
 .od-row .scope { flex: 0 0 92px; }
 .od-row calcite-autocomplete { flex: 1 1 auto; min-width: 0; }

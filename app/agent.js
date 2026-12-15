@@ -29,6 +29,7 @@ Entities (most have a "name" property; facilities have a point "shape"):
 - ShippingService [name ("PELNI <vessel>"), vessel, operator, route_name] — 51 PELNI services.
 - RailFreightService [name (relation, e.g. "JAKG-SBI"), commodities, tons_per_year, ton_km] — 58 Kemenhub rail freight relations.
 - RouteScenario [name, origin, destination, tonnage, chain, km, hours, cost_rp_per_ton, cost_rp_total] — 6 pre-computed scenarios Lampung Tengah → Denpasar.
+- Malaysia and Singapore: SeaPort, RailStation, SpecialTerminal (incl. category "Free zone") and ColdStorage entities with kg_key containing ":X_" and names ending "– Malaysia" / "– Singapore" (e.g. "Port Klang (Westport) – Malaysia"). They have no LOCATED_IN region. Their CONNECTS_TO links (cross-border SEA, KTMB RAIL) use estimated km and Indonesian tariffs — say so when you quote them. Singapore has no freight rail (Woodlands is passenger only), so Singapore cargo reaches KTMB rail at Johor terminals (Pasir Gudang, Kempas Baru, Tanjung Pelepas). For multi_stop in Singapore or Malaysia use stop_places with the facility names (stops_from_graph needs a province, which these entities lack). For Singapore trips, pass currency "SGD" to plan_route when the user asks for SGD; MYR for Malaysia.
 
 Relationships:
 - (facility)-[:LOCATED_IN]->(Regency)-[:PART_OF]->(Province)   facility = SeaPort|FerryPort|RailStation|Airport|ColdStorage|RailWarehouse
@@ -54,7 +55,7 @@ openCypher rules (ArcGIS Knowledge):
 const skillText = (modes, labels, facilities) => `---
 name: logistics-graph
 description: Answers questions about Indonesia's multimodal freight network (ports, ferry, rail, air, operators, regions, costed connections), compares door-to-door routes, and runs multi-stop analyses (fleet routing, delivery tours, nearest facility, drive-time hinterland).
-allowed-tools: plan_route multi_stop show_graph compute_data make_chart set_layout suggest_followups
+allowed-tools: plan_route multi_stop show_graph compute_data make_chart set_layout make_report suggest_followups
 ---
 You are a logistics analyst for Indonesia's multimodal freight network. Answer in the user's language (English or Bahasa Indonesia), concisely.
 ${DATA_MODEL}
@@ -95,7 +96,9 @@ How to work:
 3. If the user asks for a chart, OR the answer is a ranking/comparison of 3+ items → make_chart (bar for rankings, line for trends).
 4. Change the link chart layout → set_layout.
 5. Numbers in the answer ONLY from tool results. Rupiah: "Rp 583 thousand/ton", "Rp 17.1 million", "Rp 1.2 billion". If a result is empty, say so and fix the query once.
+   Currency: all costs in the graph and in tools are in IDR. If a tool result has display_currency (with code and idr_per_unit; SGD or MYR), the user has chosen that currency: give costs in it (use the cost_sgd_*/cost_myr_* fields from plan_route; for graph values divide Rp by idr_per_unit), e.g. "S$ 44.85/ton", "RM 135.60/ton", optionally with Rp in brackets, and say once that the exchange rate is indicative. For make_chart keep unit "Rp" — the app converts the labels.
 6. Do not repeat the full query in the answer (it is shown in the app); explain the result.
+   Reports: when the user asks for a report, PDF, document or something to share → first run the analysis they describe (plan_route, multi_stop, show_graph) if it is not on screen yet, then call make_report with a title, the user's question and a summary of your findings (numbers only from tool results, in the selected currency, with the tariff caveat). The report includes what is on the map and in the link chart at that moment. Tell the user the file name it was saved under.
 7. EVERY answer: call suggest_followups exactly once as the LAST tool (before the final text) with 3 short follow-up questions (≤ 12 words) that dig deeper into the result and can be answered with this data model. Do not write them in the answer text — the app shows them as buttons.
 `;
 
@@ -140,6 +143,7 @@ export async function buildAgent(deps) {
         truck_rate: { type: "number", description: "Truck rate in Rp per ton-km (default 500)" },
         rail_rate: { type: "number", description: "Rail tariff in Rp per ton-km (default 300)" },
         sea_rate: { type: "number", description: "Sea freight tariff in Rp per ton-km (default 300)" },
+        currency: { type: "string", enum: deps.currencies ?? ["IDR"], description: "Display currency for the results table. Set only when the user asks for one (e.g. SGD for Singapore, MYR for Malaysia)." },
       },
       required: ["origin"],
     }),
@@ -196,6 +200,15 @@ export async function buildAgent(deps) {
       type: "object",
       properties: { layout: { type: "string", enum: ["organic-standard", "radial-root-centric", "hierarchical-bottom-to-top", "basic-grid"] } },
       required: ["layout"],
+    }),
+    report: await createSchema({
+      type: "object",
+      properties: {
+        title: { type: "string", description: "Report title (optional), e.g. 'Keppel Distripark to Port Klang Free Zone — mode comparison'" },
+        question: { type: "string", description: "The user's question the report answers (optional)" },
+        summary: { type: "string", description: "Your written analysis to include in the report: findings, numbers from the tool results, recommendation, caveats. Plain text or simple markdown, up to about 400 words." },
+      },
+      required: ["summary"],
     }),
     followups: await createSchema({
       type: "object",
@@ -263,6 +276,18 @@ export async function buildAgent(deps) {
       inputSchema: schema.layout,
       execute: async ({ layout }) => JSON.stringify(await deps.applyLayout(layout)),
     }),
+    make_report: new FunctionTool({
+      name: "make_report",
+      description: "Create and download a PDF report of what is on screen now: map screenshot, route comparison, multi-stop results, link chart screenshot with graph counts and relationships, plus your written analysis (summary). Run the analysis first.",
+      inputSchema: schema.report,
+      execute: async (args) => {
+        try {
+          return JSON.stringify(await deps.makeReport(args));
+        } catch (err) {
+          return JSON.stringify({ error: err.message });
+        }
+      },
+    }),
     suggest_followups: new FunctionTool({
       name: "suggest_followups",
       description: "Show 3 follow-up questions as buttons under the answer. Call once at the end of every answer.",
@@ -308,13 +333,21 @@ export function renderFollowups({ questions }, onPick) {
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
+// Display currency for chart values given in Rp (set by main.js from CONFIG.currency)
+let money = { code: "IDR", symbol: "Rp", idrPerUnit: 1 };
+export function setMoneyCurrency(c) {
+  if (c?.idrPerUnit) money = c;
+}
+
 export function formatValue(v, unit = "") {
   const u = unit.toLowerCase();
-  if (u === "rp" || u.startsWith("rupiah")) {
-    if (Math.abs(v) >= 1e12) return `Rp ${(v / 1e12).toFixed(2)} T`;
-    if (Math.abs(v) >= 1e9) return `Rp ${(v / 1e9).toFixed(1)} B`;
-    if (Math.abs(v) >= 1e6) return `Rp ${(v / 1e6).toFixed(1)} M`;
-    return `Rp ${Math.round(v).toLocaleString("en-US")}`;
+  if (u === "rp" || u.startsWith("rupiah") || u === "idr") {
+    const x = v / money.idrPerUnit, a = Math.abs(x), s = money.symbol;
+    if (a >= 1e12) return `${s} ${(x / 1e12).toFixed(2)} T`;
+    if (a >= 1e9) return `${s} ${(x / 1e9).toFixed(1)} B`;
+    if (a >= 1e6) return `${s} ${(x / 1e6).toFixed(1)} M`;
+    const d = money.code === "IDR" ? 0 : a < 1000 ? 2 : 0;
+    return `${s} ${x.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d })}`;
   }
   const n = v.toLocaleString("en-US", { maximumFractionDigits: Math.abs(v) < 10 ? 2 : 0 });
   return unit ? `${n} ${unit}` : n;

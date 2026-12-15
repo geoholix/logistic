@@ -7355,6 +7355,136 @@
   <data key="d7">97.17938232</data>
   <data key="d8">3.25402832</data>
 </node>
+<node id="SeaPort|SEA:X_SGSIN">
+  <data key="d0">SeaPort</data>
+  <data key="d1">SEA:X_SGSIN</data>
+  <data key="d2">Singapore (Pasir Panjang) – Singapore</data>
+  <data key="d3">SGSIN</data>
+  <data key="d4">Main</data>
+  <data key="d5">Active</data>
+  <data key="d6">PSA Singapore</data>
+  <data key="d7">103.76406</data>
+  <data key="d8">1.2723</data>
+  <data key="d9">X_SGSIN</data>
+  <data key="d10">True</data>
+</node>
+<node id="SeaPort|SEA:X_MYPKG">
+  <data key="d0">SeaPort</data>
+  <data key="d1">SEA:X_MYPKG</data>
+  <data key="d2">Port Klang (Westport) – Malaysia</data>
+  <data key="d3">MYPKG</data>
+  <data key="d4">Main</data>
+  <data key="d5">Active</data>
+  <data key="d6">Westports Malaysia</data>
+  <data key="d7">101.29784</data>
+  <data key="d8">2.93412</data>
+  <data key="d9">X_MYPKG</data>
+  <data key="d10">True</data>
+</node>
+<node id="SeaPort|SEA:X_MYTPP">
+  <data key="d0">SeaPort</data>
+  <data key="d1">SEA:X_MYTPP</data>
+  <data key="d2">Tanjung Pelepas – Malaysia</data>
+  <data key="d3">MYTPP</data>
+  <data key="d4">Main</data>
+  <data key="d5">Active</data>
+  <data key="d6">Pelabuhan Tanjung Pelepas</data>
+  <data key="d7">103.55359</data>
+  <data key="d8">1.34076</data>
+  <data key="d9">X_MYTPP</data>
+  <data key="d10">True</data>
+</node>
+<node id="SeaPort|SEA:X_MYPGU">
+  <data key="d0">SeaPort</data>
+  <data key="d1">SEA:X_MYPGU</data>
+  <data key="d2">Johor Port (Pasir Gudang) – Malaysia</data>
+  <data key="d3">MYPGU</data>
+  <data key="d4">Collector</data>
+  <data key="d5">Active</data>
+  <data key="d6">Johor Port Berhad</data>
+  <data key="d7">103.89959</data>
+  <data key="d8">1.4399</data>
+  <data key="d9">X_MYPGU</data>
+  <data key="d10">True</data>
+</node>
+<node id="SeaPort|SEA:X_MYPEN">
+  <data key="d0">SeaPort</data>
+  <data key="d1">SEA:X_MYPEN</data>
+  <data key="d2">Penang (North Butterworth) – Malaysia</data>
+  <data key="d3">MYPEN</data>
+  <data key="d4">Main</data>
+  <data key="d5">Active</data>
+  <data key="d6">Penang Port</data>
+  <data key="d7">100.36769</data>
+  <data key="d8">5.40901</data>
+  <data key="d9">X_MYPEN</data>
+  <data key="d10">True</data>
+</node>
+<node id="SeaPort|SEA:X_MYKUA">
+  <data key="d0">SeaPort</data>
+  <data key="d1">SEA:X_MYKUA</data>
+  <data key="d2">Kuantan – Malaysia</data>
+  <data key="d3">MYKUA</data>
+  <data key="d4">Collector</data>
+  <data key="d5">Active</data>
+  <data key="d6">Kuantan Port Consortium</data>
+  <data key="d7">103.43889</data>
+  <data key="d8">3.97</data>
+  <data key="d9">X_MYKUA</data>
+  <data key="d10">True</data>
+</node>
+<node id="SeaPort|SEA:X_MYKCH">
+  <data key="d0">SeaPort</data>
+  <data key="d1">SEA:X_MYKCH</data>
+  <data key="d2">Kuching (Senari) – Malaysia</data>
+  <data key="d3">MYKCH</data>
+  <data key="d4">Main</data>
+  <data key="d5">Active</data>
+  <data key="d6">Kuching Port Authority</data>
+  <data key="d7">110.4291</data>
+  <data key="d8">1.5823</data>
+  <data key="d9">X_MYKCH</data>
+  <data key="d10">True</data>
+</node>
+<node id="SeaPort|SEA:X_MYBTU">
+  <data key="d0">SeaPort</data>
+  <data key="d1">SEA:X_MYBTU</data>
+  <data key="d2">Bintulu – Malaysia</data>
+  <data key="d3">MYBTU</data>
+  <data key="d4">Collector</data>
+  <data key="d5">Active</data>
+  <data key="d6">Bintulu Port</data>
+  <data key="d7">113.07033</data>
+  <data key="d8">3.26881</data>
+  <data key="d9">X_MYBTU</data>
+  <data key="d10">True</data>
+</node>
+<node id="SeaPort|SEA:X_MYBKI">
+  <data key="d0">SeaPort</data>
+  <data key="d1">SEA:X_MYBKI</data>
+  <data key="d2">Kota Kinabalu (Sapangar Bay) – Malaysia</data>
+  <data key="d3">MYBKI</data>
+  <data key="d4">Main</data>
+  <data key="d5">Active</data>
+  <data key="d6">Sabah Ports</data>
+  <data key="d7">116.0714</data>
+  <data key="d8">6.0645</data>
+  <data key="d9">X_MYBKI</data>
+  <data key="d10">True</data>
+</node>
+<node id="SeaPort|SEA:X_MYTWU">
+  <data key="d0">SeaPort</data>
+  <data key="d1">SEA:X_MYTWU</data>
+  <data key="d2">Tawau – Malaysia</data>
+  <data key="d3">MYTWU</data>
+  <data key="d4">Collector</data>
+  <data key="d5">Active</data>
+  <data key="d6">Sabah Ports</data>
+  <data key="d7">117.87596</data>
+  <data key="d8">4.24303</data>
+  <data key="d9">X_MYTWU</data>
+  <data key="d10">True</data>
+</node>
 <node id="Province|BALI">
   <data key="d0">Province</data>
   <data key="d1">BALI</data>
@@ -15296,6 +15426,66 @@
   <data key="d1">PT PELNI (PERSERO)</data>
   <data key="d2">PT PELNI (Persero)</data>
   <data key="d12">Shipping line</data>
+</node>
+<node id="Organization|PSA SINGAPORE">
+  <data key="d0">Organization</data>
+  <data key="d1">PSA SINGAPORE</data>
+  <data key="d2">PSA Singapore</data>
+  <data key="d12">Port operator</data>
+</node>
+<node id="Organization|WESTPORTS MALAYSIA">
+  <data key="d0">Organization</data>
+  <data key="d1">WESTPORTS MALAYSIA</data>
+  <data key="d2">Westports Malaysia</data>
+  <data key="d12">Port operator</data>
+</node>
+<node id="Organization|PELABUHAN TANJUNG PELEPAS">
+  <data key="d0">Organization</data>
+  <data key="d1">PELABUHAN TANJUNG PELEPAS</data>
+  <data key="d2">Pelabuhan Tanjung Pelepas</data>
+  <data key="d12">Port operator</data>
+</node>
+<node id="Organization|JOHOR PORT BERHAD">
+  <data key="d0">Organization</data>
+  <data key="d1">JOHOR PORT BERHAD</data>
+  <data key="d2">Johor Port Berhad</data>
+  <data key="d12">Port operator</data>
+</node>
+<node id="Organization|PENANG PORT">
+  <data key="d0">Organization</data>
+  <data key="d1">PENANG PORT</data>
+  <data key="d2">Penang Port</data>
+  <data key="d12">Port operator</data>
+</node>
+<node id="Organization|KUANTAN PORT CONSORTIUM">
+  <data key="d0">Organization</data>
+  <data key="d1">KUANTAN PORT CONSORTIUM</data>
+  <data key="d2">Kuantan Port Consortium</data>
+  <data key="d12">Port operator</data>
+</node>
+<node id="Organization|KUCHING PORT AUTHORITY">
+  <data key="d0">Organization</data>
+  <data key="d1">KUCHING PORT AUTHORITY</data>
+  <data key="d2">Kuching Port Authority</data>
+  <data key="d12">Port operator</data>
+</node>
+<node id="Organization|BINTULU PORT">
+  <data key="d0">Organization</data>
+  <data key="d1">BINTULU PORT</data>
+  <data key="d2">Bintulu Port</data>
+  <data key="d12">Port operator</data>
+</node>
+<node id="Organization|SABAH PORTS">
+  <data key="d0">Organization</data>
+  <data key="d1">SABAH PORTS</data>
+  <data key="d2">Sabah Ports</data>
+  <data key="d12">Port operator</data>
+</node>
+<node id="Organization|KTMB">
+  <data key="d0">Organization</data>
+  <data key="d1">KTMB</data>
+  <data key="d2">KTMB</data>
+  <data key="d12">Rail operator</data>
 </node>
 <node id="SpecialTerminal|TERSUS:TERSUS_PT.1">
   <data key="d0">SpecialTerminal</data>
@@ -32910,6 +33100,150 @@
   <data key="d7">117.168786</data>
   <data key="d8">3.904063</data>
 </node>
+<node id="SpecialTerminal|TERSUS:X_SG_TUAS">
+  <data key="d0">SpecialTerminal</data>
+  <data key="d1">TERSUS:X_SG_TUAS</data>
+  <data key="d2">Tuas Port – Singapore</data>
+  <data key="d13">Container terminal</data>
+  <data key="d14">PSA Singapore</data>
+  <data key="d7">103.6121</data>
+  <data key="d8">1.24203</data>
+</node>
+<node id="SpecialTerminal|TERSUS:X_SG_PPT">
+  <data key="d0">SpecialTerminal</data>
+  <data key="d1">TERSUS:X_SG_PPT</data>
+  <data key="d2">Pasir Panjang Terminal – Singapore</data>
+  <data key="d13">Container terminal</data>
+  <data key="d14">PSA Singapore</data>
+  <data key="d7">103.76406</data>
+  <data key="d8">1.2723</data>
+</node>
+<node id="SpecialTerminal|TERSUS:X_SG_KEP">
+  <data key="d0">SpecialTerminal</data>
+  <data key="d1">TERSUS:X_SG_KEP</data>
+  <data key="d2">Keppel Terminal – Singapore</data>
+  <data key="d13">Container terminal</data>
+  <data key="d14">PSA Singapore</data>
+  <data key="d7">103.82528</data>
+  <data key="d8">1.265</data>
+</node>
+<node id="SpecialTerminal|TERSUS:X_SG_JUR">
+  <data key="d0">SpecialTerminal</data>
+  <data key="d1">TERSUS:X_SG_JUR</data>
+  <data key="d2">Jurong Port – Singapore</data>
+  <data key="d13">Multipurpose terminal</data>
+  <data key="d14">Jurong Port Pte Ltd</data>
+  <data key="d7">103.72042</data>
+  <data key="d8">1.32046</data>
+</node>
+<node id="SpecialTerminal|TERSUS:X_MY_WPT">
+  <data key="d0">SpecialTerminal</data>
+  <data key="d1">TERSUS:X_MY_WPT</data>
+  <data key="d2">Westports (Port Klang) – Malaysia</data>
+  <data key="d13">Container terminal</data>
+  <data key="d14">Westports Malaysia</data>
+  <data key="d7">101.29784</data>
+  <data key="d8">2.93412</data>
+</node>
+<node id="SpecialTerminal|TERSUS:X_MY_NPT">
+  <data key="d0">SpecialTerminal</data>
+  <data key="d1">TERSUS:X_MY_NPT</data>
+  <data key="d2">Northport (Port Klang) – Malaysia</data>
+  <data key="d13">Container terminal</data>
+  <data key="d14">Northport (Malaysia) Bhd</data>
+  <data key="d7">101.35995</data>
+  <data key="d8">3.01999</data>
+</node>
+<node id="SpecialTerminal|TERSUS:X_MY_PTP">
+  <data key="d0">SpecialTerminal</data>
+  <data key="d1">TERSUS:X_MY_PTP</data>
+  <data key="d2">Tanjung Pelepas container terminal – Malaysia</data>
+  <data key="d13">Container terminal</data>
+  <data key="d14">Pelabuhan Tanjung Pelepas</data>
+  <data key="d7">103.55359</data>
+  <data key="d8">1.34076</data>
+</node>
+<node id="SpecialTerminal|TERSUS:X_MY_NIP">
+  <data key="d0">SpecialTerminal</data>
+  <data key="d1">TERSUS:X_MY_NIP</data>
+  <data key="d2">Nilai Inland Port – Malaysia</data>
+  <data key="d13">Inland port</data>
+  <data key="d14">Nilai Inland Port</data>
+  <data key="d7">101.8</data>
+  <data key="d8">2.81</data>
+</node>
+<node id="SpecialTerminal|TERSUS:X_MY_PDB">
+  <data key="d0">SpecialTerminal</data>
+  <data key="d1">TERSUS:X_MY_PDB</data>
+  <data key="d2">Padang Besar cargo terminal – Malaysia</data>
+  <data key="d13">Inland port</data>
+  <data key="d14">KTMB</data>
+  <data key="d7">100.31814</data>
+  <data key="d8">6.6612</data>
+</node>
+<node id="SpecialTerminal|TERSUS:X_MY_BKH">
+  <data key="d0">SpecialTerminal</data>
+  <data key="d1">TERSUS:X_MY_BKH</data>
+  <data key="d2">Bukit Kayu Hitam ICQS (Thai border) – Malaysia</data>
+  <data key="d13">Border terminal</data>
+  <data key="d14">Government of Malaysia</data>
+  <data key="d7">100.4204</data>
+  <data key="d8">6.5097</data>
+</node>
+<node id="SpecialTerminal|TERSUS:X_SG_KDP">
+  <data key="d0">SpecialTerminal</data>
+  <data key="d1">TERSUS:X_SG_KDP</data>
+  <data key="d2">Keppel Distripark (free trade zone) – Singapore</data>
+  <data key="d13">Free zone</data>
+  <data key="d14">PSA Singapore</data>
+  <data key="d7">103.82861</data>
+  <data key="d8">1.27133</data>
+</node>
+<node id="SpecialTerminal|TERSUS:X_SG_ACC">
+  <data key="d0">SpecialTerminal</data>
+  <data key="d1">TERSUS:X_SG_ACC</data>
+  <data key="d2">Changi Airfreight Centre (free trade zone) – Singapore</data>
+  <data key="d13">Free zone</data>
+  <data key="d14">Changi Airport Group</data>
+  <data key="d7">103.99939</data>
+  <data key="d8">1.38251</data>
+</node>
+<node id="SpecialTerminal|TERSUS:X_SG_ALPS">
+  <data key="d0">SpecialTerminal</data>
+  <data key="d1">TERSUS:X_SG_ALPS</data>
+  <data key="d2">Airport Logistics Park of Singapore (free trade zone) – Singapore</data>
+  <data key="d13">Free zone</data>
+  <data key="d14">Changi Airport Group</data>
+  <data key="d7">104.00315</data>
+  <data key="d8">1.3747</data>
+</node>
+<node id="SpecialTerminal|TERSUS:X_SG_SBW">
+  <data key="d0">SpecialTerminal</data>
+  <data key="d1">TERSUS:X_SG_SBW</data>
+  <data key="d2">Sembawang Wharves (free trade zone) – Singapore</data>
+  <data key="d13">Free zone</data>
+  <data key="d14"></data>
+  <data key="d7">103.83639</data>
+  <data key="d8">1.4625</data>
+</node>
+<node id="SpecialTerminal|TERSUS:X_MY_PKFZ">
+  <data key="d0">SpecialTerminal</data>
+  <data key="d1">TERSUS:X_MY_PKFZ</data>
+  <data key="d2">Port Klang Free Zone – Malaysia</data>
+  <data key="d13">Free zone</data>
+  <data key="d14">Port Klang Free Zone Sdn Bhd</data>
+  <data key="d7">101.29446</data>
+  <data key="d8">2.91944</data>
+</node>
+<node id="SpecialTerminal|TERSUS:X_MY_PTPFZ">
+  <data key="d0">SpecialTerminal</data>
+  <data key="d1">TERSUS:X_MY_PTPFZ</data>
+  <data key="d2">PTP Free Zone (Tanjung Pelepas) – Malaysia</data>
+  <data key="d13">Free zone</data>
+  <data key="d14">Pelabuhan Tanjung Pelepas</data>
+  <data key="d7">103.5468</data>
+  <data key="d8">1.358</data>
+</node>
 <node id="Sector|Energy">
   <data key="d0">Sector</data>
   <data key="d1">Energy</data>
@@ -46583,6 +46917,160 @@
   <data key="d7">99.34868333</data>
   <data key="d8">3.31178333</data>
 </node>
+<node id="RailStation|RAIL:X_PDB">
+  <data key="d0">RailStation</data>
+  <data key="d1">RAIL:X_PDB</data>
+  <data key="d2">Padang Besar (cargo terminal) – Malaysia</data>
+  <data key="d3">PDB</data>
+  <data key="d15">Besar</data>
+  <data key="d17">Bongkar Muat Barang</data>
+  <data key="d5">Beroperasi</data>
+  <data key="d18">KTMB (Malaysia)</data>
+  <data key="d7">100.31814</data>
+  <data key="d8">6.6612</data>
+  <data key="d9">X_RAIL_PDB</data>
+  <data key="d10">True</data>
+</node>
+<node id="RailStation|RAIL:X_BWH">
+  <data key="d0">RailStation</data>
+  <data key="d1">RAIL:X_BWH</data>
+  <data key="d2">Butterworth (NBCT rail siding) – Malaysia</data>
+  <data key="d3">BWH</data>
+  <data key="d15">Besar</data>
+  <data key="d17">Bongkar Muat Barang</data>
+  <data key="d5">Beroperasi</data>
+  <data key="d18">KTMB (Malaysia)</data>
+  <data key="d7">100.36664</data>
+  <data key="d8">5.39336</data>
+  <data key="d9">X_RAIL_BWH</data>
+  <data key="d10">True</data>
+</node>
+<node id="RailStation|RAIL:X_IPH">
+  <data key="d0">RailStation</data>
+  <data key="d1">RAIL:X_IPH</data>
+  <data key="d2">Ipoh (cargo terminal) – Malaysia</data>
+  <data key="d3">IPH</data>
+  <data key="d15">Besar</data>
+  <data key="d17">Bongkar Muat Barang</data>
+  <data key="d5">Beroperasi</data>
+  <data key="d18">KTMB (Malaysia)</data>
+  <data key="d7">101.07354</data>
+  <data key="d8">4.5973</data>
+  <data key="d9">X_RAIL_IPH</data>
+  <data key="d10">True</data>
+</node>
+<node id="RailStation|RAIL:X_PKG">
+  <data key="d0">RailStation</data>
+  <data key="d1">RAIL:X_PKG</data>
+  <data key="d2">Port Klang (Northport rail terminal) – Malaysia</data>
+  <data key="d3">PKG</data>
+  <data key="d15">Besar</data>
+  <data key="d17">Bongkar Muat Barang</data>
+  <data key="d5">Beroperasi</data>
+  <data key="d18">KTMB (Malaysia)</data>
+  <data key="d7">101.39287</data>
+  <data key="d8">2.99959</data>
+  <data key="d9">X_RAIL_PKG</data>
+  <data key="d10">True</data>
+</node>
+<node id="RailStation|RAIL:X_NIL">
+  <data key="d0">RailStation</data>
+  <data key="d1">RAIL:X_NIL</data>
+  <data key="d2">Nilai (Nilai Inland Port) – Malaysia</data>
+  <data key="d3">NIL</data>
+  <data key="d15">Sedang</data>
+  <data key="d17">Bongkar Muat Barang</data>
+  <data key="d5">Beroperasi</data>
+  <data key="d18">KTMB (Malaysia)</data>
+  <data key="d7">101.79994</data>
+  <data key="d8">2.80243</data>
+  <data key="d9">X_RAIL_NIL</data>
+  <data key="d10">True</data>
+</node>
+<node id="RailStation|RAIL:X_GMS">
+  <data key="d0">RailStation</data>
+  <data key="d1">RAIL:X_GMS</data>
+  <data key="d2">Gemas (junction) – Malaysia</data>
+  <data key="d3">GMS</data>
+  <data key="d15">Sedang</data>
+  <data key="d17">Bongkar Muat Barang</data>
+  <data key="d5">Beroperasi</data>
+  <data key="d18">KTMB (Malaysia)</data>
+  <data key="d7">102.61189</data>
+  <data key="d8">2.58002</data>
+  <data key="d9">X_RAIL_GMS</data>
+  <data key="d10">True</data>
+</node>
+<node id="RailStation|RAIL:X_SGT">
+  <data key="d0">RailStation</data>
+  <data key="d1">RAIL:X_SGT</data>
+  <data key="d2">Segamat (inland container depot) – Malaysia</data>
+  <data key="d3">SGT</data>
+  <data key="d15">Sedang</data>
+  <data key="d17">Bongkar Muat Barang</data>
+  <data key="d5">Beroperasi</data>
+  <data key="d18">KTMB (Malaysia)</data>
+  <data key="d7">102.81412</data>
+  <data key="d8">2.50703</data>
+  <data key="d9">X_RAIL_SGT</data>
+  <data key="d10">True</data>
+</node>
+<node id="RailStation|RAIL:X_KMB">
+  <data key="d0">RailStation</data>
+  <data key="d1">RAIL:X_KMB</data>
+  <data key="d2">Kempas Baru (freight yard) – Malaysia</data>
+  <data key="d3">KMB</data>
+  <data key="d15">Sedang</data>
+  <data key="d17">Bongkar Muat Barang</data>
+  <data key="d5">Beroperasi</data>
+  <data key="d18">KTMB (Malaysia)</data>
+  <data key="d7">103.72173</data>
+  <data key="d8">1.53568</data>
+  <data key="d9">X_RAIL_KMB</data>
+  <data key="d10">True</data>
+</node>
+<node id="RailStation|RAIL:X_PGU">
+  <data key="d0">RailStation</data>
+  <data key="d1">RAIL:X_PGU</data>
+  <data key="d2">Pasir Gudang (Johor Port rail terminal) – Malaysia</data>
+  <data key="d3">PGU</data>
+  <data key="d15">Sedang</data>
+  <data key="d17">Bongkar Muat Barang</data>
+  <data key="d5">Beroperasi</data>
+  <data key="d18">KTMB (Malaysia)</data>
+  <data key="d7">103.9106</data>
+  <data key="d8">1.43799</data>
+  <data key="d9">X_RAIL_PGU</data>
+  <data key="d10">True</data>
+</node>
+<node id="RailStation|RAIL:X_TPP">
+  <data key="d0">RailStation</data>
+  <data key="d1">RAIL:X_TPP</data>
+  <data key="d2">Tanjung Pelepas (rail terminal) – Malaysia</data>
+  <data key="d3">TPP</data>
+  <data key="d15">Sedang</data>
+  <data key="d17">Bongkar Muat Barang</data>
+  <data key="d5">Beroperasi</data>
+  <data key="d18">KTMB (Malaysia)</data>
+  <data key="d7">103.55359</data>
+  <data key="d8">1.34076</data>
+  <data key="d9">X_RAIL_TPP</data>
+  <data key="d10">True</data>
+</node>
+<node id="RailStation|RAIL:X_WDL">
+  <data key="d0">RailStation</data>
+  <data key="d1">RAIL:X_WDL</data>
+  <data key="d2">Woodlands Train Checkpoint – Singapore</data>
+  <data key="d3">WDL</data>
+  <data key="d15">Sedang</data>
+  <data key="d17">Naik Turun Penumpang</data>
+  <data key="d5">Beroperasi</data>
+  <data key="d18">KTMB (Singapore)</data>
+  <data key="d7">103.76961</data>
+  <data key="d8">1.44473</data>
+  <data key="d9"></data>
+  <data key="d10">False</data>
+</node>
 <node id="Airport|AIR:RTI">
   <data key="d0">Airport</data>
   <data key="d1">AIR:RTI</data>
@@ -51478,6 +51966,114 @@
   <data key="d7">110.35939071</data>
   <data key="d8">-7.84817627</data>
 </node>
+<node id="ColdStorage|COLD:X_SG_LINEAGE">
+  <data key="d0">ColdStorage</data>
+  <data key="d1">COLD:X_SG_LINEAGE</data>
+  <data key="d2">Lineage Logistics (Mandai Link) – Singapore</data>
+  <data key="d22">24000</data>
+  <data key="d23">Automated cold store, frozen/chilled (&gt;24,000 t)</data>
+  <data key="d7">103.7567</data>
+  <data key="d8">1.4106</data>
+</node>
+<node id="ColdStorage|COLD:X_SG_NCS">
+  <data key="d0">ColdStorage</data>
+  <data key="d1">COLD:X_SG_NCS</data>
+  <data key="d2">NCS Cold Stores – Singapore</data>
+  <data key="d22"></data>
+  <data key="d23">Public cold store, 26 cold rooms (Jurong Fishery Port)</data>
+  <data key="d7">103.7241</data>
+  <data key="d8">1.3129</data>
+</node>
+<node id="ColdStorage|COLD:X_SG_JCS">
+  <data key="d0">ColdStorage</data>
+  <data key="d1">COLD:X_SG_JCS</data>
+  <data key="d2">Jurong Cold Store – Singapore</data>
+  <data key="d22"></data>
+  <data key="d23">Cold chain storage, clearance and distribution</data>
+  <data key="d7">103.71512</data>
+  <data key="d8">1.33756</data>
+</node>
+<node id="ColdStorage|COLD:X_SG_JFH">
+  <data key="d0">ColdStorage</data>
+  <data key="d1">COLD:X_SG_JFH</data>
+  <data key="d2">Jurong Food Hub – Singapore</data>
+  <data key="d22"></data>
+  <data key="d23">Food warehouse with cold stores (SFA licensed)</data>
+  <data key="d7">103.72218</data>
+  <data key="d8">1.30887</data>
+</node>
+<node id="ColdStorage|COLD:X_SG_COOL">
+  <data key="d0">ColdStorage</data>
+  <data key="d1">COLD:X_SG_COOL</data>
+  <data key="d2">SATS Coolport (Changi Airfreight Centre) – Singapore</data>
+  <data key="d22"></data>
+  <data key="d23">On-airport perishables centre, about 8,000 m2</data>
+  <data key="d7">103.99939</data>
+  <data key="d8">1.38251</data>
+</node>
+<node id="ColdStorage|COLD:X_MY_ZUELLIG">
+  <data key="d0">ColdStorage</data>
+  <data key="d1">COLD:X_MY_ZUELLIG</data>
+  <data key="d2">Zuellig Pharma (Bukit Jelutong) – Malaysia</data>
+  <data key="d22"></data>
+  <data key="d23">Pharma cold chain warehouse (NPRA cold chain list)</data>
+  <data key="d7">101.55047</data>
+  <data key="d8">3.11256</data>
+</node>
+<node id="ColdStorage|COLD:X_MY_SCHENKER">
+  <data key="d0">ColdStorage</data>
+  <data key="d1">COLD:X_MY_SCHENKER</data>
+  <data key="d2">Schenker Logistics (Bukit Jelutong) – Malaysia</data>
+  <data key="d22"></data>
+  <data key="d23">Pharma cold chain warehouse (NPRA cold chain list)</data>
+  <data key="d7">101.55701</data>
+  <data key="d8">3.11161</data>
+</node>
+<node id="ColdStorage|COLD:X_MY_DKSH">
+  <data key="d0">ColdStorage</data>
+  <data key="d1">COLD:X_MY_DKSH</data>
+  <data key="d2">DKSH Malaysia (HICOM Seksyen 26) – Malaysia</data>
+  <data key="d22"></data>
+  <data key="d23">Pharma cold chain warehouse (NPRA cold chain list)</data>
+  <data key="d7">101.56026</data>
+  <data key="d8">3.0254</data>
+</node>
+<node id="ColdStorage|COLD:X_MY_PHARMANIAGA">
+  <data key="d0">ColdStorage</data>
+  <data key="d1">COLD:X_MY_PHARMANIAGA</data>
+  <data key="d2">Pharmaniaga Logistics (Bukit Raja) – Malaysia</data>
+  <data key="d22"></data>
+  <data key="d23">Pharma cold chain warehouse (NPRA cold chain list)</data>
+  <data key="d7">101.47718</data>
+  <data key="d8">3.06321</data>
+</node>
+<node id="ColdStorage|COLD:X_MY_TASCO">
+  <data key="d0">ColdStorage</data>
+  <data key="d1">COLD:X_MY_TASCO</data>
+  <data key="d2">Tasco Yusen Gold Cold (Shah Alam) – Malaysia</data>
+  <data key="d22"></data>
+  <data key="d23">Cold chain warehouse, about 26,000 pallets</data>
+  <data key="d7">101.5083</data>
+  <data key="d8">2.98378</data>
+</node>
+<node id="ColdStorage|COLD:X_MY_GLOBALPHARMA">
+  <data key="d0">ColdStorage</data>
+  <data key="d1">COLD:X_MY_GLOBALPHARMA</data>
+  <data key="d2">Global Pharma (Bintawa Kuching) – Malaysia</data>
+  <data key="d22"></data>
+  <data key="d23">Pharma cold chain warehouse (NPRA cold chain list)</data>
+  <data key="d7">110.39747</data>
+  <data key="d8">1.56978</data>
+</node>
+<node id="ColdStorage|COLD:X_MY_PHARMEX">
+  <data key="d0">ColdStorage</data>
+  <data key="d1">COLD:X_MY_PHARMEX</data>
+  <data key="d2">Pharmex (Penampang Kota Kinabalu) – Malaysia</data>
+  <data key="d22"></data>
+  <data key="d23">Pharma cold store (NPRA cold chain list)</data>
+  <data key="d7">116.10279</data>
+  <data key="d8">5.94276</data>
+</node>
 <node id="RailWarehouse|WH:4">
   <data key="d0">RailWarehouse</data>
   <data key="d1">WH:4</data>
@@ -52899,6 +53495,16 @@
   <data key="d47">67577</data>
   <data key="d48"></data>
 </edge>
+<edge source="SeaPort|SEA:TBR" target="SeaPort|SEA:X_SGSIN" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Teluk Bayur - Singapore</data>
+  <data key="d44">521.95</data>
+  <data key="d45">1423.5</data>
+  <data key="d46">156584</data>
+  <data key="d47">168446</data>
+  <data key="d48"></data>
+</edge>
 <edge source="SeaPort|SEA:TBR" target="RailStation|RAIL:TDM" id="0">
   <data key="d39">TRANSFER_NEAR</data>
   <data key="d40">5.14</data>
@@ -54190,6 +54796,26 @@
   <data key="d47">26369</data>
   <data key="d48"></data>
 </edge>
+<edge source="SeaPort|SEA:BTM" target="SeaPort|SEA:X_SGSIN" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Batu Ampar/Batam - Singapore</data>
+  <data key="d44">33.14</data>
+  <data key="d45">90.4</data>
+  <data key="d46">9941</data>
+  <data key="d47">10694</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:BTM" target="SeaPort|SEA:X_MYTPP" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Batu Ampar/Batam - Tanjung Pelepas</data>
+  <data key="d44">61.33</data>
+  <data key="d45">167.3</data>
+  <data key="d46">18400</data>
+  <data key="d47">19794</data>
+  <data key="d48"></data>
+</edge>
 <edge source="SeaPort|SEA:BTM" target="Airport|AIR:BTH" id="0">
   <data key="d39">TRANSFER_NEAR</data>
   <data key="d40">13.67</data>
@@ -54579,6 +55205,26 @@
   <data key="d45">1030.1</data>
   <data key="d46">113314</data>
   <data key="d47">121899</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:SUB" target="SeaPort|SEA:X_SGSIN" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Tanjung Perak - Singapore</data>
+  <data key="d44">1574.96</data>
+  <data key="d45">4295.3</data>
+  <data key="d46">472487</data>
+  <data key="d47">508282</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:SUB" target="SeaPort|SEA:X_MYPKG" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Tanjung Perak - Port Klang</data>
+  <data key="d44">1950.8</data>
+  <data key="d45">5320.4</data>
+  <data key="d46">585240</data>
+  <data key="d47">629576</data>
   <data key="d48"></data>
 </edge>
 <edge source="SeaPort|SEA:SUB" target="RailStation|RAIL:TES" id="0">
@@ -55035,6 +55681,36 @@
   <data key="d45">10341.6</data>
   <data key="d46">1137573</data>
   <data key="d47">1223753</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:BLW" target="SeaPort|SEA:X_MYPKG" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Belawan - Port Klang</data>
+  <data key="d44">347.12</data>
+  <data key="d45">946.7</data>
+  <data key="d46">104136</data>
+  <data key="d47">112025</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:BLW" target="SeaPort|SEA:X_MYPEN" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Belawan - Penang</data>
+  <data key="d44">295.84</data>
+  <data key="d45">806.8</data>
+  <data key="d46">88751</data>
+  <data key="d47">95474</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:BLW" target="SeaPort|SEA:X_SGSIN" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Belawan - Singapore</data>
+  <data key="d44">720.48</data>
+  <data key="d45">1964.9</data>
+  <data key="d46">216144</data>
+  <data key="d47">232518</data>
   <data key="d48"></data>
 </edge>
 <edge source="SeaPort|SEA:BLW" target="RailStation|RAIL:LBU" id="0">
@@ -55536,6 +56212,16 @@
   <data key="d47">471403</data>
   <data key="d48"></data>
 </edge>
+<edge source="SeaPort|SEA:BPN" target="SeaPort|SEA:X_SGSIN" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Balikpapan - Singapore</data>
+  <data key="d44">1699.06</data>
+  <data key="d45">4633.8</data>
+  <data key="d46">509717</data>
+  <data key="d47">548332</data>
+  <data key="d48"></data>
+</edge>
 <edge source="SeaPort|SEA:BPN" target="Airport|AIR:BPN" id="0">
   <data key="d39">TRANSFER_NEAR</data>
   <data key="d40">10.33</data>
@@ -55605,6 +56291,16 @@
 </edge>
 <edge source="SeaPort|SEA:NNX" target="Regency|KALIMANTAN UTARA|NUNUKAN" id="0">
   <data key="d39">LOCATED_IN</data>
+</edge>
+<edge source="SeaPort|SEA:NNX" target="SeaPort|SEA:X_MYTWU" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Nunukan - Tawau</data>
+  <data key="d44">31.01</data>
+  <data key="d45">84.6</data>
+  <data key="d46">9303</data>
+  <data key="d47">10008</data>
+  <data key="d48"></data>
 </edge>
 <edge source="SeaPort|SEA:NNX" target="Airport|AIR:NNX" id="0">
   <data key="d39">TRANSFER_NEAR</data>
@@ -55999,6 +56695,26 @@
   <data key="d47">181715</data>
   <data key="d48"></data>
 </edge>
+<edge source="SeaPort|SEA:PNK" target="SeaPort|SEA:X_SGSIN" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Dwikora Pontianak - Singapore</data>
+  <data key="d44">731.19</data>
+  <data key="d45">1994.1</data>
+  <data key="d46">219356</data>
+  <data key="d47">235974</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:PNK" target="SeaPort|SEA:X_MYKCH" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Dwikora Pontianak - Kuching</data>
+  <data key="d44">247.89</data>
+  <data key="d45">676.1</data>
+  <data key="d46">74366</data>
+  <data key="d47">80000</data>
+  <data key="d48"></data>
+</edge>
 <edge source="SeaPort|SEA:PNK" target="Airport|AIR:PNK" id="0">
   <data key="d39">TRANSFER_NEAR</data>
   <data key="d40">16.33</data>
@@ -56295,6 +57011,26 @@
   <data key="d45">2835.7</data>
   <data key="d46">311922</data>
   <data key="d47">335552</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:TRK" target="SeaPort|SEA:X_MYTWU" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Tarakan - Tawau</data>
+  <data key="d44">127.81</data>
+  <data key="d45">348.6</data>
+  <data key="d46">38342</data>
+  <data key="d47">41247</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:TRK" target="SeaPort|SEA:X_MYBKI" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Tarakan - Kota Kinabalu</data>
+  <data key="d44">405.24</data>
+  <data key="d45">1105.2</data>
+  <data key="d46">121573</data>
+  <data key="d47">130784</data>
   <data key="d48"></data>
 </edge>
 <edge source="SeaPort|SEA:TRK" target="Airport|AIR:TRK" id="0">
@@ -57315,6 +58051,26 @@
   <data key="d45">6756.0</data>
   <data key="d46">743158</data>
   <data key="d47">799458</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:JKT" target="SeaPort|SEA:X_SGSIN" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Tg. Priok - Singapore</data>
+  <data key="d44">1023.83</data>
+  <data key="d45">2792.3</data>
+  <data key="d46">307150</data>
+  <data key="d47">330418</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:JKT" target="SeaPort|SEA:X_MYPKG" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Tg. Priok - Port Klang</data>
+  <data key="d44">1358.17</data>
+  <data key="d45">3704.1</data>
+  <data key="d46">407451</data>
+  <data key="d47">438319</data>
   <data key="d48"></data>
 </edge>
 <edge source="SeaPort|SEA:JKT" target="RailStation|RAIL:JAY" id="0">
@@ -61819,6 +62575,16 @@
   <data key="d47">129830</data>
   <data key="d48"></data>
 </edge>
+<edge source="SeaPort|SEA:MAK" target="SeaPort|SEA:X_SGSIN" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Makasar - Singapore</data>
+  <data key="d44">2159.27</data>
+  <data key="d45">5888.9</data>
+  <data key="d46">647782</data>
+  <data key="d47">696856</data>
+  <data key="d48"></data>
+</edge>
 <edge source="SeaPort|SEA:MAK" target="Airport|AIR:UPG" id="0">
   <data key="d39">TRANSFER_NEAR</data>
   <data key="d40">16.09</data>
@@ -62739,6 +63505,26 @@
   <data key="d47">23490</data>
   <data key="d48"></data>
 </edge>
+<edge source="SeaPort|SEA:KTJ" target="SeaPort|SEA:X_MYPKG" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Kuala Tanjung - Port Klang</data>
+  <data key="d44">240.12</data>
+  <data key="d45">654.9</data>
+  <data key="d46">72036</data>
+  <data key="d47">77493</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:KTJ" target="SeaPort|SEA:X_MYPEN" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Kuala Tanjung - Penang</data>
+  <data key="d44">284.46</data>
+  <data key="d45">775.8</data>
+  <data key="d46">85338</data>
+  <data key="d47">91803</data>
+  <data key="d48"></data>
+</edge>
 <edge source="SeaPort|SEA:KTJ" target="RailStation|RAIL:LAG" id="0">
   <data key="d39">TRANSFER_NEAR</data>
   <data key="d40">2.64</data>
@@ -62871,6 +63657,26 @@
 <edge source="SeaPort|SEA:TJB" target="Regency|KEPULAUAN RIAU|1" id="0">
   <data key="d39">LOCATED_IN</data>
 </edge>
+<edge source="SeaPort|SEA:TJB" target="SeaPort|SEA:X_SGSIN" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Tanjung Balai Karimun - Singapore</data>
+  <data key="d44">55.39</data>
+  <data key="d45">151.1</data>
+  <data key="d46">16616</data>
+  <data key="d47">17875</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:TJB" target="SeaPort|SEA:X_MYPGU" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Tanjung Balai Karimun - Johor Port</data>
+  <data key="d44">82.66</data>
+  <data key="d45">225.4</data>
+  <data key="d46">24798</data>
+  <data key="d47">26677</data>
+  <data key="d48"></data>
+</edge>
 <edge source="SeaPort|SEA:TJB" target="Airport|AIR:TJB" id="0">
   <data key="d39">TRANSFER_NEAR</data>
   <data key="d40">8.7</data>
@@ -62881,6 +63687,16 @@
 </edge>
 <edge source="SeaPort|SEA:TNJ" target="Regency|KEPULAUAN RIAU|1" id="0">
   <data key="d39">LOCATED_IN</data>
+</edge>
+<edge source="SeaPort|SEA:TNJ" target="SeaPort|SEA:X_SGSIN" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Tanjung Pinang - Singapore</data>
+  <data key="d44">96.62</data>
+  <data key="d45">263.5</data>
+  <data key="d46">28986</data>
+  <data key="d47">31182</data>
+  <data key="d48"></data>
 </edge>
 <edge source="SeaPort|SEA:TNJ" target="Airport|AIR:TNJ" id="0">
   <data key="d39">TRANSFER_NEAR</data>
@@ -63494,6 +64310,16 @@
 <edge source="SeaPort|SEA:LSW" target="Organization|PT. PELINDO I (PERSERO) LHOKSEUMAWE" id="0">
   <data key="d39">OPERATED_BY</data>
 </edge>
+<edge source="SeaPort|SEA:LSW" target="SeaPort|SEA:X_MYPEN" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Lhokseumawe - Penang</data>
+  <data key="d44">424.31</data>
+  <data key="d45">1157.2</data>
+  <data key="d46">127292</data>
+  <data key="d47">136935</data>
+  <data key="d48"></data>
+</edge>
 <edge source="SeaPort|SEA:LSW" target="RailStation|RAIL:BKH" id="0">
   <data key="d39">TRANSFER_NEAR</data>
   <data key="d40">8.49</data>
@@ -63924,6 +64750,26 @@
   <data key="d47">145043</data>
   <data key="d48"></data>
 </edge>
+<edge source="SeaPort|SEA:DUM" target="SeaPort|SEA:X_MYPKG" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Dumai - Port Klang</data>
+  <data key="d44">160.75</data>
+  <data key="d45">438.4</data>
+  <data key="d46">48225</data>
+  <data key="d47">51879</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:DUM" target="SeaPort|SEA:X_SGSIN" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Dumai - Singapore</data>
+  <data key="d44">299.57</data>
+  <data key="d45">817.0</data>
+  <data key="d46">89870</data>
+  <data key="d47">96679</data>
+  <data key="d48"></data>
+</edge>
 <edge source="SeaPort|SEA:DUM" target="Airport|AIR:DUM" id="0">
   <data key="d39">TRANSFER_NEAR</data>
   <data key="d40">8.76</data>
@@ -64122,6 +64968,16 @@
   <data key="d47">40458</data>
   <data key="d48"></data>
 </edge>
+<edge source="SeaPort|SEA:PNJ" target="SeaPort|SEA:X_SGSIN" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Panjang - Singapore</data>
+  <data key="d44">884.26</data>
+  <data key="d45">2411.6</data>
+  <data key="d46">265279</data>
+  <data key="d47">285376</data>
+  <data key="d48"></data>
+</edge>
 <edge source="SeaPort|SEA:PNJ" target="RailStation|RAIL:GR" id="0">
   <data key="d39">TRANSFER_NEAR</data>
   <data key="d40">4.59</data>
@@ -64147,6 +65003,131 @@
 </edge>
 <edge source="SeaPort|SEA:TPK" target="Regency|ACEH|ACEH SELATAN" id="0">
   <data key="d39">LOCATED_IN</data>
+</edge>
+<edge source="SeaPort|SEA:X_SGSIN" target="Organization|PSA SINGAPORE" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="SeaPort|SEA:X_SGSIN" target="SeaPort|SEA:X_MYPKG" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Singapore - Port Klang</data>
+  <data key="d44">380.1</data>
+  <data key="d45">1036.6</data>
+  <data key="d46">114029</data>
+  <data key="d47">122667</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:X_SGSIN" target="SeaPort|SEA:X_MYKCH" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Singapore - Kuching</data>
+  <data key="d44">852.94</data>
+  <data key="d45">2326.2</data>
+  <data key="d46">255883</data>
+  <data key="d47">275268</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:X_SGSIN" target="SeaPort|SEA:X_MYBKI" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Singapore - Kota Kinabalu</data>
+  <data key="d44">1685.44</data>
+  <data key="d45">4596.7</data>
+  <data key="d46">505632</data>
+  <data key="d47">543937</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:X_SGSIN" target="SeaPort|SEA:X_MYKUA" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Singapore - Kuantan</data>
+  <data key="d44">347.46</data>
+  <data key="d45">947.6</data>
+  <data key="d46">104237</data>
+  <data key="d47">112134</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:X_MYPKG" target="Organization|WESTPORTS MALAYSIA" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="SeaPort|SEA:X_MYPKG" target="SeaPort|SEA:X_MYPEN" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Port Klang - Penang</data>
+  <data key="d44">337.97</data>
+  <data key="d45">921.7</data>
+  <data key="d46">101392</data>
+  <data key="d47">109073</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:X_MYPKG" target="SeaPort|SEA:X_MYKCH" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Port Klang - Kuching</data>
+  <data key="d44">1179.45</data>
+  <data key="d45">3216.7</data>
+  <data key="d46">353836</data>
+  <data key="d47">380642</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:X_MYTPP" target="Organization|PELABUHAN TANJUNG PELEPAS" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="SeaPort|SEA:X_MYTPP" target="RailStation|RAIL:X_TPP" id="0">
+  <data key="d39">TRANSFER_NEAR</data>
+  <data key="d40">0.0</data>
+  <data key="d41">SeaPort-&gt;RailStation</data>
+</edge>
+<edge source="SeaPort|SEA:X_MYPGU" target="Organization|JOHOR PORT BERHAD" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="SeaPort|SEA:X_MYPGU" target="RailStation|RAIL:X_PGU" id="0">
+  <data key="d39">TRANSFER_NEAR</data>
+  <data key="d40">1.24</data>
+  <data key="d41">SeaPort-&gt;RailStation</data>
+</edge>
+<edge source="SeaPort|SEA:X_MYPEN" target="Organization|PENANG PORT" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="SeaPort|SEA:X_MYPEN" target="RailStation|RAIL:X_BWH" id="0">
+  <data key="d39">TRANSFER_NEAR</data>
+  <data key="d40">1.74</data>
+  <data key="d41">SeaPort-&gt;RailStation</data>
+</edge>
+<edge source="SeaPort|SEA:X_MYKUA" target="Organization|KUANTAN PORT CONSORTIUM" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="SeaPort|SEA:X_MYKCH" target="Organization|KUCHING PORT AUTHORITY" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="SeaPort|SEA:X_MYKCH" target="SeaPort|SEA:X_MYBTU" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Kuching - Bintulu</data>
+  <data key="d44">400.46</data>
+  <data key="d45">1092.2</data>
+  <data key="d46">120138</data>
+  <data key="d47">129240</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:X_MYBTU" target="Organization|BINTULU PORT" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="SeaPort|SEA:X_MYBTU" target="SeaPort|SEA:X_MYBKI" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">SEA</data>
+  <data key="d43">Bintulu - Kota Kinabalu</data>
+  <data key="d44">523.52</data>
+  <data key="d45">1427.8</data>
+  <data key="d46">157055</data>
+  <data key="d47">168953</data>
+  <data key="d48"></data>
+</edge>
+<edge source="SeaPort|SEA:X_MYBKI" target="Organization|SABAH PORTS" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="SeaPort|SEA:X_MYTWU" target="Organization|SABAH PORTS" id="0">
+  <data key="d39">OPERATED_BY</data>
 </edge>
 <edge source="Regency|BALI|KARANGASEM" target="Province|BALI" id="0">
   <data key="d39">PART_OF</data>
@@ -89131,6 +90112,169 @@
   <data key="d39">LOCATED_IN</data>
 </edge>
 <edge source="RailStation|RAIL:TGD" target="Organization|PT KAI" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="RailStation|RAIL:X_PDB" target="Organization|KTMB" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="RailStation|RAIL:X_PDB" target="RailStation|RAIL:X_PKG" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">RAIL</data>
+  <data key="d43">Padang Besar - Port Klang (land bridge)</data>
+  <data key="d44">530.25</data>
+  <data key="d45">707.0</data>
+  <data key="d46">159076</data>
+  <data key="d47">164968</data>
+  <data key="d48"></data>
+</edge>
+<edge source="RailStation|RAIL:X_PDB" target="RailStation|RAIL:X_BWH" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">RAIL</data>
+  <data key="d43">Padang Besar - Butterworth</data>
+  <data key="d44">176.35</data>
+  <data key="d45">235.1</data>
+  <data key="d46">52905</data>
+  <data key="d47">54864</data>
+  <data key="d48"></data>
+</edge>
+<edge source="RailStation|RAIL:X_BWH" target="Organization|KTMB" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="RailStation|RAIL:X_BWH" target="RailStation|RAIL:X_PKG" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">RAIL</data>
+  <data key="d43">Butterworth - Port Klang</data>
+  <data key="d44">361.85</data>
+  <data key="d45">482.5</data>
+  <data key="d46">108555</data>
+  <data key="d47">112576</data>
+  <data key="d48"></data>
+</edge>
+<edge source="RailStation|RAIL:X_IPH" target="Organization|KTMB" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="RailStation|RAIL:X_IPH" target="RailStation|RAIL:X_PKG" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">RAIL</data>
+  <data key="d43">Ipoh - Port Klang</data>
+  <data key="d44">226.44</data>
+  <data key="d45">301.9</data>
+  <data key="d46">67933</data>
+  <data key="d47">70449</data>
+  <data key="d48"></data>
+</edge>
+<edge source="RailStation|RAIL:X_IPH" target="RailStation|RAIL:X_BWH" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">RAIL</data>
+  <data key="d43">Ipoh - Butterworth</data>
+  <data key="d44">147.73</data>
+  <data key="d45">197.0</data>
+  <data key="d46">44318</data>
+  <data key="d47">45960</data>
+  <data key="d48"></data>
+</edge>
+<edge source="RailStation|RAIL:X_PKG" target="Organization|KTMB" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="RailStation|RAIL:X_PKG" target="RailStation|RAIL:X_PGU" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">RAIL</data>
+  <data key="d43">Port Klang - Pasir Gudang</data>
+  <data key="d44">411.56</data>
+  <data key="d45">548.8</data>
+  <data key="d46">123469</data>
+  <data key="d47">128042</data>
+  <data key="d48"></data>
+</edge>
+<edge source="RailStation|RAIL:X_PKG" target="RailStation|RAIL:X_TPP" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">RAIL</data>
+  <data key="d43">Port Klang - Tanjung Pelepas</data>
+  <data key="d44">378.45</data>
+  <data key="d45">504.6</data>
+  <data key="d46">113534</data>
+  <data key="d47">117739</data>
+  <data key="d48"></data>
+</edge>
+<edge source="RailStation|RAIL:X_PKG" target="RailStation|RAIL:X_KMB" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">RAIL</data>
+  <data key="d43">Port Klang - Kempas Baru</data>
+  <data key="d44">382.11</data>
+  <data key="d45">509.5</data>
+  <data key="d46">114634</data>
+  <data key="d47">118880</data>
+  <data key="d48"></data>
+</edge>
+<edge source="RailStation|RAIL:X_NIL" target="Organization|KTMB" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="RailStation|RAIL:X_NIL" target="RailStation|RAIL:X_PKG" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">RAIL</data>
+  <data key="d43">Nilai - Port Klang</data>
+  <data key="d44">62.8</data>
+  <data key="d45">83.7</data>
+  <data key="d46">18841</data>
+  <data key="d47">19538</data>
+  <data key="d48"></data>
+</edge>
+<edge source="RailStation|RAIL:X_NIL" target="RailStation|RAIL:X_TPP" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">RAIL</data>
+  <data key="d43">Nilai - Tanjung Pelepas</data>
+  <data key="d44">317.19</data>
+  <data key="d45">422.9</data>
+  <data key="d46">95156</data>
+  <data key="d47">98680</data>
+  <data key="d48"></data>
+</edge>
+<edge source="RailStation|RAIL:X_GMS" target="Organization|KTMB" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="RailStation|RAIL:X_GMS" target="RailStation|RAIL:X_PKG" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">RAIL</data>
+  <data key="d43">Gemas - Port Klang</data>
+  <data key="d44">179.0</data>
+  <data key="d45">238.7</data>
+  <data key="d46">53700</data>
+  <data key="d47">55689</data>
+  <data key="d48"></data>
+</edge>
+<edge source="RailStation|RAIL:X_SGT" target="Organization|KTMB" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="RailStation|RAIL:X_SGT" target="RailStation|RAIL:X_PGU" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">RAIL</data>
+  <data key="d43">Segamat - Pasir Gudang</data>
+  <data key="d44">212.79</data>
+  <data key="d45">283.7</data>
+  <data key="d46">63836</data>
+  <data key="d47">66200</data>
+  <data key="d48"></data>
+</edge>
+<edge source="RailStation|RAIL:X_SGT" target="RailStation|RAIL:X_TPP" id="0">
+  <data key="d39">CONNECTS_TO</data>
+  <data key="d42">RAIL</data>
+  <data key="d43">Segamat - Tanjung Pelepas</data>
+  <data key="d44">191.91</data>
+  <data key="d45">255.9</data>
+  <data key="d46">57573</data>
+  <data key="d47">59705</data>
+  <data key="d48"></data>
+</edge>
+<edge source="RailStation|RAIL:X_KMB" target="Organization|KTMB" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="RailStation|RAIL:X_PGU" target="Organization|KTMB" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="RailStation|RAIL:X_TPP" target="Organization|KTMB" id="0">
+  <data key="d39">OPERATED_BY</data>
+</edge>
+<edge source="RailStation|RAIL:X_WDL" target="Organization|KTMB" id="0">
   <data key="d39">OPERATED_BY</data>
 </edge>
 <edge source="Airport|AIR:RTI" target="Regency|NUSA TENGGARA TIMUR|ROTE NDAO" id="0">

@@ -1,7 +1,7 @@
 {
   "entity_types": {
     "SeaPort": {
-      "count": 632,
+      "count": 642,
       "spatial": true,
       "properties": [
         "kg_key",
@@ -34,7 +34,7 @@
       ]
     },
     "Organization": {
-      "count": 812,
+      "count": 822,
       "spatial": false,
       "properties": [
         "kg_key",
@@ -43,7 +43,7 @@
       ]
     },
     "SpecialTerminal": {
-      "count": 1957,
+      "count": 1973,
       "spatial": true,
       "properties": [
         "kg_key",
@@ -78,7 +78,7 @@
       ]
     },
     "RailStation": {
-      "count": 901,
+      "count": 912,
       "spatial": true,
       "properties": [
         "kg_key",
@@ -122,7 +122,7 @@
       ]
     },
     "ColdStorage": {
-      "count": 129,
+      "count": 141,
       "spatial": true,
       "properties": [
         "kg_key",
@@ -217,7 +217,7 @@
       ]
     },
     "OPERATED_BY": {
-      "count": 1035,
+      "count": 1056,
       "properties": [],
       "pairs": [
         "RailStation->Organization",
@@ -280,7 +280,7 @@
       ]
     },
     "CONNECTS_TO": {
-      "count": 1051,
+      "count": 1098,
       "properties": [
         "mode",
         "name",
@@ -298,7 +298,7 @@
       ]
     },
     "TRANSFER_NEAR": {
-      "count": 354,
+      "count": 357,
       "properties": [
         "distance_km",
         "transfer"

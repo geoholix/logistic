@@ -1,0 +1,17 @@
+kg_key,name,category,owner,lon,lat,coord_source
+TERSUS:X_SG_TUAS,Tuas Port – Singapore,Container terminal,PSA Singapore,103.61210,1.24203,ArcGIS World Geocoder: Tuas Port
+TERSUS:X_SG_PPT,Pasir Panjang Terminal – Singapore,Container terminal,PSA Singapore,103.76406,1.27230,ArcGIS World Geocoder: Pasir Panjang Terminal
+TERSUS:X_SG_KEP,Keppel Terminal – Singapore,Container terminal,PSA Singapore,103.82528,1.26500,ArcGIS World Geocoder: Keppel Terminal (Port)
+TERSUS:X_SG_JUR,Jurong Port – Singapore,Multipurpose terminal,Jurong Port Pte Ltd,103.72042,1.32046,ArcGIS World Geocoder: Jurong Port (district)
+TERSUS:X_MY_WPT,Westports (Port Klang) – Malaysia,Container terminal,Westports Malaysia,101.29784,2.93412,ArcGIS World Geocoder: Westport (Port)
+TERSUS:X_MY_NPT,Northport (Port Klang) – Malaysia,Container terminal,Northport (Malaysia) Bhd,101.35995,3.01999,ArcGIS World Geocoder: Northport (Port)
+TERSUS:X_MY_PTP,Tanjung Pelepas container terminal – Malaysia,Container terminal,Pelabuhan Tanjung Pelepas,103.55359,1.34076,ArcGIS World Geocoder: Tanjung Pelepas (Port)
+TERSUS:X_MY_NIP,Nilai Inland Port – Malaysia,Inland port,Nilai Inland Port,101.80000,2.81000,Estimate near Nilai town; not found by geocoder or web - CHECK
+TERSUS:X_MY_PDB,Padang Besar cargo terminal – Malaysia,Inland port,KTMB,100.31814,6.66120,ArcGIS World Geocoder: Padang Besar International Railway Station
+TERSUS:X_MY_BKH,Bukit Kayu Hitam ICQS (Thai border) – Malaysia,Border terminal,Government of Malaysia,100.42040,6.50970,"Web: Wikipedia Bukit Kayu Hitam town (ICQS ~800 m from border, approx.)"
+TERSUS:X_SG_KDP,Keppel Distripark (free trade zone) – Singapore,Free zone,PSA Singapore,103.82861,1.27133,"ArcGIS World Geocoder: Keppel Distripark, 511 Kampong Bahru Road (address point)"
+TERSUS:X_SG_ACC,Changi Airfreight Centre (free trade zone) – Singapore,Free zone,Changi Airport Group,103.99939,1.38251,ArcGIS World Geocoder: Changi Airfreight Centre (Storage)
+TERSUS:X_SG_ALPS,Airport Logistics Park of Singapore (free trade zone) – Singapore,Free zone,Changi Airport Group,104.00315,1.37470,"ArcGIS World Geocoder: Airport Logistics Park, 111 Alps Avenue"
+TERSUS:X_SG_SBW,Sembawang Wharves (free trade zone) – Singapore,Free zone,,103.83639,1.46250,ArcGIS World Geocoder: Sembawang Wharves (Wharf)
+TERSUS:X_MY_PKFZ,Port Klang Free Zone – Malaysia,Free zone,Port Klang Free Zone Sdn Bhd,101.29446,2.91944,ArcGIS World Geocoder: Port Klang Free Zone (Government Office)
+TERSUS:X_MY_PTPFZ,PTP Free Zone (Tanjung Pelepas) – Malaysia,Free zone,Pelabuhan Tanjung Pelepas,103.54680,1.35800,ArcGIS World Geocoder: Tanjung Pelepas locality (approx.)

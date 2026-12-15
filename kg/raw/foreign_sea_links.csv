@@ -1,0 +1,35 @@
+from_key,to_key,km,name
+SEA:BTM,SEA:X_SGSIN,,Batu Ampar/Batam - Singapore
+SEA:BTM,SEA:X_MYTPP,,Batu Ampar/Batam - Tanjung Pelepas
+SEA:TNJ,SEA:X_SGSIN,,Tanjung Pinang - Singapore
+SEA:TJB,SEA:X_SGSIN,,Tanjung Balai Karimun - Singapore
+SEA:TJB,SEA:X_MYPGU,,Tanjung Balai Karimun - Johor Port
+SEA:BLW,SEA:X_MYPKG,,Belawan - Port Klang
+SEA:BLW,SEA:X_MYPEN,,Belawan - Penang
+SEA:BLW,SEA:X_SGSIN,,Belawan - Singapore
+SEA:KTJ,SEA:X_MYPKG,,Kuala Tanjung - Port Klang
+SEA:KTJ,SEA:X_MYPEN,,Kuala Tanjung - Penang
+SEA:DUM,SEA:X_MYPKG,,Dumai - Port Klang
+SEA:DUM,SEA:X_SGSIN,,Dumai - Singapore
+SEA:LSW,SEA:X_MYPEN,,Lhokseumawe - Penang
+SEA:JKT,SEA:X_SGSIN,,Tg. Priok - Singapore
+SEA:JKT,SEA:X_MYPKG,,Tg. Priok - Port Klang
+SEA:SUB,SEA:X_SGSIN,,Tanjung Perak - Singapore
+SEA:SUB,SEA:X_MYPKG,,Tanjung Perak - Port Klang
+SEA:PNJ,SEA:X_SGSIN,,Panjang - Singapore
+SEA:TBR,SEA:X_SGSIN,,Teluk Bayur - Singapore
+SEA:PNK,SEA:X_SGSIN,,Dwikora Pontianak - Singapore
+SEA:PNK,SEA:X_MYKCH,,Dwikora Pontianak - Kuching
+SEA:BPN,SEA:X_SGSIN,,Balikpapan - Singapore
+SEA:MAK,SEA:X_SGSIN,,Makasar - Singapore
+SEA:TRK,SEA:X_MYTWU,,Tarakan - Tawau
+SEA:NNX,SEA:X_MYTWU,,Nunukan - Tawau
+SEA:TRK,SEA:X_MYBKI,,Tarakan - Kota Kinabalu
+SEA:X_SGSIN,SEA:X_MYPKG,,Singapore - Port Klang
+SEA:X_SGSIN,SEA:X_MYKCH,,Singapore - Kuching
+SEA:X_SGSIN,SEA:X_MYBKI,,Singapore - Kota Kinabalu
+SEA:X_SGSIN,SEA:X_MYKUA,,Singapore - Kuantan
+SEA:X_MYPKG,SEA:X_MYPEN,,Port Klang - Penang
+SEA:X_MYPKG,SEA:X_MYKCH,,Port Klang - Kuching
+SEA:X_MYKCH,SEA:X_MYBTU,,Kuching - Bintulu
+SEA:X_MYBTU,SEA:X_MYBKI,,Bintulu - Kota Kinabalu

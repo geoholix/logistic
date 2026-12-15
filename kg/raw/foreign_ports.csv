@@ -1,0 +1,11 @@
+kg_key,name,code,hierarchy,operator,lon,lat,locode,coord_source
+SEA:X_SGSIN,Singapore (Pasir Panjang) – Singapore,SGSIN,Main,PSA Singapore,103.76406,1.27230,SGSIN,ArcGIS World Geocoder: Pasir Panjang Terminal
+SEA:X_MYPKG,Port Klang (Westport) – Malaysia,MYPKG,Main,Westports Malaysia,101.29784,2.93412,MYPKG,ArcGIS World Geocoder: Westport (Port)
+SEA:X_MYTPP,Tanjung Pelepas – Malaysia,MYTPP,Main,Pelabuhan Tanjung Pelepas,103.55359,1.34076,MYTPP,ArcGIS World Geocoder: Tanjung Pelepas (Port)
+SEA:X_MYPGU,Johor Port (Pasir Gudang) – Malaysia,MYPGU,Collector,Johor Port Berhad,103.89959,1.43990,MYPGU,ArcGIS World Geocoder: Pelabuhan Pasir Gudang (district)
+SEA:X_MYPEN,Penang (North Butterworth) – Malaysia,MYPEN,Main,Penang Port,100.36769,5.40901,MYPEN,Web: penang-traveltips.com NBCT GPS (not official)
+SEA:X_MYKUA,Kuantan – Malaysia,MYKUA,Collector,Kuantan Port Consortium,103.43889,3.97000,MYKUA,ArcGIS World Geocoder: Kuantan Port (Port)
+SEA:X_MYKCH,Kuching (Senari) – Malaysia,MYKCH,Main,Kuching Port Authority,110.42910,1.58230,MYKCH,"Web: searates.com Kuching port (approx., Senari)"
+SEA:X_MYBTU,Bintulu – Malaysia,MYBTU,Collector,Bintulu Port,113.07033,3.26881,MYBTU,ArcGIS World Geocoder: Pelabuhan Bintulu
+SEA:X_MYBKI,Kota Kinabalu (Sapangar Bay) – Malaysia,MYBKI,Main,Sabah Ports,116.07140,6.06450,MYBKI,ArcGIS World Geocoder: Sapangar locality (approx.)
+SEA:X_MYTWU,Tawau – Malaysia,MYTWU,Collector,Sabah Ports,117.87596,4.24303,MYTWU,ArcGIS World Geocoder: Pelabuhan Tawau (Harbor)

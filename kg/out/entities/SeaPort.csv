@@ -631,3 +631,13 @@ SEA:LBI,Bintuhan,LBI,Collector,Active,,103.4130249,-4.84320068,SEA_0190,True
 SEA:PNJ,Panjang,PNJ,Main,Active,PT. Pelindo II (Persero) Panjang,105.31939697,-5.46606445,SEA_0191,True
 SEA:TBG,Teluk Betung,TBG,Regional Feeder,Active,,105.25140381,-5.48699951,,
 SEA:TPK,Tapaktuan,TPK,Regional Feeder,Active,,97.17938232,3.25402832,,
+SEA:X_SGSIN,Singapore (Pasir Panjang) – Singapore,SGSIN,Main,Active,PSA Singapore,103.76406,1.2723,X_SGSIN,True
+SEA:X_MYPKG,Port Klang (Westport) – Malaysia,MYPKG,Main,Active,Westports Malaysia,101.29784,2.93412,X_MYPKG,True
+SEA:X_MYTPP,Tanjung Pelepas – Malaysia,MYTPP,Main,Active,Pelabuhan Tanjung Pelepas,103.55359,1.34076,X_MYTPP,True
+SEA:X_MYPGU,Johor Port (Pasir Gudang) – Malaysia,MYPGU,Collector,Active,Johor Port Berhad,103.89959,1.4399,X_MYPGU,True
+SEA:X_MYPEN,Penang (North Butterworth) – Malaysia,MYPEN,Main,Active,Penang Port,100.36769,5.40901,X_MYPEN,True
+SEA:X_MYKUA,Kuantan – Malaysia,MYKUA,Collector,Active,Kuantan Port Consortium,103.43889,3.97,X_MYKUA,True
+SEA:X_MYKCH,Kuching (Senari) – Malaysia,MYKCH,Main,Active,Kuching Port Authority,110.4291,1.5823,X_MYKCH,True
+SEA:X_MYBTU,Bintulu – Malaysia,MYBTU,Collector,Active,Bintulu Port,113.07033,3.26881,X_MYBTU,True
+SEA:X_MYBKI,Kota Kinabalu (Sapangar Bay) – Malaysia,MYBKI,Main,Active,Sabah Ports,116.0714,6.0645,X_MYBKI,True
+SEA:X_MYTWU,Tawau – Malaysia,MYTWU,Collector,Active,Sabah Ports,117.87596,4.24303,X_MYTWU,True
