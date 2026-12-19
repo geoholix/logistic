@@ -1756,7 +1756,7 @@ function attachLegGeometry(legs, { fm, lm, o, d, a, b, mains, xfers }) {
 }
 
 // ---- Arrival-date simulation: departure schedules + truck driving hours (app/data/schedules.json) -------
-// Time is local wall-clock WIB (UTC+7) held in a Date's UTC fields; Malaysia/Singapore clocks are +1 h.
+// Time is local wall-clock GMT+7 (Western Indonesia) held in a Date's UTC fields; Malaysia/Singapore clocks are +1 h.
 let schedP;
 function schedules() {
   schedP ??= fetch("./data/schedules.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
@@ -1797,7 +1797,7 @@ function driveUntil(t, minutes, S, twoDrivers) {
   }
   return { t, rest };
 }
-const ID_TZ_NOTE = "WIB (UTC+7)";
+const ID_TZ_NOTE = "GMT+7";
 function legService(S, leg) {
   const m = String(leg.mode);
   const names = `${leg.from_name} | ${leg.to_name}`.toLowerCase();
@@ -1855,7 +1855,9 @@ function simulateSchedule(r, shipAt, S, twoDrivers = false) {
   });
   return { ship: shipAt, arrive: t, days: Math.round((t - shipAt) / DAY * 10) / 10, events: ev, twoDrivers };
 }
-const shipAtValue = () => parseShipAt($("ship-at")?.value);
+// No ship date set: simulate from now (GMT+7), rounded up to the next full hour, so every time has a date
+const shipAtIsDefault = () => parseShipAt($("ship-at")?.value) == null;
+const shipAtValue = () => parseShipAt($("ship-at")?.value) ?? Math.ceil((Date.now() + 7 * 3600e3) / 3600e3) * 3600e3;
 async function scheduleResults() {
   const shipAt = shipAtValue();
   const S = shipAt != null ? await schedules() : null;
@@ -2038,7 +2040,7 @@ async function compareRoutes({ origin = od.origin, destinations, modes, tons, av
     mode: r.mode, ...(r.dest ? { destination: r.dest } : {}), chain: r.attributes.mode_chain, km: r.attributes.total_km, hours: r.attributes.hours,
     cost_rp_per_ton: r.attributes.cost_rp_ton, cost_rp_total: r.attributes.cost_rp_total, tons,
     co2_kg_per_ton: r.attributes.co2_kg_ton, vat_rp_per_ton: r.attributes.vat_rp_ton,
-    ...(r.schedule ? { ship_at_wib: isoWhen(r.schedule.ship), expected_arrival_wib: isoWhen(r.schedule.arrive), door_to_door_days: r.schedule.days,
+    ...(r.schedule ? { ship_at_gmt7: isoWhen(r.schedule.ship), ...(shipAtIsDefault() ? { ship_at_assumed: "now (no ship date set)" } : {}), expected_arrival_gmt7: isoWhen(r.schedule.arrive), door_to_door_days: r.schedule.days,
       waits: r.schedule.events.filter((e) => e.wait_h).map((e) => `${e.service ?? ""} wait ${e.wait_h} h`.trim()) } : {}),
     ...(currency.code !== "IDR" ? { [`cost_${currency.code.toLowerCase()}_per_ton`]: toCurrency(r.attributes.cost_rp_ton), [`cost_${currency.code.toLowerCase()}_total`]: toCurrency(r.attributes.cost_rp_total) } : {}),
     ...(avoid.length ? { avoided: avoid.map((b) => b.name) } : {}),
@@ -2151,7 +2153,7 @@ function renderResults(tons) {
         : `${v.label} breaks even if truck costs rise by ${v.break_even_truck_cost_increase_pct}% (e.g. ODOL enforcement).`}</div>`).join("");
   $("results").innerHTML = `${verdict}<table class="res-table"><thead><tr><th>Mode</th><th>km</th><th>Hours</th><th>${esc(currency.symbol)}/ton</th><th>Total (${fmtInt.format(tons)} t)</th><th>CO₂ kg/t</th>${shipCol ? `<th>Arrives (${ID_TZ_NOTE.split(" ")[0]})</th>` : ""}</tr></thead><tbody>${body}</tbody></table>
     <span class="muted small">${tripNote} ${RS.provider === "agol" ? `Truck ${fmtRp(truckRate())}/ton-km${odol ? ` +${odol}% (ODOL)` : ""}; rail ${fmtRp(railRate())}/ton-km + ${fmtRp(COSTS.railHandlingRpPerTon ?? 50000)}/t per terminal; sea ${fmtRp(seaRate())}/ton-km + ${fmtRp(COSTS.seaHandlingRpPerTon ?? 75000)}/t per port, 24 h port dwell; ${vatOn ? "VAT rail 12%, truck 1.2%, sea 0%" : "no VAT"}. Rail follows the Kemenhub track; sea follows the network's sea lanes.${lastResults.some((x) => !x.error && ["xsea", "air"].includes(modeInfo(x.mode).kind)) ? ` Cross-border sea and air use the network's leg costs: ocean ${fmtRp(XB.seaRpPerTonKm ?? 120)}/ton-km + ${fmtRp(XB.seaLegFixedRpPerTon ?? 300000)}/t per sailing, air ${fmtRp(XB.airRpPerTonKm ?? 4000)}/ton-km + ${fmtRp(XB.airLegFixedRpPerTon ?? 15000000)}/t per flight, customs ${Math.round((XB.borderSeaMin ?? 2880) / 60)} h sea / ${Math.round((XB.borderAirMin ?? 720) / 60)} h air; air routes from OpenFlights (2014).` : ""}${currency.code !== "IDR" ? ` Converted at Rp ${fmtInt.format(currency.idrPerUnit)} per ${currency.code} (indicative).` : ""} ${od.closedStraits.size ? ` Closed straits in this analysis: ${cpNames([...od.closedStraits])} (sea legs through them are avoided; status from IMF PortWatch).` : ""} Assumptions, not quotes.` : "Costs use the assumed tariffs in config/cost_parameters.csv (not calibrated)."}</span>`;
-  if (shipCol) $("results").insertAdjacentHTML("beforeend", `<span class="muted small">Arrival simulated from ${esc(fmtWhen(shipAtValue()))} ${ID_TZ_NOTE}: truck ${$("two-drivers")?.checked ? "two drivers, 16" : "one driver, 8"} h driving a day from 06:00; rail, sea and air wait for the next departure after the cut-off (app/data/schedules.json — most departure days and times are assumed, see each leg). Malaysia and Singapore clocks are 1 h ahead.</span>`);
+  if (shipCol) $("results").insertAdjacentHTML("beforeend", `<span class="muted small">Arrival simulated from ${esc(fmtWhen(shipAtValue()))} ${ID_TZ_NOTE}${shipAtIsDefault() ? " (now — set a ship date to plan another departure)" : ""}: truck ${$("two-drivers")?.checked ? "two drivers, 16" : "one driver, 8"} h driving a day from 06:00; rail, sea and air wait for the next departure after the cut-off (app/data/schedules.json — most departure days and times are assumed, see each leg). Malaysia and Singapore clocks are 1 h ahead.</span>`);
   $("results").querySelectorAll("tr[data-key]").forEach((tr) => {
     tr.addEventListener("click", () => selectRoute(tr.dataset.key));
     tr.addEventListener("keydown", (e) => e.key === "Enter" && selectRoute(tr.dataset.key));
