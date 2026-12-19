@@ -319,22 +319,6 @@ SEA_0014,SEA_0128,chokepoint5,Malacca Strait
 SEA_0014,SEA_0128,chokepoint25,Balabac Strait
 SEA_0184,SEA_0186,chokepoint5,Malacca Strait
 SEA_0048,SEA_0051,chokepoint19,Sunda Strait
-AIR_LOP,AIR_SUB,chokepoint15,Lombok Strait
-AIR_DPS,AIR_LOP,chokepoint15,Lombok Strait
-AIR_BPN,AIR_MDC,chokepoint20,Makassar Strait
-AIR_BMU,AIR_DPS,chokepoint15,Lombok Strait
-AIR_BTH,AIR_PDG,chokepoint5,Malacca Strait
-AIR_JOG,AIR_LOP,chokepoint15,Lombok Strait
-AIR_DPS,AIR_LBJ,chokepoint15,Lombok Strait
-AIR_BTH,AIR_DUM,chokepoint5,Malacca Strait
-AIR_BTH,AIR_PKU,chokepoint5,Malacca Strait
-AIR_DPS,AIR_UPG,chokepoint15,Lombok Strait
-AIR_KOE,AIR_SUB,chokepoint15,Lombok Strait
-AIR_CGK,AIR_TKG,chokepoint19,Sunda Strait
-AIR_BKS,AIR_CGK,chokepoint19,Sunda Strait
-AIR_PKU,AIR_TNJ,chokepoint5,Malacca Strait
-AIR_DPS,AIR_TIM,chokepoint15,Lombok Strait
-AIR_CGK,AIR_LOP,chokepoint15,Lombok Strait
 SEA_0003,SEA_X_MYTPP,chokepoint5,Malacca Strait
 SEA_0003,SEA_X_MYTPP,chokepoint19,Sunda Strait
 SEA_0003,SEA_X_SGSIN,chokepoint5,Malacca Strait
@@ -1892,115 +1876,92 @@ SEA_X_PGPOM,SEA_X_VNVUT,chokepoint25,Balabac Strait
 SEA_X_PKKHI,SEA_X_VNVUT,chokepoint5,Malacca Strait
 SEA_X_SAJED,SEA_X_VNVUT,chokepoint4,Bab el-Mandeb Strait
 SEA_X_SAJED,SEA_X_VNVUT,chokepoint5,Malacca Strait
-AIR_X_AKL,AIR_X_ICN,chokepoint12,Korea Strait
-AIR_X_AKL,AIR_X_KUL,chokepoint5,Malacca Strait
-AIR_X_AKL,AIR_X_KUL,chokepoint15,Lombok Strait
-AIR_X_AKL,AIR_X_SIN,chokepoint15,Lombok Strait
-AIR_X_AMS,AIR_X_BOM,chokepoint28,Kerch Strait
-AIR_X_AMS,AIR_X_PEK,chokepoint10,Oresund Strait
-AIR_X_AMS,AIR_X_PVG,chokepoint10,Oresund Strait
-AIR_X_AMS,AIR_X_SIN,chokepoint5,Malacca Strait
-AIR_X_AMS,AIR_X_TPE,chokepoint10,Oresund Strait
-AIR_X_AMS,AIR_X_XMN,chokepoint10,Oresund Strait
-AIR_BDO,AIR_X_KUL,chokepoint5,Malacca Strait
-AIR_X_BKI,AIR_X_ICN,chokepoint14,Luzon Strait
-AIR_X_BKI,AIR_X_MNL,chokepoint25,Balabac Strait
-AIR_X_BKI,AIR_X_MNL,chokepoint27,Mindoro Strait
-AIR_X_BKI,AIR_X_NRT,chokepoint25,Balabac Strait
-AIR_X_BKI,AIR_X_NRT,chokepoint27,Mindoro Strait
-AIR_X_BKI,AIR_X_PER,chokepoint15,Lombok Strait
-AIR_X_BKI,AIR_X_PVG,chokepoint11,Taiwan Strait
-AIR_X_BKK,AIR_X_TPE,chokepoint11,Taiwan Strait
-AIR_X_BNE,AIR_X_KUL,chokepoint5,Malacca Strait
-AIR_X_BNE,AIR_X_TPE,chokepoint18,Torres Strait
-AIR_X_BOM,AIR_X_SIN,chokepoint5,Malacca Strait
-AIR_BPN,AIR_X_KUL,chokepoint5,Malacca Strait
-AIR_BTH,AIR_KNO,chokepoint5,Malacca Strait
-AIR_X_BWN,AIR_X_PVG,chokepoint11,Taiwan Strait
-AIR_X_CAN,AIR_X_DOH,chokepoint6,Strait of Hormuz
-AIR_X_CAN,AIR_X_SYD,chokepoint27,Mindoro Strait
-AIR_X_CAN,AIR_X_TPE,chokepoint11,Taiwan Strait
-AIR_CGK,AIR_X_CMB,chokepoint19,Sunda Strait
-AIR_CGK,AIR_X_DOH,chokepoint19,Sunda Strait
-AIR_CGK,AIR_X_ICN,chokepoint11,Taiwan Strait
-AIR_CGK,AIR_X_JED,chokepoint19,Sunda Strait
-AIR_CGK,AIR_X_KUL,chokepoint5,Malacca Strait
-AIR_CGK,AIR_X_PEN,chokepoint5,Malacca Strait
-AIR_CGK,AIR_X_PVG,chokepoint11,Taiwan Strait
-AIR_CGK,AIR_X_TPE,chokepoint11,Taiwan Strait
-AIR_X_CMB,AIR_X_SIN,chokepoint5,Malacca Strait
-AIR_X_DAC,AIR_X_SIN,chokepoint5,Malacca Strait
-AIR_X_DEL,AIR_X_DOH,chokepoint6,Strait of Hormuz
-AIR_X_DEL,AIR_X_JED,chokepoint6,Strait of Hormuz
-AIR_X_DEL,AIR_X_MEL,chokepoint5,Malacca Strait
-AIR_X_DEL,AIR_X_SIN,chokepoint5,Malacca Strait
-AIR_X_DEL,AIR_X_TPE,chokepoint11,Taiwan Strait
-AIR_DPS,AIR_X_DIL,chokepoint15,Lombok Strait
-AIR_DPS,AIR_X_DIL,chokepoint16,Ombai Strait
-AIR_X_DIL,AIR_X_DRW,chokepoint16,Ombai Strait
-AIR_X_DIL,AIR_X_SIN,chokepoint16,Ombai Strait
-AIR_X_DOH,AIR_X_HKG,chokepoint6,Strait of Hormuz
-AIR_X_DOH,AIR_X_ICN,chokepoint17,Bohai Strait
-AIR_X_DOH,AIR_X_SIN,chokepoint5,Malacca Strait
-AIR_DPS,AIR_X_ICN,chokepoint14,Luzon Strait
-AIR_DPS,AIR_X_KIX,chokepoint20,Makassar Strait
-AIR_DPS,AIR_X_KUL,chokepoint5,Malacca Strait
-AIR_DPS,AIR_X_MNL,chokepoint27,Mindoro Strait
-AIR_DPS,AIR_X_NRT,chokepoint20,Makassar Strait
-AIR_DPS,AIR_X_POM,chokepoint15,Lombok Strait
-AIR_DPS,AIR_X_POM,chokepoint18,Torres Strait
-AIR_DPS,AIR_X_PVG,chokepoint11,Taiwan Strait
-AIR_DPS,AIR_X_TPE,chokepoint14,Luzon Strait
-AIR_X_DRW,AIR_X_KUL,chokepoint5,Malacca Strait
-AIR_X_DXB,AIR_X_ICN,chokepoint6,Strait of Hormuz
-AIR_X_DXB,AIR_X_ICN,chokepoint17,Bohai Strait
-AIR_X_DXB,AIR_X_KIX,chokepoint6,Strait of Hormuz
-AIR_X_DXB,AIR_X_NRT,chokepoint6,Strait of Hormuz
-AIR_X_DXB,AIR_X_PEK,chokepoint6,Strait of Hormuz
-AIR_X_DXB,AIR_X_PVG,chokepoint6,Strait of Hormuz
-AIR_X_DXB,AIR_X_SIN,chokepoint5,Malacca Strait
-AIR_X_DXB,AIR_X_TPE,chokepoint11,Taiwan Strait
-AIR_X_FRA,AIR_X_JED,chokepoint1,Suez Canal
-AIR_X_FRA,AIR_X_SIN,chokepoint5,Malacca Strait
-AIR_X_HAN,AIR_X_TPE,chokepoint11,Taiwan Strait
-AIR_X_HKG,AIR_X_SYD,chokepoint27,Mindoro Strait
-AIR_X_HKG,AIR_X_TPE,chokepoint11,Taiwan Strait
-AIR_X_ICN,AIR_X_MNL,chokepoint14,Luzon Strait
-AIR_X_ICN,AIR_X_SYD,chokepoint18,Torres Strait
-AIR_X_JED,AIR_X_SIN,chokepoint5,Malacca Strait
-AIR_X_KIX,AIR_X_SGN,chokepoint11,Taiwan Strait
-AIR_X_KIX,AIR_X_SIN,chokepoint14,Luzon Strait
-AIR_KNO,AIR_X_SIN,chokepoint5,Malacca Strait
-AIR_LOP,AIR_X_KUL,chokepoint5,Malacca Strait
-AIR_LOP,AIR_X_KUL,chokepoint15,Lombok Strait
-AIR_X_KUL,AIR_X_MEL,chokepoint5,Malacca Strait
-AIR_X_KUL,AIR_X_PER,chokepoint5,Malacca Strait
-AIR_PLM,AIR_X_KUL,chokepoint5,Malacca Strait
-AIR_X_KUL,AIR_X_SIN,chokepoint5,Malacca Strait
-AIR_SOC,AIR_X_KUL,chokepoint5,Malacca Strait
-AIR_SRG,AIR_X_KUL,chokepoint5,Malacca Strait
-AIR_SUB,AIR_X_KUL,chokepoint5,Malacca Strait
-AIR_X_KUL,AIR_X_SYD,chokepoint5,Malacca Strait
-AIR_X_KUL,AIR_X_TPE,chokepoint11,Taiwan Strait
-AIR_UPG,AIR_X_KUL,chokepoint5,Malacca Strait
-AIR_X_KUL,AIR_YIA,chokepoint5,Malacca Strait
-AIR_LOP,AIR_X_SIN,chokepoint15,Lombok Strait
-AIR_LOP,AIR_YIA,chokepoint15,Lombok Strait
-AIR_X_MAA,AIR_X_SIN,chokepoint5,Malacca Strait
-AIR_X_MNL,AIR_X_PEK,chokepoint11,Taiwan Strait
-AIR_X_MNL,AIR_X_PVG,chokepoint14,Luzon Strait
-AIR_X_MNL,AIR_X_TPE,chokepoint14,Luzon Strait
-AIR_X_NGO,AIR_X_SIN,chokepoint14,Luzon Strait
-AIR_X_NRT,AIR_X_SIN,chokepoint14,Luzon Strait
-AIR_X_NRT,AIR_X_XMN,chokepoint11,Taiwan Strait
-AIR_X_PEN,AIR_X_SIN,chokepoint5,Malacca Strait
-AIR_SUB,AIR_X_PEN,chokepoint5,Malacca Strait
-AIR_X_PEN,AIR_X_TPE,chokepoint11,Taiwan Strait
-AIR_PKU,AIR_X_SIN,chokepoint5,Malacca Strait
-AIR_X_SGN,AIR_X_TPE,chokepoint11,Taiwan Strait
-AIR_X_SIN,AIR_X_TPE,chokepoint11,Taiwan Strait
-AIR_X_SZX,AIR_X_TPE,chokepoint11,Taiwan Strait
-AIR_X_TPE,AIR_X_XMN,chokepoint11,Taiwan Strait
+SEA_0017,SEA_X_ZACAP,chokepoint5,Malacca Strait
+SEA_0017,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_0017,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_0018,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_0018,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_0025,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_0053,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_0053,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_0059,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_0059,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_0119,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_0119,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_0128,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_0128,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_0140,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_AEJEA,SEA_X_ZACAP,chokepoint6,Strait of Hormuz
+SEA_X_AEJEA,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_AUDRW,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_AUFRE,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_BDCGP,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_BNMUA,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_BNMUA,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_CNNGB,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_CNNGB,SEA_X_ZACAP,chokepoint11,Taiwan Strait
+SEA_X_CNNGB,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_CNNSA,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_CNNSA,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_CNSHA,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_CNSHA,SEA_X_ZACAP,chokepoint11,Taiwan Strait
+SEA_X_CNSHA,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_CNTAO,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_CNTAO,SEA_X_ZACAP,chokepoint11,Taiwan Strait
+SEA_X_CNTAO,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_CNTSN,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_CNTSN,SEA_X_ZACAP,chokepoint11,Taiwan Strait
+SEA_X_CNTSN,SEA_X_ZACAP,chokepoint17,Bohai Strait
+SEA_X_CNTSN,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_CNXMN,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_CNXMN,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_CNYTN,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_CNYTN,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_HKHKG,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_HKHKG,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_INMAA,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_INNSA,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_JPNGO,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_JPNGO,SEA_X_ZACAP,chokepoint14,Luzon Strait
+SEA_X_JPNGO,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_JPUKB,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_JPUKB,SEA_X_ZACAP,chokepoint14,Luzon Strait
+SEA_X_JPUKB,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_JPYOK,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_JPYOK,SEA_X_ZACAP,chokepoint14,Luzon Strait
+SEA_X_JPYOK,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_KRPUS,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_KRPUS,SEA_X_ZACAP,chokepoint11,Taiwan Strait
+SEA_X_KRPUS,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_LKCMB,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_MYBKI,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_MYBKI,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_MYKCH,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_MYKCH,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_MYPEN,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_MYPKG,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_MYTPP,SEA_X_ZACAP,chokepoint5,Malacca Strait
+SEA_X_MYTPP,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_MYTPP,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_PGPOM,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_PHMNL,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_PHMNL,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_PKKHI,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_SAJED,SEA_X_ZACAP,chokepoint4,Bab el-Mandeb Strait
+SEA_X_SAJED,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_SGSIN,SEA_X_ZACAP,chokepoint5,Malacca Strait
+SEA_X_SGSIN,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_SGSIN,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_THLCH,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_THLCH,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_TWKHH,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_TWKHH,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_VNHPH,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_VNHPH,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_VNVUT,SEA_X_ZACAP,chokepoint7,Cape of Good Hope
+SEA_X_VNVUT,SEA_X_ZACAP,chokepoint19,Sunda Strait
+SEA_X_NLRTM,SEA_X_ZACAP,chokepoint9,Dover Strait
+SEA_X_DEHAM,SEA_X_ZACAP,chokepoint9,Dover Strait
 SEA_0017,X_MYTPP,chokepoint5,Malacca Strait
 SEA_0150,X_SGSIN,chokepoint5,Malacca Strait
 SEA_0150,X_MYPGU,chokepoint5,Malacca Strait

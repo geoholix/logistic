@@ -1,0 +1,25 @@
+from_type,from_key,to_type,to_key
+KEK,KEK:Arun_Lhokseumawe,Province,ACEH
+KEK,KEK:Sei_Mangkei,Province,SUMATERA UTARA
+KEK,KEK:Galang_Batang,Province,KEPULAUAN RIAU
+KEK,KEK:Batam_Aero_Technic,Province,KEPULAUAN RIAU
+KEK,KEK:Nongsa,Province,KEPULAUAN RIAU
+KEK,KEK:Tanjung_Sauh,Province,KEPULAUAN RIAU
+KEK,KEK:Pariwisata_Kesehatan_Internasional_Batam,Province,KEPULAUAN RIAU
+KEK,KEK:Tanjung_Kelayang,Province,KEPULAUAN BANGKA BELITUNG
+KEK,KEK:Tanjung_Lesung,Province,BANTEN
+KEK,KEK:Edukasi_Teknologi_dan_Kesehatan_Internasional_Banten,Province,BANTEN
+KEK,KEK:Lido,Province,JAWA BARAT
+KEK,KEK:Kendal,Province,JAWA TENGAH
+KEK,KEK:Industropolis_Batang,Province,JAWA TENGAH
+KEK,KEK:Gresik_JIIPE,Province,JAWA TIMUR
+KEK,KEK:Singhasari,Province,JAWA TIMUR
+KEK,KEK:Sanur,Province,BALI
+KEK,KEK:Kura_Kura_Bali,Province,BALI
+KEK,KEK:Mandalika,Province,NUSA TENGGARA BARAT
+KEK,KEK:Setangga,Province,KALIMANTAN SELATAN
+KEK,KEK:Maloy_Batuta_Trans_Kalimantan,Province,KALIMANTAN TIMUR
+KEK,KEK:Palu,Province,SULAWESI TENGAH
+KEK,KEK:Bitung,Province,SULAWESI UTARA
+KEK,KEK:Likupang,Province,SULAWESI UTARA
+KEK,KEK:Sorong,Province,PAPUA BARAT DAYA

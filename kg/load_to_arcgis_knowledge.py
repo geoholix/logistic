@@ -91,6 +91,7 @@ def main():
                     help="Add only entities whose kg_key is not yet in the graph, and only relationships that "
                          "touch one of them. Never deletes or changes existing records.")
     ap.add_argument("--dry-run", action="store_true", help="With --only-new: report what would be added, add nothing")
+    ap.add_argument("--src", default="out", help="Folder under kg/ with entities/ and relationships/ (e.g. out_enrich/kg)")
     a = ap.parse_args()
 
     gis = GIS("pro") if a.use_pro else (GIS(a.portal, client_id=a.client_id) if a.client_id else GIS(a.portal))
@@ -110,8 +111,9 @@ def main():
             print("Created knowledge graph service:", url)
     kg = KnowledgeGraph(url, gis=gis)
 
-    ent_files = sorted((OUT / "entities").glob("*.csv"))
-    rel_files = sorted((OUT / "relationships").glob("*.csv"))
+    src = Path(__file__).resolve().parent / a.src
+    ent_files = sorted((src / "entities").glob("*.csv"))
+    rel_files = sorted((src / "relationships").glob("*.csv"))
     ents = {f.stem: pd.read_csv(f, low_memory=False) for f in ent_files}
     rels = {f.stem: pd.read_csv(f, low_memory=False) for f in rel_files}
 
@@ -133,8 +135,12 @@ def main():
             ents[t] = df[~df["kg_key"].astype(str).isin(have)]
             new_keys |= {(t, k) for k in ents[t]["kg_key"].astype(str)}
             print(f"  {t}: {len(df)} in kg/out, {len(have)} already in graph, {len(ents[t])} to add")
+        _, rtypes0 = type_names(kg)
         for t, df in list(rels.items()):
             if not len(df):
+                continue
+            if t not in rtypes0:
+                print(f"  {t}: new relationship type, {len(df)} to add")
                 continue
             touch = [(ft, str(fk)) in new_keys or (tt, str(tk)) in new_keys
                      for ft, fk, tt, tk in zip(df.from_type, df.from_key, df.to_type, df.to_key)]

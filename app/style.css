@@ -732,3 +732,5 @@ body {
 .jb-stop .jb-line { white-space: normal; }
 .jb-stop { min-width: 140px; max-width: 190px; }
 .jb-move { min-width: 118px; padding: 8px 6px; }
+.straits-row calcite-combobox { flex: 1 1 auto; min-width: 0; }
+.leg .via { color: var(--muted); }

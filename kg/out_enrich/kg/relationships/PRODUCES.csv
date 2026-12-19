@@ -1,0 +1,180 @@
+from_type,from_key,to_type,to_key,tonnes,year,source
+Province,ACEH,Commodity,Crude palm oil,1092710,2024,BPS
+Province,ACEH,Commodity,Rubber,51170,2024,BPS
+Province,ACEH,Commodity,Coffee,74130,2024,BPS
+Province,ACEH,Commodity,Cocoa,34170,2024,BPS
+Province,ACEH,Commodity,Coconut (copra),64100,2024,BPS
+Province,ACEH,Commodity,Rice,930489,2025,BPS
+Province,SUMATERA UTARA,Commodity,Crude palm oil,5120020,2024,BPS
+Province,SUMATERA UTARA,Commodity,Rubber,251520,2024,BPS
+Province,SUMATERA UTARA,Commodity,Coffee,91690,2024,BPS
+Province,SUMATERA UTARA,Commodity,Cocoa,38470,2024,BPS
+Province,SUMATERA UTARA,Commodity,Sugar cane (sugar),14520,2024,BPS
+Province,SUMATERA UTARA,Commodity,Coconut (copra),103640,2024,BPS
+Province,SUMATERA UTARA,Commodity,Rice,1578968,2025,BPS
+Province,SUMATERA BARAT,Commodity,Crude palm oil,1410640,2024,BPS
+Province,SUMATERA BARAT,Commodity,Rubber,99670,2024,BPS
+Province,SUMATERA BARAT,Commodity,Coffee,15320,2024,BPS
+Province,SUMATERA BARAT,Commodity,Cocoa,34580,2024,BPS
+Province,SUMATERA BARAT,Commodity,Coconut (copra),79060,2024,BPS
+Province,SUMATERA BARAT,Commodity,Rice,800613,2025,BPS
+Province,RIAU,Commodity,Crude palm oil,9136100,2024,BPS
+Province,RIAU,Commodity,Rubber,180740,2024,BPS
+Province,RIAU,Commodity,Coffee,1830,2024,BPS
+Province,RIAU,Commodity,Coconut (copra),399950,2024,BPS
+Province,RIAU,Commodity,Rice,133187,2025,BPS
+Province,JAMBI,Commodity,Crude palm oil,2113970,2024,BPS
+Province,JAMBI,Commodity,Rubber,222560,2024,BPS
+Province,JAMBI,Commodity,Coffee,23230,2024,BPS
+Province,JAMBI,Commodity,Coconut (copra),115350,2024,BPS
+Province,JAMBI,Commodity,Rice,212757,2025,BPS
+Province,SUMATERA SELATAN,Commodity,Crude palm oil,3967390,2024,BPS
+Province,SUMATERA SELATAN,Commodity,Rubber,619550,2024,BPS
+Province,SUMATERA SELATAN,Commodity,Coffee,219590,2024,BPS
+Province,SUMATERA SELATAN,Commodity,Cocoa,4400,2024,BPS
+Province,SUMATERA SELATAN,Commodity,Sugar cane (sugar),124370,2024,BPS
+Province,SUMATERA SELATAN,Commodity,Coconut (copra),61650,2024,BPS
+Province,SUMATERA SELATAN,Commodity,Rice,2082836,2025,BPS
+Province,BENGKULU,Commodity,Crude palm oil,1298170,2024,BPS
+Province,BENGKULU,Commodity,Rubber,64600,2024,BPS
+Province,BENGKULU,Commodity,Coffee,55630,2024,BPS
+Province,BENGKULU,Commodity,Cocoa,2360,2024,BPS
+Province,BENGKULU,Commodity,Coconut (copra),7250,2024,BPS
+Province,BENGKULU,Commodity,Rice,153533,2025,BPS
+Province,LAMPUNG,Commodity,Crude palm oil,375240,2024,BPS
+Province,LAMPUNG,Commodity,Rubber,84830,2024,BPS
+Province,LAMPUNG,Commodity,Coffee,120380,2024,BPS
+Province,LAMPUNG,Commodity,Cocoa,48110,2024,BPS
+Province,LAMPUNG,Commodity,Sugar cane (sugar),644480,2024,BPS
+Province,LAMPUNG,Commodity,Coconut (copra),83760,2024,BPS
+Province,LAMPUNG,Commodity,Rice,1869782,2025,BPS
+Province,KEPULAUAN BANGKA BELITUNG,Commodity,Crude palm oil,860240,2024,BPS
+Province,KEPULAUAN BANGKA BELITUNG,Commodity,Rubber,26040,2024,BPS
+Province,KEPULAUAN BANGKA BELITUNG,Commodity,Coconut (copra),4550,2024,BPS
+Province,KEPULAUAN BANGKA BELITUNG,Commodity,Rice,38115,2025,BPS
+Province,KEPULAUAN RIAU,Commodity,Crude palm oil,24190,2024,BPS
+Province,KEPULAUAN RIAU,Commodity,Rubber,8410,2024,BPS
+Province,KEPULAUAN RIAU,Commodity,Coconut (copra),12160,2024,BPS
+Province,JAWA BARAT,Commodity,Crude palm oil,46750,2024,BPS
+Province,JAWA BARAT,Commodity,Rubber,21170,2024,BPS
+Province,JAWA BARAT,Commodity,Coffee,26480,2024,BPS
+Province,JAWA BARAT,Commodity,Sugar cane (sugar),55170,2024,BPS
+Province,JAWA BARAT,Commodity,Coconut (copra),88140,2024,BPS
+Province,JAWA BARAT,Commodity,Rice,5905710,2025,BPS
+Province,JAWA TENGAH,Commodity,Rubber,20730,2024,BPS
+Province,JAWA TENGAH,Commodity,Coffee,26790,2024,BPS
+Province,JAWA TENGAH,Commodity,Cocoa,1310,2024,BPS
+Province,JAWA TENGAH,Commodity,Sugar cane (sugar),250070,2024,BPS
+Province,JAWA TENGAH,Commodity,Coconut (copra),139010,2024,BPS
+Province,JAWA TENGAH,Commodity,Rice,5350386,2025,BPS
+Province,DAERAH ISTIMEWA YOGYAKARTA,Commodity,Coffee,1880,2024,BPS
+Province,DAERAH ISTIMEWA YOGYAKARTA,Commodity,Cocoa,2030,2024,BPS
+Province,DAERAH ISTIMEWA YOGYAKARTA,Commodity,Sugar cane (sugar),3220,2024,BPS
+Province,DAERAH ISTIMEWA YOGYAKARTA,Commodity,Coconut (copra),50080,2024,BPS
+Province,DAERAH ISTIMEWA YOGYAKARTA,Commodity,Rice,311000,2025,BPS
+Province,JAWA TIMUR,Commodity,Rubber,16270,2024,BPS
+Province,JAWA TIMUR,Commodity,Coffee,53250,2024,BPS
+Province,JAWA TIMUR,Commodity,Cocoa,10560,2024,BPS
+Province,JAWA TIMUR,Commodity,Sugar cane (sugar),1252840,2024,BPS
+Province,JAWA TIMUR,Commodity,Coconut (copra),194140,2024,BPS
+Province,JAWA TIMUR,Commodity,Rice,6027320,2025,BPS
+Province,BANTEN,Commodity,Crude palm oil,32840,2024,BPS
+Province,BANTEN,Commodity,Rubber,5770,2024,BPS
+Province,BANTEN,Commodity,Coffee,2020,2024,BPS
+Province,BANTEN,Commodity,Cocoa,2120,2024,BPS
+Province,BANTEN,Commodity,Coconut (copra),45830,2024,BPS
+Province,BANTEN,Commodity,Rice,1010357,2025,BPS
+Province,BALI,Commodity,Coffee,14710,2024,BPS
+Province,BALI,Commodity,Cocoa,4870,2024,BPS
+Province,BALI,Commodity,Coconut (copra),68390,2024,BPS
+Province,BALI,Commodity,Rice,331531,2025,BPS
+Province,NUSA TENGGARA BARAT,Commodity,Coffee,6420,2024,BPS
+Province,NUSA TENGGARA BARAT,Commodity,Cocoa,2590,2024,BPS
+Province,NUSA TENGGARA BARAT,Commodity,Sugar cane (sugar),18220,2024,BPS
+Province,NUSA TENGGARA BARAT,Commodity,Coconut (copra),49810,2024,BPS
+Province,NUSA TENGGARA BARAT,Commodity,Rice,973144,2025,BPS
+Province,NUSA TENGGARA TIMUR,Commodity,Coffee,24380,2024,BPS
+Province,NUSA TENGGARA TIMUR,Commodity,Cocoa,21080,2024,BPS
+Province,NUSA TENGGARA TIMUR,Commodity,Sugar cane (sugar),10770,2024,BPS
+Province,NUSA TENGGARA TIMUR,Commodity,Coconut (copra),62150,2024,BPS
+Province,NUSA TENGGARA TIMUR,Commodity,Rice,567178,2025,BPS
+Province,KALIMANTAN BARAT,Commodity,Crude palm oil,4958540,2024,BPS
+Province,KALIMANTAN BARAT,Commodity,Rubber,158410,2024,BPS
+Province,KALIMANTAN BARAT,Commodity,Coffee,2980,2024,BPS
+Province,KALIMANTAN BARAT,Commodity,Coconut (copra),76800,2024,BPS
+Province,KALIMANTAN BARAT,Commodity,Rice,448325,2025,BPS
+Province,KALIMANTAN TENGAH,Commodity,Crude palm oil,7458140,2024,BPS
+Province,KALIMANTAN TENGAH,Commodity,Rubber,108290,2024,BPS
+Province,KALIMANTAN TENGAH,Commodity,Cocoa,1600,2024,BPS
+Province,KALIMANTAN TENGAH,Commodity,Coconut (copra),16600,2024,BPS
+Province,KALIMANTAN TENGAH,Commodity,Rice,198061,2025,BPS
+Province,KALIMANTAN SELATAN,Commodity,Crude palm oil,1255080,2024,BPS
+Province,KALIMANTAN SELATAN,Commodity,Rubber,127960,2024,BPS
+Province,KALIMANTAN SELATAN,Commodity,Coconut (copra),24010,2024,BPS
+Province,KALIMANTAN SELATAN,Commodity,Rice,697788,2025,BPS
+Province,KALIMANTAN TIMUR,Commodity,Crude palm oil,3905190,2024,BPS
+Province,KALIMANTAN TIMUR,Commodity,Rubber,53490,2024,BPS
+Province,KALIMANTAN TIMUR,Commodity,Cocoa,1030,2024,BPS
+Province,KALIMANTAN TIMUR,Commodity,Coconut (copra),9820,2024,BPS
+Province,KALIMANTAN TIMUR,Commodity,Rice,157555,2025,BPS
+Province,KALIMANTAN UTARA,Commodity,Crude palm oil,611140,2024,BPS
+Province,KALIMANTAN UTARA,Commodity,Rice,22550,2025,BPS
+Province,SULAWESI UTARA,Commodity,Coffee,3720,2024,BPS
+Province,SULAWESI UTARA,Commodity,Cocoa,5620,2024,BPS
+Province,SULAWESI UTARA,Commodity,Coconut (copra),270300,2024,BPS
+Province,SULAWESI UTARA,Commodity,Rice,148975,2025,BPS
+Province,SULAWESI TENGAH,Commodity,Crude palm oil,384200,2024,BPS
+Province,SULAWESI TENGAH,Commodity,Rubber,1370,2024,BPS
+Province,SULAWESI TENGAH,Commodity,Coffee,3130,2024,BPS
+Province,SULAWESI TENGAH,Commodity,Cocoa,125200,2024,BPS
+Province,SULAWESI TENGAH,Commodity,Coconut (copra),199640,2024,BPS
+Province,SULAWESI TENGAH,Commodity,Rice,543107,2025,BPS
+Province,SULAWESI SELATAN,Commodity,Crude palm oil,133500,2024,BPS
+Province,SULAWESI SELATAN,Commodity,Rubber,3770,2024,BPS
+Province,SULAWESI SELATAN,Commodity,Coffee,31790,2024,BPS
+Province,SULAWESI SELATAN,Commodity,Cocoa,80520,2024,BPS
+Province,SULAWESI SELATAN,Commodity,Sugar cane (sugar),22560,2024,BPS
+Province,SULAWESI SELATAN,Commodity,Coconut (copra),67570,2024,BPS
+Province,SULAWESI SELATAN,Commodity,Rice,3136929,2025,BPS
+Province,SULAWESI TENGGARA,Commodity,Crude palm oil,75470,2024,BPS
+Province,SULAWESI TENGGARA,Commodity,Coffee,2610,2024,BPS
+Province,SULAWESI TENGGARA,Commodity,Cocoa,98020,2024,BPS
+Province,SULAWESI TENGGARA,Commodity,Sugar cane (sugar),15410,2024,BPS
+Province,SULAWESI TENGGARA,Commodity,Coconut (copra),42870,2024,BPS
+Province,SULAWESI TENGGARA,Commodity,Rice,390981,2025,BPS
+Province,GORONTALO,Commodity,Crude palm oil,22830,2024,BPS
+Province,GORONTALO,Commodity,Cocoa,1540,2024,BPS
+Province,GORONTALO,Commodity,Sugar cane (sugar),53890,2024,BPS
+Province,GORONTALO,Commodity,Coconut (copra),66700,2024,BPS
+Province,GORONTALO,Commodity,Rice,156995,2025,BPS
+Province,SULAWESI BARAT,Commodity,Crude palm oil,366680,2024,BPS
+Province,SULAWESI BARAT,Commodity,Coffee,4750,2024,BPS
+Province,SULAWESI BARAT,Commodity,Cocoa,67140,2024,BPS
+Province,SULAWESI BARAT,Commodity,Coconut (copra),36720,2024,BPS
+Province,SULAWESI BARAT,Commodity,Rice,221738,2025,BPS
+Province,MALUKU,Commodity,Crude palm oil,22330,2024,BPS
+Province,MALUKU,Commodity,Cocoa,8590,2024,BPS
+Province,MALUKU,Commodity,Coconut (copra),107730,2024,BPS
+Province,MALUKU,Commodity,Rice,58139,2025,BPS
+Province,MALUKU UTARA,Commodity,Crude palm oil,20140,2024,BPS
+Province,MALUKU UTARA,Commodity,Cocoa,7380,2024,BPS
+Province,MALUKU UTARA,Commodity,Coconut (copra),212090,2024,BPS
+Province,MALUKU UTARA,Commodity,Rice,12670,2025,BPS
+Province,PAPUA BARAT,Commodity,Crude palm oil,40380,2024,BPS
+Province,PAPUA BARAT,Commodity,Coconut (copra),2020,2024,BPS
+Province,PAPUA BARAT,Commodity,Rice,8031,2025,BPS
+Province,PAPUA BARAT DAYA,Commodity,Crude palm oil,43440,2024,BPS
+Province,PAPUA BARAT DAYA,Commodity,Coconut (copra),14350,2024,BPS
+Province,PAPUA,Commodity,Crude palm oil,130550,2024,BPS
+Province,PAPUA,Commodity,Cocoa,8000,2024,BPS
+Province,PAPUA,Commodity,Coconut (copra),9770,2024,BPS
+Province,PAPUA,Commodity,Rice,1061,2025,BPS
+Province,PAPUA SELATAN,Commodity,Crude palm oil,482370,2024,BPS
+Province,PAPUA SELATAN,Commodity,Rubber,4820,2024,BPS
+Province,PAPUA SELATAN,Commodity,Coconut (copra),4350,2024,BPS
+Province,PAPUA SELATAN,Commodity,Rice,207007,2025,BPS
+Province,PAPUA TENGAH,Commodity,Crude palm oil,47980,2024,BPS
+Province,PAPUA TENGAH,Commodity,Coffee,1180,2024,BPS
+Province,PAPUA TENGAH,Commodity,Coconut (copra),1200,2024,BPS
+Province,PAPUA TENGAH,Commodity,Rice,2173,2025,BPS
+Province,PAPUA PEGUNUNGAN,Commodity,Coffee,3270,2024,BPS

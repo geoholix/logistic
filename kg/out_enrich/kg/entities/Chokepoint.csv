@@ -1,0 +1,29 @@
+kg_key,name,lat,lon,vessels_per_year,container_vessels,tanker_vessels,transits_month_2023,transits_nov_2026,change_vs_2023_pct,status,source
+chokepoint1,Suez Canal,30.59334599,32.43688221,19787,5513,6418,2241,1349,-40,disrupted,IMF PortWatch
+chokepoint2,Panama Canal,9.120512367,-79.76723825,11020,2712,4507,,,,,IMF PortWatch
+chokepoint3,Bosporus Strait,41.16928167,29.09150126,35125,3015,8555,,,,,IMF PortWatch
+chokepoint4,Bab el-Mandeb Strait,12.78859715,43.34954476,19306,5062,6424,2251,793,-65,disrupted,IMF PortWatch
+chokepoint5,Malacca Strait,1.516954817,102.6651061,71451,18154,27469,6696,6721,0,normal,IMF PortWatch
+chokepoint6,Strait of Hormuz,26.29685349,56.85984844,32496,5274,19540,2808,82,-97,disrupted,IMF PortWatch
+chokepoint7,Cape of Good Hope,-34.92728556,20.88273666,21531,3493,4706,1494,2223,49,normal,IMF PortWatch
+chokepoint8,Gibraltar Strait,35.94227416,-5.754895722,47801,11698,15666,,,,,IMF PortWatch
+chokepoint9,Dover Strait,51.03022414,1.505839717,60580,12535,21126,,,,,IMF PortWatch
+chokepoint10,Oresund Strait,55.50784043,12.85079477,17833,2135,4318,,,,,IMF PortWatch
+chokepoint11,Taiwan Strait,24.72350972,119.8313644,88436,31190,20406,7296,6769,-7,normal,IMF PortWatch
+chokepoint12,Korea Strait,34.13076811,129.209206,82119,20682,22732,,,,,IMF PortWatch
+chokepoint13,Tsugaru Strait,41.32803599,140.3532743,16440,3867,4443,,,,,IMF PortWatch
+chokepoint14,Luzon Strait,20.488890710794,121.352295045579,25748,2438,8950,2285,2976,30,normal,IMF PortWatch
+chokepoint15,Lombok Strait,-8.41914514129252,115.801433044024,12918,70,2616,1140,1171,3,normal,IMF PortWatch
+chokepoint16,Ombai Strait,-8.39854120024364,125.090981399512,4084,476,1355,321,260,-19,reduced,IMF PortWatch
+chokepoint17,Bohai Strait,38.373044249766,120.900049176636,64100,7801,13290,,,,,IMF PortWatch
+chokepoint18,Torres Strait,-9.86253413199954,142.247528743501,3308,540,739,289,269,-7,normal,IMF PortWatch
+chokepoint19,Sunda Strait,-5.96684057041462,105.775219888066,10393,1141,4069,924,945,2,normal,IMF PortWatch
+chokepoint20,Makassar Strait,0.352280586988657,119.257065444388,19117,722,1909,1777,1631,-8,normal,IMF PortWatch
+chokepoint21,Magellan Strait,-52.6403396677892,-69.5948324606974,1426,110,359,,,,,IMF PortWatch
+chokepoint22,Yucatan Channel,21.8152541926988,-85.6472792223515,16416,3346,8402,,,,,IMF PortWatch
+chokepoint23,Windward Passage,19.9861871932071,-73.6975398964955,5600,2696,766,,,,,IMF PortWatch
+chokepoint24,Mona Passage,18.4487355684237,-67.7113544869163,3714,1230,899,,,,,IMF PortWatch
+chokepoint25,Balabac Strait,7.413614993177675,117.11462168266297,3794,337,1286,330,338,2,normal,IMF PortWatch
+chokepoint26,Bering Strait,65.96648859155934,-165.54982861145731,294,23,128,,,,,IMF PortWatch
+chokepoint27,Mindoro Strait,12.468315371959248,120.40342787801248,16493,584,1334,1528,1557,2,normal,IMF PortWatch
+chokepoint28,Kerch Strait,45.26676309041701,36.54390169965004,10390,64,2559,,,,,IMF PortWatch

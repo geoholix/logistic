@@ -105,6 +105,14 @@
                   <calcite-autocomplete id="avoid" placeholder="Optional: avoid a closed port / crossing" scale="s" icon="block" label="Avoid"></calcite-autocomplete>
                   <calcite-action id="avoid-clear" icon="x" text="Clear avoided facility" scale="s"></calcite-action>
                 </div>
+                <!-- Closed straits (IMF PortWatch chokepoints): sea legs through them are avoided -->
+                <div class="od-row straits-row">
+                  <calcite-icon icon="x-circle" scale="s" class="od-x"></calcite-icon>
+                  <calcite-combobox id="closed-straits" selection-mode="multiple" selection-display="fit" scale="s" label="Closed straits"
+                    placeholder="Optional: closed straits (e.g. Malacca, Sunda)" clear-disabled></calcite-combobox>
+                  <calcite-action id="straits-status" icon="data-check" text="Close the straits PortWatch shows as disrupted now" scale="s"></calcite-action>
+                  <calcite-action id="straits-clear" icon="x" text="Clear closed straits" scale="s"></calcite-action>
+                </div>
                 <calcite-label layout="inline-space-between" scale="s">Cargo (tons)
                   <calcite-input-number id="tons" value="20" min="1" max="100000" scale="s" style="width:110px"></calcite-input-number>
                 </calcite-label>

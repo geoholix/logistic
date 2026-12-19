@@ -1,230 +1,231 @@
 layer,kg_key,type,name,degree,betweenness,rank_in_layer,articulation_point,terminals_cut_off
-SEA,SEA:BTM,SeaPort,Batu Ampar/Batam,88,0.2114,1,True,1
-SEA,SEA:MAK,SeaPort,Makasar/Makasar New Port,104,0.18028,2,False,0
-SEA,SEA:X_SGSIN,SeaPort,Singapore (Pasir Panjang) – Singapore,16,0.13321,3,True,1
-SEA,SEA:BIT,SeaPort,Bitung,80,0.1298,4,False,0
-SEA,SEA:BPN,SeaPort,Balikpapan,54,0.11361,5,False,0
-SEA,SEA:AMQ,SeaPort,Ambon,57,0.08909,6,False,0
-SEA,SEA:SUB,SeaPort,Tanjung Perak,84,0.07508,7,False,0
-SEA,SEA:JKT,SeaPort,Tg. Priok,81,0.0703,8,False,0
-SEA,SEA:KTJ,SeaPort,Kuala Tanjung,82,0.06564,9,False,0
-SEA,SEA:TTE,SeaPort,Ternate/A.Yani,59,0.06409,10,False,0
-SEA,SEA:SOQ,SeaPort,Sorong,56,0.05992,11,False,0
-SEA,SEA:TBR,SeaPort,Teluk Bayur,38,0.05865,12,False,0
-SEA,SEA:BOA,SeaPort,Benoa,50,0.05714,13,False,0
-SEA,SEA:PNK,SeaPort,Dwikora Pontianak,46,0.05306,14,False,0
-SEA,SEA:PTL,SeaPort,Pantoloan,47,0.04798,15,False,0
-SEA,SEA:TRK,SeaPort,Tarakan,39,0.04345,16,False,0
-SEA,SEA:PMB,SeaPort,Patimban,40,0.03006,17,False,0
-SEA,SEA:BTN,SeaPort,Banten,36,0.02937,18,False,0
-SEA,SEA:KOE,SeaPort,Tenau/Kupang,51,0.02571,19,False,0
-SEA,SEA:TJB,SeaPort,TANJUNG BALAI KARIMUN,5,0.02468,20,True,1
-SEA,SEA:SRG,SeaPort,Tanjung Emas,79,0.02246,21,False,0
-SEA,SEA_X_SGSIN,ForeignSea,Singapore (SGSIN),57,0.02164,22,False,0
-SEA,SEA:DUM,SeaPort,Dumai,50,0.02052,23,False,0
-SEA,SEA:X_MYBKI,SeaPort,Kota Kinabalu (Sapangar Bay) – Malaysia,3,0.02008,24,False,0
-SEA,SEA:BKS,SeaPort,Pulau Baai,34,0.01893,25,False,0
-SEA,SEA:X_MYKCH,SeaPort,Kuching (Senari) – Malaysia,4,0.00984,26,False,0
-SEA,SEA:X_MYPKG,SeaPort,Port Klang (Westport) – Malaysia,8,0.00921,27,False,0
-SEA,SEA:X_MYBTU,SeaPort,Bintulu – Malaysia,2,0.00706,28,False,0
-SEA,SEA:SBG,SeaPort,Sabang,38,0.00687,29,False,0
-SEA,SEA:BLW,SeaPort,Belawan,77,0.00671,30,False,0
-SEA,SEA:PNJ,SeaPort,Panjang,36,0.00262,31,False,0
+SEA,SEA:BTM,SeaPort,Batu Ampar/Batam,89,0.20988,1,True,1
+SEA,SEA:MAK,SeaPort,Makasar/Makasar New Port,105,0.17947,2,False,0
+SEA,SEA:X_SGSIN,SeaPort,Singapore (Pasir Panjang) – Singapore,16,0.13207,3,True,1
+SEA,SEA:BIT,SeaPort,Bitung,81,0.12905,4,False,0
+SEA,SEA:BPN,SeaPort,Balikpapan,54,0.11304,5,False,0
+SEA,SEA:AMQ,SeaPort,Ambon,57,0.08873,6,False,0
+SEA,SEA:SUB,SeaPort,Tanjung Perak,85,0.0752,7,False,0
+SEA,SEA:JKT,SeaPort,Tg. Priok,82,0.07381,8,False,0
+SEA,SEA:KTJ,SeaPort,Kuala Tanjung,83,0.06569,9,False,0
+SEA,SEA:TTE,SeaPort,Ternate/A.Yani,59,0.06372,10,False,0
+SEA,SEA:SOQ,SeaPort,Sorong,56,0.05971,11,False,0
+SEA,SEA:TBR,SeaPort,Teluk Bayur,38,0.05825,12,False,0
+SEA,SEA:BOA,SeaPort,Benoa,50,0.05695,13,False,0
+SEA,SEA:PNK,SeaPort,Dwikora Pontianak,46,0.05278,14,False,0
+SEA,SEA:PTL,SeaPort,Pantoloan,47,0.04775,15,False,0
+SEA,SEA:TRK,SeaPort,Tarakan,39,0.04319,16,False,0
+SEA,SEA:PMB,SeaPort,Patimban,40,0.02999,17,False,0
+SEA,SEA:BTN,SeaPort,Banten,36,0.02918,18,False,0
+SEA,SEA:KOE,SeaPort,Tenau/Kupang,51,0.02553,19,False,0
+SEA,SEA:TJB,SeaPort,TANJUNG BALAI KARIMUN,5,0.0245,20,True,1
+SEA,SEA:SRG,SeaPort,Tanjung Emas,80,0.02234,21,False,0
+SEA,SEA_X_SGSIN,ForeignSea,Singapore (SGSIN),58,0.02145,22,False,0
+SEA,SEA:DUM,SeaPort,Dumai,50,0.02049,23,False,0
+SEA,SEA:X_MYBKI,SeaPort,Kota Kinabalu (Sapangar Bay) – Malaysia,3,0.0199,24,False,0
+SEA,SEA:BKS,SeaPort,Pulau Baai,34,0.01888,25,False,0
+SEA,SEA:X_MYKCH,SeaPort,Kuching (Senari) – Malaysia,4,0.00983,26,False,0
+SEA,SEA:X_MYPKG,SeaPort,Port Klang (Westport) – Malaysia,8,0.00912,27,False,0
+SEA,SEA:BLW,SeaPort,Belawan,78,0.00708,28,False,0
+SEA,SEA:X_MYBTU,SeaPort,Bintulu – Malaysia,2,0.00704,29,False,0
+SEA,SEA:SBG,SeaPort,Sabang,38,0.00688,30,False,0
+SEA,SEA:PNJ,SeaPort,Panjang,36,0.0026,31,False,0
 SEA,SEA:TEK,SeaPort,Parlimbungan Ketek,3,0.00079,32,False,0
 SEA,SEA:DJJ,SeaPort,Jayapura,36,0.00075,33,False,0
-SEA,SEA:MCO,SeaPort,Tanjung Moco,3,0.00048,34,False,0
-SEA,SEA:LSW,SeaPort,Lhokseumawe,4,0.00036,35,False,0
+SEA,SEA:MCO,SeaPort,Tanjung Moco,3,0.00047,34,False,0
+SEA,SEA:LSW,SeaPort,Lhokseumawe,4,0.00035,35,False,0
 SEA,SEA:MKQ,SeaPort,Merauke,29,0.00024,36,False,0
-SEA,SEA_X_MYTPP,ForeignSea,Tanjung Pelepas (MYTPP),57,0.00024,37,False,0
-SEA,SEA_X_SAJED,ForeignSea,Jeddah (SAJED),47,8e-05,38,False,0
-SEA,SEA:LKA,SeaPort,Larantuka,3,0.0,39,False,0
-SEA,SEA:IPI,SeaPort,Ippi,3,0.0,40,False,0
-SEA,SEA:SLR,SeaPort,Selayar/Benteng/Rauf Rahman,3,0.0,41,False,0
-SEA,SEA:LPI,SeaPort,Lampia,3,0.0,42,False,0
-SEA,SEA:LWE,SeaPort,Lewoleba,3,0.0,43,False,0
-SEA,SEA:AAU,SeaPort,Atapupu,3,0.0,44,False,0
-SEA,SEA:GNG,SeaPort,Garongkong,3,0.0,45,False,0
-SEA,SEA:RAQ,SeaPort,Raha,3,0.0,46,False,0
-SEA,SEA:MJU,SeaPort,Mamuju,3,0.0,47,False,0
-SEA,SEA:WCI,SeaPort,Wanci,3,0.0,48,False,0
-SEA,SEA:KDI,SeaPort,Kendari/Bungkutoko,3,0.0,49,False,0
-SEA,SEA:BBM,SeaPort,Belang-belang,3,0.0,50,False,0
-SEA,SEA:BBE,SeaPort,Bulukumba/Lappe'e,3,0.0,51,False,0
-SEA,SEA:PAP,SeaPort,Pare-pare/Nusantara,3,0.0,52,False,0
-SEA,SEA:ENE,SeaPort,Ende,3,0.0,53,False,0
-SEA,SEA:BEN,SeaPort,Benete,3,0.0,54,False,0
-SEA,SEA:LBR,SeaPort,Lembar,3,0.0,55,False,0
-SEA,SEA:REO,SeaPort,Reo,3,0.0,56,False,0
-SEA,SEA:MOF,SeaPort,Maumere/Lorens Say,3,0.0,57,False,0
-SEA,SEA:WGP,SeaPort,Waingapu,3,0.0,58,False,0
-SEA,SEA:SEI,SeaPort,Sebuku,3,0.0,59,False,0
-SEA,SEA:WII,SeaPort,Wini,3,0.0,60,False,0
-SEA,SEA:KNP,SeaPort,KINTAP,3,0.0,61,False,0
-SEA,SEA:KIL,SeaPort,Kilo,3,0.0,62,False,0
-SEA,SEA:KUJ,SeaPort,Kuala Semboja/Sebulu,3,0.0,63,False,0
-SEA,SEA:KBU,SeaPort,Kota Baru,3,0.0,64,False,0
-SEA,SEA:PPO,SeaPort,Palopo/Tg. Ringgit,3,0.0,65,False,0
-SEA,SEA:THR,SeaPort,TANA PASER,3,0.0,66,False,0
-SEA,SEA:BAU,SeaPort,Bau-Bau/Murhum,3,0.0,67,False,0
-SEA,SEA:LKO,SeaPort,Labuan Amuk/Tanahampo,3,0.0,68,False,0
-SEA,SEA:SLA,SeaPort,Sinjai/Larea-rea,3,0.0,69,False,0
-SEA,SEA:KOL,SeaPort,Kolaka,3,0.0,70,False,0
-SEA,SEA:BAE,SeaPort,Bajoe,3,0.0,71,False,0
-SEA,SEA:NOO,SeaPort,Ndao,3,0.0,72,False,0
-SEA,SEA:LLO,SeaPort,Labuhan Lombok,3,0.0,73,False,0
-SEA,SEA:SEA,SeaPort,Seba,3,0.0,74,False,0
-SEA,SEA:PBB,SeaPort,Badas,3,0.0,75,False,0
-SEA,SEA:LBO,SeaPort,Labuan Bajo,3,0.0,76,False,0
-SEA,SEA_X_AEJEA,ForeignSea,Jebel Ali (AEJEA),47,0.0,77,False,0
-SEA,SEA_X_AUBNE,ForeignSea,Brisbane (AUBNE),47,0.0,78,False,0
-SEA,SEA_X_AUDRW,ForeignSea,Darwin (AUDRW),47,0.0,79,False,0
-SEA,SEA_X_AUFRE,ForeignSea,Fremantle (AUFRE),47,0.0,80,False,0
-SEA,SEA_X_AUMEL,ForeignSea,Melbourne (AUMEL),47,0.0,81,False,0
-SEA,SEA_X_AUSYD,ForeignSea,Sydney (AUSYD),47,0.0,82,False,0
-SEA,SEA_X_BDCGP,ForeignSea,Chittagong (BDCGP),47,0.0,83,False,0
-SEA,SEA_X_BNMUA,ForeignSea,Muara (BNMUA),47,0.0,84,False,0
-SEA,SEA_X_CNNGB,ForeignSea,Ningbo (CNNGB),47,0.0,85,False,0
-SEA,SEA_X_CNNSA,ForeignSea,Nansha (CNNSA),47,0.0,86,False,0
-SEA,SEA_X_CNSHA,ForeignSea,Shanghai (CNSHA),47,0.0,87,False,0
-SEA,SEA_X_CNTAO,ForeignSea,Qingdao (CNTAO),47,0.0,88,False,0
-SEA,SEA_X_CNTSN,ForeignSea,Tianjin (CNTSN),47,0.0,89,False,0
-SEA,SEA_X_CNXMN,ForeignSea,Xiamen (CNXMN),47,0.0,90,False,0
-SEA,SEA_X_CNYTN,ForeignSea,Yantian (CNYTN),47,0.0,91,False,0
-SEA,SEA_X_DEHAM,ForeignSea,Hamburg (DEHAM),46,0.0,92,False,0
-SEA,SEA_X_HKHKG,ForeignSea,Hong Kong (HKHKG),47,0.0,93,False,0
-SEA,SEA_X_INMAA,ForeignSea,Chennai (INMAA),47,0.0,94,False,0
-SEA,SEA_X_INNSA,ForeignSea,Jawaharlal Nehru Port (INNSA),47,0.0,95,False,0
-SEA,SEA_X_JPNGO,ForeignSea,Nagoya (JPNGO),47,0.0,96,False,0
-SEA,SEA_X_JPUKB,ForeignSea,Kobe (JPUKB),47,0.0,97,False,0
-SEA,SEA_X_JPYOK,ForeignSea,Yokohama (JPYOK),47,0.0,98,False,0
-SEA,SEA_X_KRPUS,ForeignSea,Pusan (KRPUS),47,0.0,99,False,0
-SEA,SEA_X_LKCMB,ForeignSea,Colombo (LKCMB),47,0.0,100,False,0
-SEA,SEA_X_MYBKI,ForeignSea,Kota Kinabalu (MYBKI),47,0.0,101,False,0
-SEA,SEA_X_MYKCH,ForeignSea,Kuching (MYKCH),47,0.0,102,False,0
-SEA,SEA_X_MYPEN,ForeignSea,Penang (MYPEN),47,0.0,103,False,0
-SEA,SEA_X_MYPKG,ForeignSea,Port Kelang (MYPKG),57,0.0,104,False,0
-SEA,SEA_X_NLRTM,ForeignSea,Rotterdam (NLRTM),46,0.0,105,False,0
+SEA,SEA_X_MYTPP,ForeignSea,Tanjung Pelepas (MYTPP),58,0.00024,37,False,0
+SEA,SEA_X_SAJED,ForeignSea,Jeddah (SAJED),48,8e-05,38,False,0
+SEA,SEA_X_AUMEL,ForeignSea,Melbourne (AUMEL),48,4e-05,39,False,0
+SEA,SEA:LKA,SeaPort,Larantuka,3,0.0,40,False,0
+SEA,SEA:IPI,SeaPort,Ippi,3,0.0,41,False,0
+SEA,SEA:SLR,SeaPort,Selayar/Benteng/Rauf Rahman,3,0.0,42,False,0
+SEA,SEA:LPI,SeaPort,Lampia,3,0.0,43,False,0
+SEA,SEA:LWE,SeaPort,Lewoleba,3,0.0,44,False,0
+SEA,SEA:AAU,SeaPort,Atapupu,3,0.0,45,False,0
+SEA,SEA:GNG,SeaPort,Garongkong,3,0.0,46,False,0
+SEA,SEA:RAQ,SeaPort,Raha,3,0.0,47,False,0
+SEA,SEA:MJU,SeaPort,Mamuju,3,0.0,48,False,0
+SEA,SEA:WCI,SeaPort,Wanci,3,0.0,49,False,0
+SEA,SEA:KDI,SeaPort,Kendari/Bungkutoko,3,0.0,50,False,0
+SEA,SEA:BBM,SeaPort,Belang-belang,3,0.0,51,False,0
+SEA,SEA:BBE,SeaPort,Bulukumba/Lappe'e,3,0.0,52,False,0
+SEA,SEA:PAP,SeaPort,Pare-pare/Nusantara,3,0.0,53,False,0
+SEA,SEA:ENE,SeaPort,Ende,3,0.0,54,False,0
+SEA,SEA:BEN,SeaPort,Benete,3,0.0,55,False,0
+SEA,SEA:LBR,SeaPort,Lembar,3,0.0,56,False,0
+SEA,SEA:REO,SeaPort,Reo,3,0.0,57,False,0
+SEA,SEA:MOF,SeaPort,Maumere/Lorens Say,3,0.0,58,False,0
+SEA,SEA:WGP,SeaPort,Waingapu,3,0.0,59,False,0
+SEA,SEA:SEI,SeaPort,Sebuku,3,0.0,60,False,0
+SEA,SEA:WII,SeaPort,Wini,3,0.0,61,False,0
+SEA,SEA:KNP,SeaPort,KINTAP,3,0.0,62,False,0
+SEA,SEA:KIL,SeaPort,Kilo,3,0.0,63,False,0
+SEA,SEA:KUJ,SeaPort,Kuala Semboja/Sebulu,3,0.0,64,False,0
+SEA,SEA:KBU,SeaPort,Kota Baru,3,0.0,65,False,0
+SEA,SEA:PPO,SeaPort,Palopo/Tg. Ringgit,3,0.0,66,False,0
+SEA,SEA:THR,SeaPort,TANA PASER,3,0.0,67,False,0
+SEA,SEA:BAU,SeaPort,Bau-Bau/Murhum,3,0.0,68,False,0
+SEA,SEA:LKO,SeaPort,Labuan Amuk/Tanahampo,3,0.0,69,False,0
+SEA,SEA:SLA,SeaPort,Sinjai/Larea-rea,3,0.0,70,False,0
+SEA,SEA:KOL,SeaPort,Kolaka,3,0.0,71,False,0
+SEA,SEA:BAE,SeaPort,Bajoe,3,0.0,72,False,0
+SEA,SEA:NOO,SeaPort,Ndao,3,0.0,73,False,0
+SEA,SEA:LLO,SeaPort,Labuhan Lombok,3,0.0,74,False,0
+SEA,SEA:SEA,SeaPort,Seba,3,0.0,75,False,0
+SEA,SEA:PBB,SeaPort,Badas,3,0.0,76,False,0
+SEA,SEA:LBO,SeaPort,Labuan Bajo,3,0.0,77,False,0
+SEA,SEA_X_AEJEA,ForeignSea,Jebel Ali (AEJEA),48,0.0,78,False,0
+SEA,SEA_X_AUBNE,ForeignSea,Brisbane (AUBNE),48,0.0,79,False,0
+SEA,SEA_X_AUDRW,ForeignSea,Darwin (AUDRW),48,0.0,80,False,0
+SEA,SEA_X_AUFRE,ForeignSea,Fremantle (AUFRE),48,0.0,81,False,0
+SEA,SEA_X_AUSYD,ForeignSea,Sydney (AUSYD),48,0.0,82,False,0
+SEA,SEA_X_BDCGP,ForeignSea,Chittagong (BDCGP),48,0.0,83,False,0
+SEA,SEA_X_BNMUA,ForeignSea,Muara (BNMUA),48,0.0,84,False,0
+SEA,SEA_X_CNNGB,ForeignSea,Ningbo (CNNGB),48,0.0,85,False,0
+SEA,SEA_X_CNNSA,ForeignSea,Nansha (CNNSA),48,0.0,86,False,0
+SEA,SEA_X_CNSHA,ForeignSea,Shanghai (CNSHA),48,0.0,87,False,0
+SEA,SEA_X_CNTAO,ForeignSea,Qingdao (CNTAO),48,0.0,88,False,0
+SEA,SEA_X_CNTSN,ForeignSea,Tianjin (CNTSN),48,0.0,89,False,0
+SEA,SEA_X_CNXMN,ForeignSea,Xiamen (CNXMN),48,0.0,90,False,0
+SEA,SEA_X_CNYTN,ForeignSea,Yantian (CNYTN),48,0.0,91,False,0
+SEA,SEA_X_DEHAM,ForeignSea,Hamburg (DEHAM),47,0.0,92,False,0
+SEA,SEA_X_HKHKG,ForeignSea,Hong Kong (HKHKG),48,0.0,93,False,0
+SEA,SEA_X_INMAA,ForeignSea,Chennai (INMAA),48,0.0,94,False,0
+SEA,SEA_X_INNSA,ForeignSea,Jawaharlal Nehru Port (INNSA),48,0.0,95,False,0
+SEA,SEA_X_JPNGO,ForeignSea,Nagoya (JPNGO),48,0.0,96,False,0
+SEA,SEA_X_JPUKB,ForeignSea,Kobe (JPUKB),48,0.0,97,False,0
+SEA,SEA_X_JPYOK,ForeignSea,Yokohama (JPYOK),48,0.0,98,False,0
+SEA,SEA_X_KRPUS,ForeignSea,Pusan (KRPUS),48,0.0,99,False,0
+SEA,SEA_X_LKCMB,ForeignSea,Colombo (LKCMB),48,0.0,100,False,0
+SEA,SEA_X_MYBKI,ForeignSea,Kota Kinabalu (MYBKI),48,0.0,101,False,0
+SEA,SEA_X_MYKCH,ForeignSea,Kuching (MYKCH),48,0.0,102,False,0
+SEA,SEA_X_MYPEN,ForeignSea,Penang (MYPEN),48,0.0,103,False,0
+SEA,SEA_X_MYPKG,ForeignSea,Port Kelang (MYPKG),58,0.0,104,False,0
+SEA,SEA_X_NLRTM,ForeignSea,Rotterdam (NLRTM),47,0.0,105,False,0
 SEA,SEA_X_NZAKL,ForeignSea,Auckland (NZAKL),45,0.0,106,False,0
-SEA,SEA_X_PGPOM,ForeignSea,Port Moresby (PGPOM),47,0.0,107,False,0
-SEA,SEA_X_PHMNL,ForeignSea,Manila (PHMNL),47,0.0,108,False,0
-SEA,SEA_X_PKKHI,ForeignSea,Karachi (PKKHI),47,0.0,109,False,0
-SEA,SEA_X_THLCH,ForeignSea,Laem Chabang (THLCH),47,0.0,110,False,0
-SEA,SEA_X_TWKHH,ForeignSea,Kaohsiung (TWKHH),47,0.0,111,False,0
-SEA,SEA_X_VNHPH,ForeignSea,Haiphong (VNHPH),47,0.0,112,False,0
-SEA,SEA_X_VNVUT,ForeignSea,Vung Tau (VNVUT),47,0.0,113,False,0
-SEA,SEA:CXP,SeaPort,Tanjung Intan,3,0.0,114,False,0
-SEA,SEA:SIK,SeaPort,Sikakap,3,0.0,115,False,0
-SEA,SEA:BGA,SeaPort,Bojonegara,3,0.0,116,False,0
-SEA,SEA:CON,SeaPort,Carocok Painan,3,0.0,117,False,0
-SEA,SEA:SLU,SeaPort,Sungai Lumpur,3,0.0,118,False,0
-SEA,SEA:LBI,SeaPort,Bintuhan,3,0.0,119,False,0
-SEA,SEA:KAG,SeaPort,Kota Agung,3,0.0,120,False,0
-SEA,SEA:WSR,SeaPort,Wasior,3,0.0,121,False,0
-SEA,SEA:ZRM,SeaPort,Sarmi,3,0.0,122,False,0
-SEA,SEA:DAI,SeaPort,Dawai,3,0.0,123,False,0
-SEA,SEA:DPE,SeaPort,Depapre,3,0.0,124,False,0
-SEA,SEA:NBX,SeaPort,Nabire,3,0.0,125,False,0
-SEA,SEA:MKW,SeaPort,Manokwari,3,0.0,126,False,0
-SEA,SEA:ZRI,SeaPort,Serui,3,0.0,127,False,0
-SEA,SEA:BIK,SeaPort,Biak,3,0.0,128,False,0
-SEA,SEA:PRO,SeaPort,Probolinggo,3,0.0,129,False,0
-SEA,SEA:BJU,SeaPort,Tanjung Wangi,3,0.0,130,False,0
-SEA,SEA:GRE,SeaPort,Gresik,3,0.0,131,False,0
-SEA,SEA:CEB,SeaPort,Celukan Bawang,3,0.0,132,False,0
-SEA,SEA:KSO,SeaPort,Kalbut,3,0.0,133,False,0
-SEA,SEA:PCI,SeaPort,Pacitan,3,0.0,134,False,0
-SEA,SEA:TJP,SeaPort,Tanjung Pakis,3,0.0,135,False,0
-SEA,SEA:TXM,SeaPort,Teminabuan,3,0.0,136,False,0
-SEA,SEA:TLU,SeaPort,Tulehu,3,0.0,137,False,0
-SEA,SEA:FTA,SeaPort,Falabisahaya,3,0.0,138,False,0
-SEA,SEA:DOB,SeaPort,Dobo,3,0.0,139,False,0
-SEA,SEA:AMA,SeaPort,Amamapare,3,0.0,140,False,0
-SEA,SEA:FKQ,SeaPort,Fak-fak,3,0.0,141,False,0
-SEA,SEA:GTO,SeaPort,Gorontalo,3,0.0,142,False,0
-SEA,SEA:NAM,SeaPort,Namlea,3,0.0,143,False,0
-SEA,SEA:TQG,SeaPort,Tangkiang,3,0.0,144,False,0
-SEA,SEA:KNG,SeaPort,Kaimana,3,0.0,145,False,0
-SEA,SEA:LII,SeaPort,Laiwui,3,0.0,146,False,0
-SEA,SEA:SXK,SeaPort,Saumlaki,3,0.0,147,False,0
-SEA,SEA:LUW,SeaPort,Luwuk,3,0.0,148,False,0
-SEA,SEA:AGS,SeaPort,Agats,3,0.0,149,False,0
-SEA,SEA:NTI,SeaPort,Bintuni,3,0.0,150,False,0
-SEA,SEA:PMK,SeaPort,Pomako,3,0.0,151,False,0
-SEA,SEA:AHI,SeaPort,AMAHAI,3,0.0,152,False,0
-SEA,SEA:BGG,SeaPort,Banggai,3,0.0,153,False,0
-SEA,SEA:WED,SeaPort,Weda,3,0.0,154,False,0
-SEA,SEA:PGM,SeaPort,Pagimana,3,0.0,155,False,0
-SEA,SEA:PSJ,SeaPort,Poso,3,0.0,156,False,0
-SEA,SEA:TUA,SeaPort,Tual,3,0.0,157,False,0
-SEA,SEA:PKR,SeaPort,Pangkalan Brandan,3,0.0,158,False,0
-SEA,SEA:PKS,SeaPort,Pangkalan Susu,3,0.0,159,False,0
-SEA,SEA:KUA,SeaPort,Kuala Langsa,3,0.0,160,False,0
-SEA,SEA:MEQ,SeaPort,Meulaboh,3,0.0,161,False,0
-SEA,SEA:CLG,SeaPort,Calang,3,0.0,162,False,0
-SEA,SEA:LIG,SeaPort,Leidong,3,0.0,163,False,0
-SEA,SEA:MLH,SeaPort,Malahayati,3,0.0,164,False,0
-SEA,SEA:TSH,SeaPort,Tanjung Balai Asahan,3,0.0,165,False,0
-SEA,SEA:X_MYPEN,SeaPort,Penang (North Butterworth) – Malaysia,4,0.0,166,False,0
-SEA,SEA:MGS,SeaPort,Miangas,3,0.0,167,False,0
-SEA,SEA:PEA,SeaPort,Petta,3,0.0,168,False,0
-SEA,SEA:THA,SeaPort,Tahuna,3,0.0,169,False,0
-SEA,SEA:TBO,SeaPort,Tobelo,3,0.0,170,False,0
-SEA,SEA:LBH,SeaPort,Babang,3,0.0,171,False,0
-SEA,SEA:SLG,SeaPort,Sibolga,3,0.0,172,False,0
-SEA,SEA:PTE,SeaPort,Pulau Tello,3,0.0,173,False,0
-SEA,SEA:SNL,SeaPort,Singkil,3,0.0,174,False,0
-SEA,SEA:TFG,SeaPort,Teluk Tapang,3,0.0,175,False,0
-SEA,SEA:GNS,SeaPort,Gunung Sitoli,3,0.0,176,False,0
-SEA,SEA:STA,SeaPort,Selat Lampa,3,0.0,177,False,0
-SEA,SEA:MSK,SeaPort,Muara Sabak,3,0.0,178,False,0
-SEA,SEA:UJB,SeaPort,Ujung Jabung,3,0.0,179,False,0
-SEA,SEA:TRQ,SeaPort,Tanjung Berakit,3,0.0,180,False,0
-SEA,SEA:BLU,SeaPort,Belinyu,3,0.0,181,False,0
-SEA,SEA:PAH,SeaPort,PALOH,3,0.0,182,False,0
-SEA,SEA:KID,SeaPort,SEI KOLAK KIJANG,3,0.0,183,False,0
-SEA,SEA:TMP,SeaPort,Tarempa,3,0.0,184,False,0
-SEA,SEA:PGX,SeaPort,Pangkal Balam,3,0.0,185,False,0
-SEA,SEA:ENO,SeaPort,Kuala Enok,3,0.0,186,False,0
-SEA,SEA:TMO,SeaPort,Teluk Melano/Teluk Batang,3,0.0,187,False,0
-SEA,SEA:TJQ,SeaPort,Tanjung Pandan,3,0.0,188,False,0
-SEA,SEA:KDW,SeaPort,Kendawangan,3,0.0,189,False,0
-SEA,SEA:TNJ,SeaPort,TANJUNG PINANG,4,0.0,190,False,0
-SEA,SEA:DAS,SeaPort,DABO SINGKEP,3,0.0,191,False,0
-SEA,SEA:MRA,SeaPort,Marunda,3,0.0,192,False,0
-SEA,SEA:TGP,SeaPort,Tanjung Api-Api,3,0.0,193,False,0
-SEA,SEA:SKE,SeaPort,Sunda Kelapa,3,0.0,194,False,0
-SEA,SEA:SDI,SeaPort,SADAI,3,0.0,195,False,0
-SEA,SEA:MBA,SeaPort,Muara Baru,3,0.0,196,False,0
-SEA,SEA:TBD,SeaPort,Tanjung Batu Kundur,3,0.0,197,False,0
-SEA,SEA:MLO,SeaPort,Malarko,3,0.0,198,False,0
-SEA,SEA:BKI,SeaPort,Bengkalis,3,0.0,199,False,0
-SEA,SEA:SMU,SeaPort,Pulau Sambu,3,0.0,200,False,0
-SEA,SEA:BUT,SeaPort,Tanjung Buton,3,0.0,201,False,0
-SEA,SEA:SEQ,SeaPort,Sungai Pakning,3,0.0,202,False,0
-SEA,SEA:X_MYTPP,SeaPort,Tanjung Pelepas – Malaysia,1,0.0,203,False,0
-SEA,SEA:LTU,SeaPort,Lhok Tuan,3,0.0,204,False,0
-SEA,SEA:MAY,SeaPort,Maloy,3,0.0,205,False,0
-SEA,SEA:TSX,SeaPort,Tanjung Santan,3,0.0,206,False,0
-SEA,SEA:SGQ,SeaPort,Sangatta,3,0.0,207,False,0
-SEA,SEA:BXT,SeaPort,Tanjung Laut,3,0.0,208,False,0
-SEA,SEA:WNQ,SeaPort,Wani,3,0.0,209,False,0
-SEA,SEA:AGK,SeaPort,Anggrek,3,0.0,210,False,0
-SEA,SEA:TLI,SeaPort,Toli-toli,3,0.0,211,False,0
-SEA,SEA:SNY,SeaPort,Sungai Nyamuk,3,0.0,212,False,0
-SEA,SEA:BYQ,SeaPort,Pulau Bunyu,3,0.0,213,False,0
-SEA,SEA:DNA,SeaPort,Donggala,3,0.0,214,False,0
-SEA,SEA:NNX,SeaPort,Nunukan,4,0.0,215,False,0
-SEA,SEA:X_MYTWU,SeaPort,Tawau – Malaysia,2,0.0,216,False,0
-SEA,SEA:MDC,SeaPort,Manado,3,0.0,217,False,0
-SEA,SEA:LUK,SeaPort,Labuan Uki,3,0.0,218,False,0
-SEA,SEA:BJG,SeaPort,Batanjung,3,0.0,219,False,0
-SEA,SEA:CBN,SeaPort,Cirebon,3,0.0,220,False,0
-SEA,SEA:KUM,SeaPort,Kumai,3,0.0,221,False,0
-SEA,SEA:TEG,SeaPort,Tegal,3,0.0,222,False,0
-SEA,SEA:TTN,SeaPort,Teluk Sigintung/Seruyan,3,0.0,223,False,0
-SEA,SEA:SAA,SeaPort,Sukamara,3,0.0,224,False,0
-SEA,SEA:X_MYPGU,SeaPort,Johor Port (Pasir Gudang) – Malaysia,1,0.0,225,False,0
-SEA,SEA:X_MYKUA,SeaPort,Kuantan – Malaysia,1,0.0,226,False,0
+SEA,SEA_X_PGPOM,ForeignSea,Port Moresby (PGPOM),48,0.0,107,False,0
+SEA,SEA_X_PHMNL,ForeignSea,Manila (PHMNL),48,0.0,108,False,0
+SEA,SEA_X_PKKHI,ForeignSea,Karachi (PKKHI),48,0.0,109,False,0
+SEA,SEA_X_THLCH,ForeignSea,Laem Chabang (THLCH),48,0.0,110,False,0
+SEA,SEA_X_TWKHH,ForeignSea,Kaohsiung (TWKHH),48,0.0,111,False,0
+SEA,SEA_X_VNHPH,ForeignSea,Haiphong (VNHPH),48,0.0,112,False,0
+SEA,SEA_X_VNVUT,ForeignSea,Vung Tau (VNVUT),48,0.0,113,False,0
+SEA,SEA_X_ZACAP,ForeignSea,Cape of Good Hope (waypoint),47,0.0,114,False,0
+SEA,SEA:CXP,SeaPort,Tanjung Intan,3,0.0,115,False,0
+SEA,SEA:SIK,SeaPort,Sikakap,3,0.0,116,False,0
+SEA,SEA:BGA,SeaPort,Bojonegara,3,0.0,117,False,0
+SEA,SEA:CON,SeaPort,Carocok Painan,3,0.0,118,False,0
+SEA,SEA:SLU,SeaPort,Sungai Lumpur,3,0.0,119,False,0
+SEA,SEA:LBI,SeaPort,Bintuhan,3,0.0,120,False,0
+SEA,SEA:KAG,SeaPort,Kota Agung,3,0.0,121,False,0
+SEA,SEA:WSR,SeaPort,Wasior,3,0.0,122,False,0
+SEA,SEA:ZRM,SeaPort,Sarmi,3,0.0,123,False,0
+SEA,SEA:DAI,SeaPort,Dawai,3,0.0,124,False,0
+SEA,SEA:DPE,SeaPort,Depapre,3,0.0,125,False,0
+SEA,SEA:NBX,SeaPort,Nabire,3,0.0,126,False,0
+SEA,SEA:MKW,SeaPort,Manokwari,3,0.0,127,False,0
+SEA,SEA:ZRI,SeaPort,Serui,3,0.0,128,False,0
+SEA,SEA:BIK,SeaPort,Biak,3,0.0,129,False,0
+SEA,SEA:PRO,SeaPort,Probolinggo,3,0.0,130,False,0
+SEA,SEA:BJU,SeaPort,Tanjung Wangi,3,0.0,131,False,0
+SEA,SEA:GRE,SeaPort,Gresik,3,0.0,132,False,0
+SEA,SEA:CEB,SeaPort,Celukan Bawang,3,0.0,133,False,0
+SEA,SEA:KSO,SeaPort,Kalbut,3,0.0,134,False,0
+SEA,SEA:PCI,SeaPort,Pacitan,3,0.0,135,False,0
+SEA,SEA:TJP,SeaPort,Tanjung Pakis,3,0.0,136,False,0
+SEA,SEA:TXM,SeaPort,Teminabuan,3,0.0,137,False,0
+SEA,SEA:TLU,SeaPort,Tulehu,3,0.0,138,False,0
+SEA,SEA:FTA,SeaPort,Falabisahaya,3,0.0,139,False,0
+SEA,SEA:DOB,SeaPort,Dobo,3,0.0,140,False,0
+SEA,SEA:AMA,SeaPort,Amamapare,3,0.0,141,False,0
+SEA,SEA:FKQ,SeaPort,Fak-fak,3,0.0,142,False,0
+SEA,SEA:GTO,SeaPort,Gorontalo,3,0.0,143,False,0
+SEA,SEA:NAM,SeaPort,Namlea,3,0.0,144,False,0
+SEA,SEA:TQG,SeaPort,Tangkiang,3,0.0,145,False,0
+SEA,SEA:KNG,SeaPort,Kaimana,3,0.0,146,False,0
+SEA,SEA:LII,SeaPort,Laiwui,3,0.0,147,False,0
+SEA,SEA:SXK,SeaPort,Saumlaki,3,0.0,148,False,0
+SEA,SEA:LUW,SeaPort,Luwuk,3,0.0,149,False,0
+SEA,SEA:AGS,SeaPort,Agats,3,0.0,150,False,0
+SEA,SEA:NTI,SeaPort,Bintuni,3,0.0,151,False,0
+SEA,SEA:PMK,SeaPort,Pomako,3,0.0,152,False,0
+SEA,SEA:AHI,SeaPort,AMAHAI,3,0.0,153,False,0
+SEA,SEA:BGG,SeaPort,Banggai,3,0.0,154,False,0
+SEA,SEA:WED,SeaPort,Weda,3,0.0,155,False,0
+SEA,SEA:PGM,SeaPort,Pagimana,3,0.0,156,False,0
+SEA,SEA:PSJ,SeaPort,Poso,3,0.0,157,False,0
+SEA,SEA:TUA,SeaPort,Tual,3,0.0,158,False,0
+SEA,SEA:PKR,SeaPort,Pangkalan Brandan,3,0.0,159,False,0
+SEA,SEA:PKS,SeaPort,Pangkalan Susu,3,0.0,160,False,0
+SEA,SEA:KUA,SeaPort,Kuala Langsa,3,0.0,161,False,0
+SEA,SEA:MEQ,SeaPort,Meulaboh,3,0.0,162,False,0
+SEA,SEA:CLG,SeaPort,Calang,3,0.0,163,False,0
+SEA,SEA:LIG,SeaPort,Leidong,3,0.0,164,False,0
+SEA,SEA:MLH,SeaPort,Malahayati,3,0.0,165,False,0
+SEA,SEA:TSH,SeaPort,Tanjung Balai Asahan,3,0.0,166,False,0
+SEA,SEA:X_MYPEN,SeaPort,Penang (North Butterworth) – Malaysia,4,0.0,167,False,0
+SEA,SEA:MGS,SeaPort,Miangas,3,0.0,168,False,0
+SEA,SEA:PEA,SeaPort,Petta,3,0.0,169,False,0
+SEA,SEA:THA,SeaPort,Tahuna,3,0.0,170,False,0
+SEA,SEA:TBO,SeaPort,Tobelo,3,0.0,171,False,0
+SEA,SEA:LBH,SeaPort,Babang,3,0.0,172,False,0
+SEA,SEA:SLG,SeaPort,Sibolga,3,0.0,173,False,0
+SEA,SEA:PTE,SeaPort,Pulau Tello,3,0.0,174,False,0
+SEA,SEA:SNL,SeaPort,Singkil,3,0.0,175,False,0
+SEA,SEA:TFG,SeaPort,Teluk Tapang,3,0.0,176,False,0
+SEA,SEA:GNS,SeaPort,Gunung Sitoli,3,0.0,177,False,0
+SEA,SEA:STA,SeaPort,Selat Lampa,3,0.0,178,False,0
+SEA,SEA:MSK,SeaPort,Muara Sabak,3,0.0,179,False,0
+SEA,SEA:UJB,SeaPort,Ujung Jabung,3,0.0,180,False,0
+SEA,SEA:TRQ,SeaPort,Tanjung Berakit,3,0.0,181,False,0
+SEA,SEA:BLU,SeaPort,Belinyu,3,0.0,182,False,0
+SEA,SEA:PAH,SeaPort,PALOH,3,0.0,183,False,0
+SEA,SEA:KID,SeaPort,SEI KOLAK KIJANG,3,0.0,184,False,0
+SEA,SEA:TMP,SeaPort,Tarempa,3,0.0,185,False,0
+SEA,SEA:PGX,SeaPort,Pangkal Balam,3,0.0,186,False,0
+SEA,SEA:ENO,SeaPort,Kuala Enok,3,0.0,187,False,0
+SEA,SEA:TMO,SeaPort,Teluk Melano/Teluk Batang,3,0.0,188,False,0
+SEA,SEA:TJQ,SeaPort,Tanjung Pandan,3,0.0,189,False,0
+SEA,SEA:KDW,SeaPort,Kendawangan,3,0.0,190,False,0
+SEA,SEA:TNJ,SeaPort,TANJUNG PINANG,4,0.0,191,False,0
+SEA,SEA:DAS,SeaPort,DABO SINGKEP,3,0.0,192,False,0
+SEA,SEA:MRA,SeaPort,Marunda,3,0.0,193,False,0
+SEA,SEA:TGP,SeaPort,Tanjung Api-Api,3,0.0,194,False,0
+SEA,SEA:SKE,SeaPort,Sunda Kelapa,3,0.0,195,False,0
+SEA,SEA:SDI,SeaPort,SADAI,3,0.0,196,False,0
+SEA,SEA:MBA,SeaPort,Muara Baru,3,0.0,197,False,0
+SEA,SEA:TBD,SeaPort,Tanjung Batu Kundur,3,0.0,198,False,0
+SEA,SEA:MLO,SeaPort,Malarko,3,0.0,199,False,0
+SEA,SEA:BKI,SeaPort,Bengkalis,3,0.0,200,False,0
+SEA,SEA:SMU,SeaPort,Pulau Sambu,3,0.0,201,False,0
+SEA,SEA:BUT,SeaPort,Tanjung Buton,3,0.0,202,False,0
+SEA,SEA:SEQ,SeaPort,Sungai Pakning,3,0.0,203,False,0
+SEA,SEA:X_MYTPP,SeaPort,Tanjung Pelepas – Malaysia,1,0.0,204,False,0
+SEA,SEA:LTU,SeaPort,Lhok Tuan,3,0.0,205,False,0
+SEA,SEA:MAY,SeaPort,Maloy,3,0.0,206,False,0
+SEA,SEA:TSX,SeaPort,Tanjung Santan,3,0.0,207,False,0
+SEA,SEA:SGQ,SeaPort,Sangatta,3,0.0,208,False,0
+SEA,SEA:BXT,SeaPort,Tanjung Laut,3,0.0,209,False,0
+SEA,SEA:WNQ,SeaPort,Wani,3,0.0,210,False,0
+SEA,SEA:AGK,SeaPort,Anggrek,3,0.0,211,False,0
+SEA,SEA:TLI,SeaPort,Toli-toli,3,0.0,212,False,0
+SEA,SEA:SNY,SeaPort,Sungai Nyamuk,3,0.0,213,False,0
+SEA,SEA:BYQ,SeaPort,Pulau Bunyu,3,0.0,214,False,0
+SEA,SEA:DNA,SeaPort,Donggala,3,0.0,215,False,0
+SEA,SEA:NNX,SeaPort,Nunukan,4,0.0,216,False,0
+SEA,SEA:X_MYTWU,SeaPort,Tawau – Malaysia,2,0.0,217,False,0
+SEA,SEA:MDC,SeaPort,Manado,3,0.0,218,False,0
+SEA,SEA:LUK,SeaPort,Labuan Uki,3,0.0,219,False,0
+SEA,SEA:BJG,SeaPort,Batanjung,3,0.0,220,False,0
+SEA,SEA:CBN,SeaPort,Cirebon,3,0.0,221,False,0
+SEA,SEA:KUM,SeaPort,Kumai,3,0.0,222,False,0
+SEA,SEA:TEG,SeaPort,Tegal,3,0.0,223,False,0
+SEA,SEA:TTN,SeaPort,Teluk Sigintung/Seruyan,3,0.0,224,False,0
+SEA,SEA:SAA,SeaPort,Sukamara,3,0.0,225,False,0
+SEA,SEA:X_MYPGU,SeaPort,Johor Port (Pasir Gudang) – Malaysia,1,0.0,226,False,0
+SEA,SEA:X_MYKUA,SeaPort,Kuantan – Malaysia,1,0.0,227,False,0
 AIR,AIR_DPS,ForeignAir,I Gusti Ngurah Rai,31,0.08799,1,False,0
 AIR,AIR_UPG,ForeignAir,Sultan Hasanuddin,19,0.07858,2,True,1
 AIR,AIR_SUB,ForeignAir,Juanda,24,0.06152,3,True,1

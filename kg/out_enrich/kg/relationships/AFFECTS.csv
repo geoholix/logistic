@@ -1,0 +1,29 @@
+from_type,from_key,to_type,to_key,effect
+Event,EV:HORMUZ_2026,Chokepoint,chokepoint6,transit collapse
+Event,EV:REDSEA_2024_26,Chokepoint,chokepoint4,diversion
+Event,EV:REDSEA_2024_26,Chokepoint,chokepoint1,diversion
+Event,EV:EQ_FLORES_2026,PortWatchPort,PW:port325,GDACS red alert
+Event,EV:PW1347183,PortWatchPort,PW:port514,RED
+Event,EV:PW1347183,PortWatchPort,PW:port894,RED
+Event,EV:PW1000985,PortWatchPort,PW:port541,RED
+Event,EV:PW1000999,PortWatchPort,PW:port474,RED
+Event,EV:PW1001002,PortWatchPort,PW:port541,RED
+Event,EV:PW1001029,PortWatchPort,PW:port241,RED
+Event,EV:PW1001018,PortWatchPort,PW:port541,RED
+Event,EV:PW1001018,PortWatchPort,PW:port474,RED
+Event,EV:PW1001072,PortWatchPort,PW:port238,RED
+Event,EV:PW1001072,PortWatchPort,PW:port541,RED
+Event,EV:PW1001072,PortWatchPort,PW:port1252,RED
+Event,EV:PW1001072,PortWatchPort,PW:port1261,RED
+Event,EV:PW1001090,PortWatchPort,PW:port434,RED
+Event,EV:PW1001118,PortWatchPort,PW:port238,RED
+Event,EV:PW1001118,PortWatchPort,PW:port824,RED
+Event,EV:PW1001118,PortWatchPort,PW:port541,RED
+Event,EV:PW1001118,PortWatchPort,PW:port1261,RED
+Event,EV:PW1001118,PortWatchPort,PW:port1252,RED
+Event,EV:PW1103514,PortWatchPort,PW:port474,RED
+Event,EV:PW1001211,PortWatchPort,PW:port474,RED
+Event,EV:PW1502713,PortWatchPort,PW:port224,ORANGE
+Event,EV:PW1001233,PortWatchPort,PW:port224,RED
+Event,EV:PW1001234,PortWatchPort,PW:port694,RED
+Event,EV:PW1001279,PortWatchPort,PW:port824,RED

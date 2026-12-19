@@ -33,7 +33,8 @@ cps = [(r["portid"], r["portname"], float(r["lon"]), float(r["lat"])) for r in c
 intl = json.load(open("app/data/intl_network.json"))
 dom = json.load(open("app/data/network_paths.json"))
 paths = {}
-for k, p in intl["paths"].items(): paths[k] = p
+for k, p in intl["paths"].items():
+    if "AIR_" not in k: paths[k] = p   # sea legs only; air legs fly over the straits
 for k, p in dom.items():
     a, b = k.split("|")
     if a.startswith(("SEA_", "X_")) and b.startswith(("SEA_", "X_")): paths.setdefault(k, p)
