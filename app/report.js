@@ -165,6 +165,14 @@ export async function buildReport(r) {
         : [{ content: "", styles: { fillColor: rgb(x.color) } }, x.label + (x.dest ? ` (to ${x.dest})` : ""), x.chain, x.km, x.hours, x.cost, x.total, x.co2]),
       { columnStyles: { 0: { cellWidth: 3 }, 1: { cellWidth: 34 }, 3: { halign: "right" }, 4: { halign: "right" }, 5: { halign: "right" }, 6: { halign: "right" }, 7: { halign: "right" } } });
     for (const v of r.verdicts ?? []) para(v, { size: 8.5 });
+    if (r.directions?.length) {
+      sub(r.directionsTitle ?? "Route directions");
+      if (r.directionsSummary) para(r.directionsSummary, { size: 8.5 });
+      if (r.routeShot) image(r.routeShot, "Selected route: arrows show the direction of travel; S = start, numbers = mode changes, E = arrival.");
+      table(["#", "Step", "Place / segment", "Time and notes"], r.directions,
+        { columnStyles: { 0: { cellWidth: 8, halign: "center", fontStyle: "bold" }, 1: { cellWidth: 46 }, 2: { cellWidth: 58 } } });
+      if (r.directionsNote) para(r.directionsNote, { size: 7.5, color: MUTED });
+    }
     if (r.legs?.length) {
       sub(r.legsTitle ?? "Route segments");
       table(["Mode", "From -> to", "km", "Hours", "Cost / ton"], r.legs, { columnStyles: { 0: { cellWidth: 22 }, 2: { halign: "right" }, 3: { halign: "right" }, 4: { halign: "right" } } });

@@ -2243,8 +2243,10 @@ function hideJourneyBar() {
   if (view.padding) view.padding = { ...view.padding, bottom: 0 };
 }
 function clearJourney() { journeyLayer.removeAll(); hideJourneyBar(); }
-function renderJourneyBar(r, legs, ev, when) {
-  if (!journeyBar) return;
+/** Step list for the selected route (start, each mode change, each moving leg, arrival) — used by the directions
+ *  bar and the PDF report. */
+let lastJourney = null;
+function journeyItems(r, legs, ev, when) {
   const isX = (l) => String(l.mode).startsWith("transfer");
   const moving = (i, dir) => { for (let j = i + dir; j >= 0 && j < legs.length; j += dir) if (!isX(legs[j])) return legs[j]; return null; };
   const word = (m) => MODE_WORD[m] ?? m;
@@ -2261,7 +2263,7 @@ function renderJourneyBar(r, legs, ev, when) {
           ...(e?.wait_h && e?.customs_h ? [`Customs ${e.customs_h} h`] : []), `Out ${when(l, true)}`], seq: l.seq, assumed: e?.assumed });
     } else {
       const e = ev(l);
-      items.push({ kind: "move", mode: l.mode, seq: l.seq, km: l.km, h: (l.minutes || 0) / 60,
+      items.push({ kind: "move", mode: l.mode, seq: l.seq, km: l.km, h: (l.minutes || 0) / 60, from: l.from_name, to: l.to_name,
         note: [l.via?.length ? `via ${cpNames(l.via)}` : "", e?.rest_h ? `${e.rest_h} h driver rest` : "", l.estimated ? "estimated" : ""].filter(Boolean).join(" · "),
         span: `${when(l)} → ${when(l, true)}` });
     }
@@ -2269,6 +2271,13 @@ function renderJourneyBar(r, legs, ev, when) {
   const end = legs.at(-1);
   items.push({ kind: "stop", n: "E", cls: "end", title: end.to_name, what: "Arrival",
     lines: [r.schedule ? `ETA ${fmtWhen(r.schedule.arrive)}` : `ETA ${when(end, true)} after departure`], seq: end.seq });
+  return items;
+}
+function renderJourneyBar(r, legs, ev, when) {
+  const items = journeyItems(r, legs, ev, when);
+  lastJourney = { key: r.key, items };
+  if (!journeyBar) return;
+  const word = (m) => MODE_WORD[m] ?? m;
   const a = r.attributes, info = modeInfo(r.mode);
   const eta = r.schedule ? `<strong>ETA ${esc(fmtWhen(r.schedule.arrive))}</strong> ${esc(ID_TZ_NOTE)} · ${r.schedule.days} days door to door`
     : `<strong>${(a.total_minutes / 60).toFixed(1)} h</strong> in transit <span class="muted">(set a ship date for calendar times and departure waits)</span>`;
@@ -2815,6 +2824,18 @@ function reportContent() {
         return [transfer ? "Transfer" : l.mode, transfer ? `Transfer at ${hubName(l.from_name)}` : `${l.from_name} → ${l.to_name}`,
           transfer ? "" : fmtInt.format(Math.round(l.km)), (l.minutes / 60).toFixed(1), fmtRp(l.cost_rp_ton)];
       });
+      // Directions: the same steps as the directions bar (mode changes, times, waits, customs, ETA)
+      const steps = lastJourney?.key === sel.key ? lastJourney.items : null;
+      if (steps) {
+        r.directionsTitle = `Route directions — ${modeInfo(sel.mode).label}${sel.dest ? ` to ${sel.dest}` : ""}`;
+        r.directionsSummary = sel.schedule
+          ? `Ship ${fmtWhen(sel.schedule.ship)} -> ETA ${fmtWhen(sel.schedule.arrive)} ${ID_TZ_NOTE} · ${sel.schedule.days} days door to door · ${fmtInt.format(Math.round(sel.attributes.total_km))} km · ${fmtRp(sel.attributes.cost_rp_ton)}/t`
+          : `${(sel.attributes.total_minutes / 60).toFixed(1)} h in transit (no ship date set: times are hours after departure) · ${fmtInt.format(Math.round(sel.attributes.total_km))} km · ${fmtRp(sel.attributes.cost_rp_ton)}/t`;
+        r.directions = steps.map((it) => it.kind === "stop"
+          ? [it.n, it.what + (it.assumed ? " (assumed timetable)" : ""), it.title, it.lines.join("\n")]
+          : ["", `${MODE_WORD[it.mode] ?? it.mode} · ${fmtInt.format(Math.round(it.km || 0))} km · ${it.h.toFixed(1)} h`, `${it.from} -> ${it.to}`, [it.span, it.note].filter(Boolean).join("\n")]);
+        if (od.closedStraits?.size) r.directionsNote = `Closed straits in this analysis: ${cpNames([...od.closedStraits])}.`;
+      }
       r.corridor = (sel.corridor ?? []).slice(0, 40).map((f) => [f.name, typeInfo(f.type).label, fmtInt.format(Math.round(f.along)), f.dist.toFixed(1)]);
     }
   }
@@ -2862,12 +2883,24 @@ async function generateReport({ title, summary, question } = {}) {
     await new Promise((res) => setTimeout(res, 500));
     await Promise.all([viewIdle(view), viewIdle(chartEl.view)]);
     r.mapShot = await snapshot(view);
+    // A second map zoomed to the selected route, with its direction arrows and numbered stops; view restored after
+    const selG = r.directions && routesLayer.graphics.toArray().filter((g) => g.attributes?.key === selectedMode);
+    if (selG?.length) {
+      const before = view.viewpoint.clone();
+      try {
+        await view.goTo([...selG, ...journeyLayer.graphics.toArray()], { animate: false });
+        await view.goTo(view.extent.clone().expand(1.25), { animate: false });   // margin for the stop labels
+        await viewIdle(view);
+        r.routeShot = await snapshot(view);
+      } catch (e) { console.warn("[report] route snapshot", e); }
+      await view.goTo(before, { animate: false }).catch(() => {});
+    }
     r.chartShot = r.graph ? await snapshot(chartEl.view) : null;
     await buildReport(r);
     setStatus(`Report saved: ${r.fileName}`, "brand");
     return {
       saved: true, file: r.fileName, currency: currency.code,
-      sections: ["map", ...(r.routes ? ["route comparison"] : []), ...(r.multi ? [`multi-stop (${r.multi.title})`] : []),
+      sections: ["map", ...(r.routes ? ["route comparison"] : []), ...(r.directions ? ["route directions (selected route map, steps, times, ETA)"] : []), ...(r.multi ? [`multi-stop (${r.multi.title})`] : []),
         ...(r.graph ? ["knowledge graph (link chart, counts, relationships, query)"] : []), ...(r.assistant ? ["AI analysis"] : [])],
       note: r.routes || r.multi || r.graph ? undefined : "Nothing was analysed yet, so the report only contains the map.",
     };
