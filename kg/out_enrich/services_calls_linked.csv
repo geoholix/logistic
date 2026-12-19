@@ -1,0 +1,80 @@
+service,carrier,seq,port,kg_key,kg_name
+RCI05,RCL (Regional Container Lines) and partners,1,Qingdao,SEA_X_CNTAO,Qingdao (CNTAO)
+RCI05,RCL (Regional Container Lines) and partners,2,Shanghai,SEA_X_CNSHA,Shanghai (CNSHA)
+RCI05,RCL (Regional Container Lines) and partners,3,Nansha,SEA_X_CNNSA,Nansha (CNNSA)
+RCI05,RCL (Regional Container Lines) and partners,4,Jakarta,SEA:JKT,Tg. Priok
+RCI05,RCL (Regional Container Lines) and partners,5,Surabaya,SEA:SUB,Tanjung Perak
+RCI05,RCL (Regional Container Lines) and partners,6,Singapore,SEA_X_SGSIN,Singapore (SGSIN)
+RCI05,RCL (Regional Container Lines) and partners,7,Qingdao,SEA_X_CNTAO,Qingdao (CNTAO)
+ITS,PIL,1,Port Klang,SEA_X_MYPKG,Port Kelang (MYPKG)
+ITS,PIL,2,Singapore,SEA_X_SGSIN,Singapore (SGSIN)
+ITS,PIL,3,Laem Chabang,SEA_X_THLCH,Laem Chabang (THLCH)
+ITS,PIL,4,Bangkok,,
+ITS,PIL,5,Laem Chabang,SEA_X_THLCH,Laem Chabang (THLCH)
+ITS,PIL,6,Singapore,SEA_X_SGSIN,Singapore (SGSIN)
+ITS,PIL,7,Port Klang,SEA_X_MYPKG,Port Kelang (MYPKG)
+ITS,PIL,8,Semarang,SEA:SRG,Tanjung Emas
+ITS,PIL,9,Surabaya,SEA:SUB,Tanjung Perak
+ITS,PIL,10,Port Klang,SEA_X_MYPKG,Port Kelang (MYPKG)
+SSE,PIL,1,Singapore,SEA_X_SGSIN,Singapore (SGSIN)
+SSE,PIL,2,Surabaya,SEA:SUB,Tanjung Perak
+SSE,PIL,3,Singapore,SEA_X_SGSIN,Singapore (SGSIN)
+NCI,PIL (with HMM and X-Press Feeders in 2025),1,Qingdao,SEA_X_CNTAO,Qingdao (CNTAO)
+NCI,PIL (with HMM and X-Press Feeders in 2025),2,(North/East China),SEA_X_SGSIN,Singapore (SGSIN)
+NCI,PIL (with HMM and X-Press Feeders in 2025),3,Jakarta,SEA:JKT,Tg. Priok
+NCI,PIL (with HMM and X-Press Feeders in 2025),4,Surabaya,SEA:SUB,Tanjung Perak
+NCI,PIL (with HMM and X-Press Feeders in 2025),5,Singapore,SEA_X_SGSIN,Singapore (SGSIN)
+CSM,PIL,1,Tianjin,SEA_X_CNTSN,Tianjin (CNTSN)
+CSM,PIL,2,(North and South China),SEA_X_SGSIN,Singapore (SGSIN)
+CSM,PIL,3,Singapore,SEA_X_SGSIN,Singapore (SGSIN)
+CSM,PIL,4,West Malaysia gateways,,
+CN1,CULines,1,Shanghai,SEA_X_CNSHA,Shanghai (CNSHA)
+CN1,CULines,2,Ningbo,SEA_X_CNNGB,Ningbo (CNNGB)
+CN1,CULines,3,Jakarta,SEA:JKT,Tg. Priok
+CN1,CULines,4,Surabaya,SEA:SUB,Tanjung Perak
+CCJX,X-Press Feeders,1,Shanghai,SEA_X_CNSHA,Shanghai (CNSHA)
+CCJX,X-Press Feeders,2,Ningbo,SEA_X_CNNGB,Ningbo (CNNGB)
+CCJX,X-Press Feeders,3,Jakarta,SEA:JKT,Tg. Priok
+CCJX,X-Press Feeders,4,Surabaya,SEA:SUB,Tanjung Perak
+CIS3,OOCL,1,South China,,
+CIS3,OOCL,2,Jakarta,SEA:JKT,Tg. Priok
+CIS3,OOCL,3,Surabaya,SEA:SUB,Tanjung Perak
+SEAHORSE,MSC,1,Jakarta (Tanjung Priok T3),SEA:JKT,Tg. Priok
+SEAHORSE,MSC,2,Shekou,,
+SEAHORSE,MSC,3,Laem Chabang (also Patimban with China/Thailand/Singapore/Malaysia),SEA_X_THLCH,Laem Chabang (THLCH)
+MALACCA-FDR,MSC,1,Singapore,SEA_X_SGSIN,Singapore (SGSIN)
+MALACCA-FDR,MSC,2,Belawan,SEA:BLW,Belawan
+MALACCA-FDR,MSC,3,Kuala Tanjung,SEA:KTJ,Kuala Tanjung
+MALACCA-FDR,MSC,4,Singapore,SEA_X_SGSIN,Singapore (SGSIN)
+PF1,ONE,1,Singapore,SEA_X_SGSIN,Singapore (SGSIN)
+PF1,ONE,2,Kuala Tanjung,SEA:KTJ,Kuala Tanjung
+PF1,ONE,3,Penang,SEA_X_MYPEN,Penang (MYPEN)
+PF1,ONE,4,Singapore,SEA_X_SGSIN,Singapore (SGSIN)
+TID1,ONE,1,Laem Chabang,SEA_X_THLCH,Laem Chabang (THLCH)
+TID1,ONE,2,Jakarta,SEA:JKT,Tg. Priok
+TID1,ONE,3,Singapore,SEA_X_SGSIN,Singapore (SGSIN)
+TID1,ONE,4,Ho Chi Minh,,
+TID1,ONE,5,Laem Chabang,SEA_X_THLCH,Laem Chabang (THLCH)
+CIX,Meratus Line,1,Jakarta,SEA:JKT,Tg. Priok
+CIX,Meratus Line,2,Semarang,SEA:SRG,Tanjung Emas
+CIX,Meratus Line,3,Surabaya,SEA:SUB,Tanjung Perak
+CIX,Meratus Line,4,Qingdao,SEA_X_CNTAO,Qingdao (CNTAO)
+CIX,Meratus Line,5,Shanghai,SEA_X_CNSHA,Shanghai (CNSHA)
+NCID,Evergreen / Wan Hai / Yang Ming,1,North China,,
+NCID,Evergreen / Wan Hai / Yang Ming,2,Indonesia (Jakarta/Surabaya),,
+FI2,Maersk,1,Shanghai,SEA_X_CNSHA,Shanghai (CNSHA)
+FI2,Maersk,2,Ningbo,SEA_X_CNNGB,Ningbo (CNNGB)
+FI2,Maersk,3,Nansha,SEA_X_CNNSA,Nansha (CNNSA)
+FI2,Maersk,4,Tanjung Pelepas,SEA_X_MYTPP,Tanjung Pelepas (MYTPP)
+FI2,Maersk,5,Nhava Sheva,,
+FI2,Maersk,6,Pipavav,,
+FI2,Maersk,7,Port Qasim,,
+SEAIP,OOCL,1,Laem Chabang,SEA_X_THLCH,Laem Chabang (THLCH)
+SEAIP,OOCL,2,Singapore,SEA_X_SGSIN,Singapore (SGSIN)
+SEAIP,OOCL,3,Port Klang,SEA_X_MYPKG,Port Kelang (MYPKG)
+SEAIP,OOCL,4,Nhava Sheva,,
+SEAIP,OOCL,5,Mundra,,
+SEAIP,OOCL,6,Karachi,SEA_X_PKKHI,Karachi (PKKHI)
+SEAIP,OOCL,7,Port Klang,SEA_X_MYPKG,Port Kelang (MYPKG)
+SEAIP,OOCL,8,Singapore,SEA_X_SGSIN,Singapore (SGSIN)
+SEAIP,OOCL,9,Laem Chabang,SEA_X_THLCH,Laem Chabang (THLCH)

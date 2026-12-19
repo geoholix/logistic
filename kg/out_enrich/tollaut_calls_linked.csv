@@ -1,0 +1,216 @@
+trayek,seq,port,nm_from_previous,kg_key,kg_name
+H-1,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+H-1,2,Makassar,438,SEA:MAK,Makasar/Makasar New Port
+H-1,3,Tahuna,766,SEA:THA,Tahuna
+H-1,4,Tanjung Perak,1082,SEA:SUB,Tanjung Perak
+H-2,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+H-2,2,Makassar,438,SEA:MAK,Makasar/Makasar New Port
+H-2,3,Bobong (Taliabu),570,,
+H-2,4,Malbufa (Sula),108,SEA:MBF,Malbufa
+H-2,5,Tanjung Perak,1075,SEA:SUB,Tanjung Perak
+H-3,1,Tanjung Priok,0,SEA:JKT,Tg. Priok
+H-3,2,Teluk Bayur,562,SEA:TBR,Teluk Bayur
+H-3,3,Tanjung Priok,562,SEA:JKT,Tg. Priok
+H-4,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+H-4,2,Sorong,1359,SEA:SOQ,Sorong
+H-4,3,Tanjung Perak,1359,SEA:SUB,Tanjung Perak
+H-5,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+H-5,2,Kupang,715,SEA:KOE,Tenau/Kupang
+H-5,3,Tanjung Perak,715,SEA:SUB,Tanjung Perak
+S-1,1,Bitung,0,SEA:BIT,Bitung
+S-1,2,Ulu Siau/Tagulandang,89,SEA:USI,Ulu Siau
+S-1,3,Tahuna,64,SEA:THA,Tahuna
+S-1,4,Lirung/Melonguane,100,SEA:LRG,Lirung
+S-1,5,Bitung,204,SEA:BIT,Bitung
+S-2A,1,Makassar,0,SEA:MAK,Makasar/Makasar New Port
+S-2A,2,Ereke,358,SEA:ERE,Ereke
+S-2A,3,Raha,89,SEA:RAQ,Raha
+S-2A,4,Sikeli,111,SEA:SKL,Sikeli
+S-2A,5,Makassar,185,SEA:MAK,Makasar/Makasar New Port
+S-2B,1,Makassar,0,SEA:MAK,Makasar/Makasar New Port
+S-2B,2,Bungku,501,SEA:KDI,Kendari/Bungkutoko
+S-2B,3,Kolonodale,61,SEA:KNL,Kolonodale
+S-2B,4,Makassar,563,SEA:MAK,Makasar/Makasar New Port
+S-3,1,Teluk Bayur,0,SEA:TBR,Teluk Bayur
+S-3,2,Gunung Sitoli,219,SEA:GNS,Gunung Sitoli
+S-3,3,Sinabang,109,SEA:SNG,Sinabang
+S-3,4,Pulau Baai,616,SEA:BKS,Pulau Baai
+S-3,5,Teluk Bayur,221,SEA:TBR,Teluk Bayur
+S-4,1,Sorong,0,SEA:SOQ,Sorong
+S-4,2,Oransbari,237,SEA:ORA,Oransbari
+S-4,3,Waren,370,SEA:WRN,Waren
+S-4,4,Sarmi,164,SEA:ZRM,Sarmi
+S-4,5,Sorong,487,SEA:SOQ,Sorong
+S-5A,1,Kupang,0,SEA:KOE,Tenau/Kupang
+S-5A,2,Rote,45,,
+S-5A,3,Sabu,78,SEA:PAB,Pulau Sabutung
+S-5A,4,Kupang,160,SEA:KOE,Tenau/Kupang
+S-5B,1,Kupang,0,SEA:KOE,Tenau/Kupang
+S-5B,2,Larantuka,120,SEA:LKA,Larantuka
+S-5B,3,Lewoleba,32,SEA:LWE,Lewoleba
+S-5B,4,Kalabahi,91,SEA:KBH,Kalabahi
+S-5B,5,Kupang,745,SEA:KOE,Tenau/Kupang
+T-1,1,Tanjung Priok,0,SEA:JKT,Tg. Priok
+T-1,2,Patimban,86,SEA:PMB,Patimban
+T-1,3,Lhokseumawe,1006,SEA:LSW,Lhokseumawe
+T-1,4,Malahayati,114,SEA:MLH,Malahayati
+T-1,5,Patimban,1250,SEA:PMB,Patimban
+T-1,6,Tanjung Priok,86,SEA:JKT,Tg. Priok
+T-2,1,Tanjung Priok,0,SEA:JKT,Tg. Priok
+T-2,2,Patimban,86,SEA:PMB,Patimban
+T-2,3,Kijang,502,SEA:KID,SEI KOLAK KIJANG
+T-2,4,Letung,144,SEA:LTG,Letung
+T-2,5,Tarempa,36,SEA:TMP,Tarempa
+T-2,6,Selat Lampa,122,SEA:STA,Selat Lampa
+T-2,7,Subi,61,SEA:SUI,Subi
+T-2,8,Serasan,47,SEA:SRS,Serasan
+T-2,9,Midai,85,SEA:MDA,Midai
+T-2,10,Kijang,241,SEA:KID,SEI KOLAK KIJANG
+T-2,11,Patimban,502,SEA:PMB,Patimban
+T-2,12,Tanjung Priok,86,SEA:JKT,Tg. Priok
+T-3,1,Makassar,0,SEA:MAK,Makasar/Makasar New Port
+T-3,2,Anggrek,580,SEA:AGK,Anggrek
+T-3,3,Nunukan,431,SEA:NNX,Nunukan
+T-3,4,Tarakan,77,SEA:TRK,Tarakan
+T-3,5,Makassar,570,SEA:MAK,Makasar/Makasar New Port
+T-4,1,Bitung,0,SEA:BIT,Bitung
+T-4,2,Pagimana,138,SEA:PGM,Pagimana
+T-4,3,Bunta,35,SEA:BUD,Bunta
+T-4,4,Mantangisi,28,SEA:MIS,Mantangisi
+T-4,5,Ampana,21,SEA:APN,Ampana
+T-4,6,Parigi,107,SEA:PRI,Parigi
+T-4,7,Bitung,422,SEA:BIT,Bitung
+T-5,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+T-5,2,Wasior,1540,SEA:WSR,Wasior
+T-5,3,Nabire,126,SEA:NBX,Nabire
+T-5,4,Serui,95,SEA:ZRI,Serui
+T-5,5,Tanjung Perak,1878,SEA:SUB,Tanjung Perak
+T-6,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+T-6,2,Jailolo,1196,SEA:JIO,Jailolo
+T-6,3,Tidore,23,,
+T-6,4,Gita,24,SEA:PYH,Gita/ Payahe
+T-6,5,Weda,206,SEA:WED,Weda
+T-6,6,Tanjung Perak,1213,SEA:SUB,Tanjung Perak
+T-7,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+T-7,2,Merauke,1692,SEA:MKQ,Merauke
+T-7,3,Agats,363,SEA:AGS,Agats
+T-7,4,Pomako,99,SEA:PMK,Pomako
+T-7,5,Tanjung Perak,1477,SEA:SUB,Tanjung Perak
+T-8,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+T-8,2,Kisar,865,SEA:KXR,Kisar
+T-8,3,Letti,34,,
+T-8,4,Moa,11,SEA:KWU,Kaiwatu/Moa
+T-8,5,Damer,81,,
+T-8,6,Tanjung Perak,963,SEA:SUB,Tanjung Perak
+T-9,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+T-9,2,Makassar,437,SEA:MAK,Makasar/Makasar New Port
+T-9,3,Maba,853,,
+T-9,4,Galela,144,SEA:GLX,Galela
+T-9,5,Morotai,72,,
+T-9,6,Tanjung Perak,1327,SEA:SUB,Tanjung Perak
+T-10,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+T-10,2,Wanci,710,SEA:WCI,Wanci
+T-10,3,Namrole,216,SEA:NRE,Namrole
+T-10,4,Tanjung Perak,895,SEA:SUB,Tanjung Perak
+T-11,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+T-11,2,Saumlaki,1133,SEA:SXK,Saumlaki
+T-11,3,Dobo,231,SEA:DOB,Dobo
+T-11,4,Tanjung Perak,1313,SEA:SUB,Tanjung Perak
+T-12,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+T-12,2,Badas,334,SEA:PBB,Badas
+T-12,3,Bima,118,SEA:BMU,Bima
+T-12,4,Tanjung Perak,415,SEA:SUB,Tanjung Perak
+T-13,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+T-13,2,Tarakan,854,SEA:TRK,Tarakan
+T-13,3,Tanjung Perak,854,SEA:SUB,Tanjung Perak
+T-14,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+T-14,2,Namlea,992,SEA:NAM,Namlea
+T-14,3,Tanjung Perak,992,SEA:SUB,Tanjung Perak
+T-15,1,Biak,0,SEA:BIK,Biak
+T-15,2,Teba,120,,
+T-15,3,Bagusa,45,,
+T-15,4,Trimuris,25,,
+T-15,5,Kasonaweja,21,,
+T-15,6,Teba,91,,
+T-15,7,Biak,120,SEA:BIK,Biak
+T-15,8,Brumsi,35,,
+T-15,9,Biak,35,SEA:BIK,Biak
+T-16,1,Merauke,0,SEA:MKQ,Merauke
+T-16,2,Kimaam,194,,
+T-16,3,Moor,180,SEA:-,Moor
+T-16,4,Bade,40,SEA:BXD,Bade
+T-16,5,Gantentiri,105,,
+T-16,6,Merauke,519,SEA:MKQ,Merauke
+T-17,1,Merauke,0,SEA:MKQ,Merauke
+T-17,2,Atsy,360,SEA:ATY,Atsy
+T-17,3,Agats,86,SEA:AGS,Agats
+T-17,4,Atsy,86,SEA:ATY,Atsy
+T-17,5,Senggo,96,,
+T-17,6,Atsy,96,SEA:ATY,Atsy
+T-17,7,Merauke,360,SEA:MKQ,Merauke
+T-18,1,Pomako,0,SEA:PMK,Pomako
+T-18,2,Atsy,212,SEA:ATY,Atsy
+T-18,3,Eci,110,SEA:EEI,Eci
+T-18,4,Atsy,110,SEA:ATY,Atsy
+T-18,5,Ewer,82,,
+T-18,6,Agats,8,SEA:AGS,Agats
+T-18,7,Sawaerma,66,,
+T-18,8,Mamugu,22,,
+T-18,9,Pomako,610,SEA:PMK,Pomako
+T-19,1,Pomako,0,SEA:PMK,Pomako
+T-19,2,Agats,126,SEA:AGS,Agats
+T-19,3,Warse,24,,
+T-19,4,Yosakor,40,,
+T-19,5,Agats,64,SEA:AGS,Agats
+T-19,6,Ayam,33,,
+T-19,7,Katew,20,,
+T-19,8,Agats,53,SEA:AGS,Agats
+T-19,9,Yurfi,23,,
+T-19,10,Komor,41,,
+T-19,11,Agats,64,SEA:AGS,Agats
+T-19,12,Pomako,126,SEA:PMK,Pomako
+T-20,1,Biak,0,SEA:BIK,Biak
+T-20,2,Manokwari,126,SEA:MKW,Manokwari
+T-20,3,Numfor,51,,
+T-20,4,Biak,75,SEA:BIK,Biak
+T-21,1,Merauke,0,SEA:MKQ,Merauke
+T-21,2,Dobo,497,SEA:DOB,Dobo
+T-21,3,Elat,104,SEA:STA,Selat Lampa
+T-21,4,Tual,26,SEA:TUA,Tual
+T-21,5,Kaimana,136,SEA:KNG,Kaimana
+T-21,6,Biak,618,SEA:BIK,Biak
+T-21,7,Serui,108,SEA:ZRI,Serui
+T-21,8,Nabire,114,SEA:NBX,Nabire
+T-21,9,Elat,687,SEA:STA,Selat Lampa
+T-21,10,Merauke,529,SEA:MKQ,Merauke
+T-22,1,Kupang,0,SEA:KOE,Tenau/Kupang
+T-22,2,Waingapu,201,SEA:WGP,Waingapu
+T-22,3,Labuan Bajo,138,SEA:LBO,Labuan Bajo
+T-22,4,Merauke,1319,SEA:MKQ,Merauke
+T-22,5,Atapupu,992,SEA:AAU,Atapupu
+T-22,6,Kupang,121,SEA:KOE,Tenau/Kupang
+T-23,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+T-23,2,Wayaloar,1008,,
+T-23,3,Pulau Obi,46,,
+T-23,4,Babang,64,SEA:LBH,Babang
+T-23,5,Saketa,22,SEA:SKT,Saketa
+T-23,6,Gimea,148,,
+T-23,7,Tanjung Perak,1222,SEA:SUB,Tanjung Perak
+T-24,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+T-24,2,Piru,1026,SEA:KRT,Hatu Piru
+T-24,3,Bula,274,SEA:BUA,BULA
+T-24,4,Elat,221,SEA:STA,Selat Lampa
+T-24,5,Larat,121,SEA:LRT,Larat
+T-24,6,Tepa,152,SEA:TPA,Tepa
+T-24,7,Tanjung Perak,1056,SEA:SUB,Tanjung Perak
+T-25,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+T-25,2,Reo,507,SEA:REO,Reo
+T-25,3,Tanjung Perak,507,SEA:SUB,Tanjung Perak
+T-26,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+T-26,2,Fakfak,1264,SEA:FKQ,Fak-fak
+T-26,3,Kaimana,180,SEA:KNG,Kaimana
+T-26,4,Dobo,130,SEA:DOB,Dobo
+T-26,5,Tanjung Perak,1313,SEA:SUB,Tanjung Perak
+T-27,1,Tanjung Perak,0,SEA:SUB,Tanjung Perak
+T-27,2,Nunukan,903,SEA:NNX,Nunukan
+T-27,3,Tanjung Perak,903,SEA:SUB,Tanjung Perak

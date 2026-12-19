@@ -1,0 +1,118 @@
+portwatch_id,portwatch_name,kg_type,kg_key,kg_name,km
+port786,Nagoya,ForeignSeaPort,SEA_X_JPNGO,Nagoya (JPNGO),4.3
+port1417,Yokohama,ForeignSeaPort,SEA_X_JPYOK,Yokohama (JPYOK),4.5
+port239,Chiba,ForeignSeaPort,SEA_X_JPYOK,Yokohama (JPYOK),38.5
+port514,Tanjung Priok,SeaPort,SEA:JKT,Tg. Priok,1.9
+port1237,Surabaya,SeaPort,SEA:SUB,Tanjung Perak,0.6
+port420,Gresik,SeaPort,SEA:GRE,Gresik,2.6
+port112,Banjarmasin,SeaPort,SEA:BDJ,Banjarmasin,4.5
+port309,Dumai,SeaPort,SEA:DUM,Dumai,5.4
+port875,Palembang,SeaPort,SEA:PLM,Palembang,7.2
+port1137,Samarinda,SeaPort,SEA:SRI,Samarinda,6.2
+port102,Balikpapan,SeaPort,SEA:BPN,Balikpapan,7.7
+port1336,Makassar,SeaPort,SEA:MAK,Makasar/Makasar New Port,1.5
+port881,Panjang,SeaPort,SEA:PNJ,Panjang,3.2
+port1178,Sekupang,SeaPort,SEA:BTM,Batu Ampar/Batam,6.1
+port114,Banten,SeaPort,SEA:BTN,Banten,1.5
+port1271,Tanjung Sekong,SeaPort,SEA:BGA,Bojonegara,9.0
+port925,Pontianak,SeaPort,SEA:PNK,Dwikora Pontianak,5.3
+port139,Belawan,SeaPort,SEA:BLW,Belawan,1.1
+port1179,Semarang,SeaPort,SEA:SRG,Tanjung Emas,1.1
+port1281,Teluk Bayur,SeaPort,SEA:TBR,Teluk Bayur,3.2
+port1273,Tanjunguban,SeaPort,SEA:TAN,TANJUNG UBAN,2.5
+port156,Bontang LNG Terminal,SeaPort,SEA:BXT,Tanjung Laut,2.0
+port1268,Tanjung Geren,SeaPort,SEA:BTN,Banten,7.7
+port151,Bitung,SeaPort,SEA:BIT,Bitung,2.0
+port731,Merak Mas Terminal,SeaPort,SEA:BGA,Bojonegara,3.0
+port42,"Ambon, Molucas",SeaPort,SEA:AMQ,Ambon,1.9
+port245,Cilacap,SeaPort,SEA:CXP,Tanjung Intan,5.5
+port41,Amamapare,SeaPort,SEA:PMK,Pomako,3.8
+port558,Kendari,SeaPort,SEA:KDI,Kendari/Bungkutoko,0.7
+port1138,Sampit,SeaPort,SEA:SMQ,Sampit,4.0
+port297,Donggala,SeaPort,SEA:PTL,Pantoloan,5.0
+port595,Kota Baru,SeaPort,SEA:KBU,Kota Baru,1.0
+port893,Pelabuhan Tanjung Wangi,SeaPort,SEA:BJU,Tanjung Wangi,1.4
+port609,Kupang,SeaPort,SEA:KOE,Tenau/Kupang,0.4
+port44,Ampenan,SeaPort,SEA:LBR,Lembar,7.3
+port1224,Stagen,SeaPort,SEA:KBU,Kota Baru,12.5
+port1270,Tanjung Sangata,SeaPort,SEA:SGQ,Sangatta,0.1
+port1061,Pulau Baai,SeaPort,SEA:BKS,Pulau Baai,1.8
+port128,Baubau,SeaPort,SEA:BAU,Bau-Bau/Murhum,4.1
+port696,Manokwari Road,SeaPort,SEA:MKW,Manokwari,5.7
+port2156,Padang,SeaPort,SEA:LKO,Labuan Amuk/Tanahampo,0.8
+port869,PLTU Semen Tonasa,SeaPort,SEA:BIR,Biringkasi,0.5
+port246,Cirebon,SeaPort,SEA:CBN,Cirebon,3.4
+port1287,Tg. Sorong,SeaPort,SEA:SOQ,Sorong,0.4
+port2474,Tual,SeaPort,SEA:TUA,Tual,0.5
+port516,Jayapura,SeaPort,SEA:DJJ,Jayapura,1.2
+port407,Gorontalo,SeaPort,SEA:GTO,Gorontalo,0.5
+port2300,PLTU Nagan Raya,SeaPort,SEA:MEQ,Meulaboh,8.1
+port651,Lingkas,SeaPort,SEA:TRK,Tarakan,0.5
+port1267,Tanjung Benete,SeaPort,SEA:BEN,Benete,1.0
+port732,Merauke,SeaPort,SEA:MKQ,Merauke,0.3
+port722,Maumere,SeaPort,SEA:MOF,Maumere/Lorens Say,2.7
+port2472,Ternate,SeaPort,SEA:ASM,Armada Semut Mangga Dua,1.5
+port1377,Waingapu,SeaPort,SEA:WGP,Waingapu,0.2
+port1272,Tanjung Redeb,SeaPort,SEA:TRE,Tanjung Redep,1.3
+port2153,Karimun,SeaPort,SEA:MLO,Malarko,8.6
+port2159,Kuala Tanjung,SeaPort,SEA:KTJ,Kuala Tanjung,1.5
+port2158,Pulau Sambu,SeaPort,SEA:SMU,Pulau Sambu,0.6
+port2163,Luwuk,SeaPort,SEA:LUW,Luwuk,1.4
+port152,Blanglancang,SeaPort,SEA:LSW,Lhokseumawe,3.1
+port2447,Kumai,SeaPort,SEA:KUM,Kumai,2.1
+port2293,Biak,SeaPort,SEA:BIK,Biak,0.0
+port325,Ende,SeaPort,SEA:IPI,Ippi,1.1
+port886,Parepare,SeaPort,SEA:PAP,Pare-pare/Nusantara,1.3
+port1262,Tanah Merah,SeaPort,SEA:THR,TANA PASER,10.5
+port2155,Sungai Pakning,SeaPort,SEA:SEQ,Sungai Pakning,3.5
+port1198,Sibolga,SeaPort,SEA:SLG,Sibolga,0.9
+port77,Atapupu,SeaPort,SEA:AAU,Atapupu,0.2
+port2380,Donggi Senoro LNG Terminal,SeaPort,SEA:TQG,Tangkiang,5.3
+port549,Kasim Terminal,SeaPort,SEA:SET,Seget,11.0
+port1337,Uleelheue,SeaPort,SEA:MLH,Malahayati,0.1
+port923,Pomalaa,SeaPort,SEA:KOL,Kolaka,8.6
+port2160,Bula,SeaPort,SEA:BLA,Bula,7.3
+port2162,Amurang,SeaPort,SEA:TZD,AMURANG,9.0
+port2157,Sabang,SeaPort,SEA:SBG,Sabang,0.6
+port2461,Pulau Bunyu,SeaPort,SEA:BYQ,Pulau Bunyu,0.3
+port2154,Muntok,SeaPort,SEA:MUO,Muntok,0.9
+port1188,Shanghai,ForeignSeaPort,SEA_X_CNSHA,Shanghai (CNSHA),27.0
+port824,Ningbo,ForeignSeaPort,SEA_X_CNNGB,Ningbo (CNNGB),31.6
+port1297,Tianjin Xin Gang,ForeignSeaPort,SEA_X_CNTSN,Tianjin (CNTSN),5.3
+port1069,Qingdao Port,ForeignSeaPort,SEA_X_CNTAO,Qingdao (CNTAO),15.2
+port79,Auckland,ForeignSeaPort,SEA_X_NZAKL,Auckland (NZAKL),0.6
+port1114,Rotterdam,ForeignSeaPort,SEA_X_NLRTM,Rotterdam (NLRTM),15.7
+port174,Brisbane,ForeignSeaPort,SEA_X_AUBNE,Brisbane (AUBNE),7.4
+port729,Melbourne,ForeignSeaPort,SEA_X_AUMEL,Melbourne (AUMEL),2.6
+port744,Jebel Ali,ForeignSeaPort,SEA_X_AEJEA,Jebel Ali (AEJEA),3.5
+port306,Dubai,ForeignSeaPort,SEA_X_AEJEA,Jebel Ali (AEJEA),37.1
+port518,Jeddah,ForeignSeaPort,SEA_X_SAJED,Jeddah (SAJED),4.2
+port694,Manila,ForeignSeaPort,SEA_X_PHMNL,Manila (PHMNL),11.6
+port970,Port Moresby,ForeignSeaPort,SEA_X_PGPOM,Port Moresby (PGPOM),7.7
+port1197,Laem Chabang,ForeignSeaPort,SEA_X_THLCH,Laem Chabang (THLCH),1.9
+port2036,Siam Seaport,ForeignSeaPort,SEA_X_THLCH,Laem Chabang (THLCH),4.1
+port434,Hai Phong,ForeignSeaPort,SEA_X_VNHPH,Haiphong (VNHPH),7.3
+port903,Cai Mep,ForeignSeaPort,SEA_X_VNVUT,Vung Tau (VNVUT),24.3
+port541,Kaohsiung,ForeignSeaPort,SEA_X_TWKHH,Kaohsiung (TWKHH),10.3
+port241,Chittagong,ForeignSeaPort,SEA_X_BDCGP,Chittagong (BDCGP),6.1
+port543,Karachi,ForeignSeaPort,SEA_X_PKKHI,Karachi (PKKHI),7.8
+port775,Muhammad Bin Qasim,ForeignSeaPort,SEA_X_PKKHI,Karachi (PKKHI),39.9
+port474,Hong Kong,ForeignSeaPort,SEA_X_HKHKG,Hong Kong (HKHKG),8.7
+port254,Colombo,ForeignSeaPort,SEA_X_LKCMB,Colombo (LKCMB),2.3
+port774,Muara,ForeignSeaPort,SEA_X_BNMUA,Muara (BNMUA),3.0
+port776,Mumbai-Jawaharlal Nehru (Nhava Sheva),ForeignSeaPort,SEA_X_INNSA,Jawaharlal Nehru Port (INNSA),6.0
+port1201,Singapore,ForeignSeaPort,SEA_X_SGSIN,Singapore (SGSIN),14.4
+port1182,Serangoon Harbor,ForeignSeaPort,SEA_X_SGSIN,Singapore (SGSIN),26.1
+portfso161,Singapore - Offshore Oil Terminal 1,ForeignSeaPort,SEA_X_MYTPP,Tanjung Pelepas (MYTPP),13.7
+port960,Port Klang,ForeignSeaPort,SEA_X_MYPKG,Port Kelang (MYPKG),5.8
+port1269,Tanjung Pelepas,ForeignSeaPort,SEA_X_MYTPP,Tanjung Pelepas (MYTPP),0.7
+port523,Johor,ForeignSeaPort,SEA_X_SGSIN,Singapore (SGSIN),26.1
+port2189,Pengerang,ForeignSeaPort,SEA_X_SGSIN,Singapore (SGSIN),38.3
+port1062,Penang,ForeignSeaPort,SEA_X_MYPEN,Penang (MYPEN),10.7
+portfso119,Malaysia - Offshore Oil Terminal 5,ForeignSeaPort,SEA_X_MYTPP,Tanjung Pelepas (MYTPP),11.4
+port1164,Port of Sabah,ForeignSeaPort,SEA_X_MYBKI,Kota Kinabalu (MYBKI),13.7
+port604,Kuching,ForeignSeaPort,SEA_X_MYKCH,Kuching (MYKCH),2.0
+port1360,Victoria,ForeignSeaPort,SEA_X_BNMUA,Muara (BNMUA),32.5
+port596,Kota Kinabalu,ForeignSeaPort,SEA_X_MYBKI,Kota Kinabalu (MYBKI),3.6
+port1065,Busan,ForeignSeaPort,SEA_X_KRPUS,Pusan (KRPUS),8.9
+port446,Hamburg,ForeignSeaPort,SEA_X_DEHAM,Hamburg (DEHAM),3.5

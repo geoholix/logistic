@@ -1,0 +1,25 @@
+kek,province,type,lat,lon,nearest_seaport_key,nearest_seaport,km
+KEK Arun Lhokseumawe,Aceh,industri,5.218,97.08,SEA:LSW,Lhokseumawe,5.2
+KEK Sei Mangkei,Sumatera Utara,industri & pariwisata,3.149,99.333,SEA:KTJ,Kuala Tanjung,29.1
+KEK Galang Batang,Kepulauan Riau,industri,1.03,104.6,SEA:KID,SEI KOLAK KIJANG,18.9
+KEK Batam Aero Technic,Kepulauan Riau,industri,1.121,104.118,SEA:BTM,Batu Ampar/Batam,14.0
+KEK Nongsa,Kepulauan Riau,industri (digital park & pariwisata),1.195,104.11,SEA:BTM,Batu Ampar/Batam,12.7
+KEK Tanjung Sauh,Kepulauan Riau,manufaktur,1.17,104.2,SEA:TAN,TANJUNG UBAN,10.6
+KEK Pariwisata Kesehatan Internasional Batam,Kepulauan Riau,pariwisata (kesehatan),1.13,104.05,SEA:BTM,Batu Ampar/Batam,6.8
+KEK Tanjung Kelayang,Kep. Bangka Belitung,pariwisata,-2.56,107.67,SEA:TJQ,Tanjung Pandan,20.9
+KEK Tanjung Lesung,Banten,pariwisata,-6.48,105.66,SEA:LAJ,Labuhan,22.3
+KEK Edukasi Teknologi dan Kesehatan Internasional Banten,Banten,edukasi/teknologi/kesehatan,-6.25,106.62,SEA:SKE,Sunda Kelapa,25.6
+KEK Lido,Jawa Barat,pariwisata,-6.73,106.81,SEA:PRA,Palabuhan Ratu,41.4
+KEK Kendal,Jawa Tengah,industri,-6.93,110.24,SEA:KDL,Kendal,5.4
+KEK Industropolis Batang,Jawa Tengah,manufaktur logistik properti (terpadu),-6.93,109.86,SEA:BTG,Batang,13.6
+KEK Gresik (JIIPE),Jawa Timur,industri,-7.07,112.53,SEA:GRE,Gresik,17.4
+KEK Singhasari,Jawa Timur,pariwisata,-7.89,112.66,SEA:PAZ,Pasuruan,40.6
+KEK Sanur,Bali,kesehatan & pariwisata,-8.68,115.26,SEA:BOA,Benoa,8.9
+KEK Kura-Kura Bali,Bali,pariwisata & industri kreatif,-8.72,115.23,SEA:BOA,Benoa,3.4
+KEK Mandalika,Nusa Tenggara Barat,pariwisata,-8.89,116.30,SEA:LBR,Lembar,30.7
+KEK Setangga,Kalimantan Selatan,manufaktur,-3.47,115.98,SEA:KBU,Kota Baru,37.6
+KEK Maloy Batuta Trans Kalimantan,Kalimantan Timur,industri,0.73,117.97,SEA:MAY,Maloy,20.9
+KEK Palu,Sulawesi Tengah,industri,-0.79,119.85,SEA:PTL,Pantoloan,1.5
+KEK Bitung,Sulawesi Utara,industri,1.47,125.20,SEA:BIT,Bitung,3.5
+KEK Likupang,Sulawesi Utara,pariwisata,1.67,125.07,SEA:LUG,Pelabuhan Likupang,1.1
+KEK Sorong,Papua Barat Daya,industri,-0.84,131.30,SEA:SOQ,Sorong,7.4
