@@ -1,0 +1,373 @@
+{
+  "about": "Departure schedules for the arrival-date simulation (app/main.js simulateSchedule). Times are local wall-clock in WIB (UTC+7); Malaysia and Singapore are UTC+8 (+1 h). A service matches a leg when every entry of 'match' (alternatives separated by |) occurs in the leg's from or to name, case-insensitive, in either direction. Legs with no matching service use 'defaults'. 'assumed' = frequency or times not published; replace with operator timetables when available.",
+  "updated": "2026-12-19",
+  "truck": {
+    "dayStart": "06:00",
+    "driveHoursPerDay": 8,
+    "twoDriverHoursPerDay": 16,
+    "source": "UU 22/2009 art. 90 and Kemnaker (Oct 2025): commercial drivers max 8 h/day (12 h in certain conditions); two drivers required beyond that",
+    "dayEnd": "22:00"
+  },
+  "defaults": {
+    "RAIL": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "times": [
+        "21:00"
+      ],
+      "cutoffH": 6,
+      "arrivalH": 6,
+      "transshipH": 6,
+      "assumed": true,
+      "note": "one departure a day"
+    },
+    "SEA_DOM": {
+      "days": [
+        2,
+        5
+      ],
+      "times": [
+        "18:00"
+      ],
+      "cutoffH": 24,
+      "arrivalH": 24,
+      "transshipH": 24,
+      "assumed": true,
+      "note": "domestic liner, twice a week"
+    },
+    "SEA_HUB": {
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "times": [
+        "18:00"
+      ],
+      "cutoffH": 24,
+      "arrivalH": 24,
+      "transshipH": 24,
+      "assumed": true,
+      "note": "Indonesia - Singapore / Malaysia feeders, 2-4 direct sailings a week"
+    },
+    "SEA_INTL": {
+      "days": [
+        4
+      ],
+      "times": [
+        "18:00"
+      ],
+      "cutoffH": 48,
+      "arrivalH": 24,
+      "transshipH": 24,
+      "assumed": true,
+      "note": "deep-sea / intra-Asia liner, weekly"
+    },
+    "AIR": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "times": [
+        "10:00"
+      ],
+      "cutoffH": 6,
+      "arrivalH": 4,
+      "transshipH": 4,
+      "assumed": true,
+      "note": "one domestic cargo-capable flight a day"
+    },
+    "AIR_INTL": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "times": [
+        "09:00",
+        "21:00"
+      ],
+      "cutoffH": 6,
+      "arrivalH": 6,
+      "transshipH": 6,
+      "assumed": true,
+      "note": "two international flights a day"
+    },
+    "FERRY": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "times": [
+        "00:00",
+        "02:00",
+        "04:00",
+        "06:00",
+        "08:00",
+        "10:00",
+        "12:00",
+        "14:00",
+        "16:00",
+        "18:00",
+        "20:00",
+        "22:00"
+      ],
+      "cutoffH": 1,
+      "arrivalH": 0.5,
+      "transshipH": 1,
+      "assumed": true,
+      "note": "ASDP crossings every 2 h"
+    }
+  },
+  "services": [
+    {
+      "id": "kalog-1-2",
+      "mode": "RAIL",
+      "name": "KA Kalog 1 & 2 (KAI Logistik)",
+      "match": [
+        "lagoa",
+        "kalimas"
+      ],
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "times": [
+        "20:00"
+      ],
+      "cutoffH": 6,
+      "arrivalH": 6,
+      "assumed": true,
+      "assumedPart": "departure time",
+      "source": "KAI Logistik: Kalog 1 & 2 daily round trips Sungai Lagoa - Kalimas (KAI Logistik meeting 7 Dec 2026)"
+    },
+    {
+      "id": "kalog-3",
+      "mode": "RAIL",
+      "name": "KA Kalog 3 (KAI Logistik)",
+      "match": [
+        "klari",
+        "kalimas"
+      ],
+      "everyDays": 2,
+      "anchor": "2025-03-13",
+      "times": [
+        "20:00"
+      ],
+      "cutoffH": 6,
+      "arrivalH": 6,
+      "assumed": true,
+      "assumedPart": "departure time",
+      "source": "swa.co.id: KA Kalog 3 since 13 Mar 2025 every two days, Sungai Lagoa - Klari - Kalimas"
+    },
+    {
+      "id": "ka-ronggo",
+      "mode": "RAIL",
+      "name": "KA Ronggo (KAI Logistik)",
+      "match": [
+        "lagoa",
+        "ronggo|tawang|semarang"
+      ],
+      "everyDays": 2,
+      "anchor": "2026-05-20",
+      "times": [
+        "20:00"
+      ],
+      "cutoffH": 6,
+      "arrivalH": 6,
+      "assumed": true,
+      "assumedPart": "departure time and phase",
+      "source": "goodnewsfromindonesia.id (20 May 2026): KA Ronggo Sungai Lagoa - Ronggowarsito every two days, 25 flat wagons"
+    },
+    {
+      "id": "ktmb-kempas-pgu",
+      "mode": "RAIL",
+      "name": "KTMB Kempas Baru - Pasir Gudang",
+      "match": [
+        "kempas",
+        "pasir gudang"
+      ],
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "times": [
+        "01:00",
+        "05:00",
+        "09:00",
+        "13:00",
+        "17:00",
+        "21:00"
+      ],
+      "cutoffH": 4,
+      "arrivalH": 4,
+      "assumed": true,
+      "assumedPart": "departure times",
+      "source": "Malay Mail (9 May 2025): cargo train frequency raised to six trips a day"
+    },
+    {
+      "id": "ktmb-landbridge",
+      "mode": "RAIL",
+      "name": "KTMB ITT landbridge",
+      "match": [
+        "port klang",
+        "padang besar|butterworth|ipoh"
+      ],
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "times": [
+        "22:00"
+      ],
+      "cutoffH": 8,
+      "arrivalH": 6,
+      "assumed": true,
+      "assumedPart": "weekdays and departure time",
+      "source": "KTMB MMC Cargo: block trains running 5 days a week (varies with demand)"
+    },
+    {
+      "id": "sub-sin-sea",
+      "mode": "SEA",
+      "name": "Surabaya - Singapore feeders (e.g. PIL SSE)",
+      "match": [
+        "perak|surabaya",
+        "singapore|sgsin"
+      ],
+      "days": [
+        1,
+        4
+      ],
+      "times": [
+        "18:00"
+      ],
+      "cutoffH": 24,
+      "arrivalH": 24,
+      "assumed": true,
+      "assumedPart": "sailing days",
+      "source": "PIL Singapore Surabaya Express (weekly, since Apr 2022); forwarders report 2-4 direct sailings a week"
+    },
+    {
+      "id": "id-china-sea",
+      "mode": "SEA",
+      "name": "Jakarta/Surabaya - Shanghai/Ningbo (APL CS8, CULines CN1)",
+      "match": [
+        "priok|perak",
+        "shanghai|ningbo|cnsha|cnngb"
+      ],
+      "days": [
+        2,
+        6
+      ],
+      "times": [
+        "18:00"
+      ],
+      "cutoffH": 48,
+      "arrivalH": 24,
+      "assumed": true,
+      "assumedPart": "sailing days",
+      "source": "Seatrade Maritime: APL CS8 weekly (Shanghai - Ningbo - Shekou - Jakarta - Surabaya) and CULines CN1 weekly"
+    },
+    {
+      "id": "sub-sin-air",
+      "mode": "AIR",
+      "name": "SUB - SIN flights",
+      "match": [
+        "(sub)",
+        "(sin)"
+      ],
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "times": [
+        "07:00",
+        "13:00",
+        "19:00"
+      ],
+      "cutoffH": 5,
+      "arrivalH": 4,
+      "assumed": true,
+      "assumedPart": "flight times",
+      "source": "Daily SUB - SIN flights (several carriers)"
+    },
+    {
+      "id": "cgk-sin-air",
+      "mode": "AIR",
+      "name": "CGK - SIN flights",
+      "match": [
+        "(cgk)",
+        "(sin)"
+      ],
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "times": [
+        "06:00",
+        "09:00",
+        "12:00",
+        "15:00",
+        "18:00",
+        "21:00"
+      ],
+      "cutoffH": 5,
+      "arrivalH": 4,
+      "assumed": true,
+      "assumedPart": "flight times",
+      "source": "Many daily CGK - SIN flights (trunk route)"
+    }
+  ],
+  "transit": {
+    "seaKmh": 30,
+    "airKmh": 750,
+    "airTaxiH": 0.75,
+    "customsSeaH": 48,
+    "customsAirH": 12,
+    "note": "international legs: sailing/flight time from km; customs on the arrival side of a border-crossing leg, overlapping discharge (SupplyChain config/intl_params.csv)"
+  }
+}

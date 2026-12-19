@@ -4,7 +4,8 @@
 Solves a route on Multimodal_ND with one of the travel modes T1-T6 and returns
   - routes : route line with total km, hours, Rp/ton, Rp total, GenCost
   - legs   : the mode chain (ROAD > FERRY > ROAD ...) with km / minutes / cost per leg
-Stops snap to ROAD edges only (terminals are reached through connector edges).
+Stops snap to ROAD edges in Indonesia and to CITY stubs at the 45 foreign gateways (terminals are reached
+through connector / access edges).
 """
 import arcpy
 
@@ -71,8 +72,10 @@ class SolveMultimodalRoute(object):
         route = arcpy.nax.Route(ND)
         route.travelMode = arcpy.nax.GetTravelModes(ND)[mode_name]
         route.accumulateAttributeNames = ["Minutes", "Kilometers", "CostRp", "GenCost"]
-        route.searchQuery = [["Edges", "mode = 'ROAD'"]]
-        route.searchTolerance = 25
+        # Indonesian stops snap to ROAD; stops abroad snap to the zero-cost CITY stub of a foreign gateway
+        # (SupplyChain Phase 3, scripts 16-18). 50 km so a city-centre point abroad reaches its gateway.
+        route.searchQuery = [["Edges", "mode IN ('ROAD','CITY')"]]
+        route.searchTolerance = 50
         route.searchToleranceUnits = arcpy.nax.DistanceUnits.Kilometers
         route.returnRouteEdges = True
         route.routeShapeType = arcpy.nax.RouteShapeType.TrueShape

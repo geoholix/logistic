@@ -1,0 +1,40 @@
+trayek,home_port,n_calls,round_trip_nm,ports_of_call
+H-1,Tanjung Perak,4,2286,Tanjung Perak > Makassar > Tahuna > Tanjung Perak
+H-2,Tanjung Perak,5,2191,Tanjung Perak > Makassar > Bobong (Taliabu) > Malbufa (Sula) > Tanjung Perak
+H-3,Tanjung Priok,3,1124,Tanjung Priok > Teluk Bayur > Tanjung Priok
+H-4,Tanjung Perak,3,2718,Tanjung Perak > Sorong > Tanjung Perak
+H-5,Tanjung Perak,3,1430,Tanjung Perak > Kupang > Tanjung Perak
+S-1,Bitung,5,457,Bitung > Ulu Siau/Tagulandang > Tahuna > Lirung/Melonguane > Bitung
+S-2A,Makassar,5,743,Makassar > Ereke > Raha > Sikeli > Makassar
+S-2B,Makassar,4,1125,Makassar > Bungku > Kolonodale > Makassar
+S-3,Teluk Bayur,5,1165,Teluk Bayur > Gunung Sitoli > Sinabang > Pulau Baai > Teluk Bayur
+S-4,Sorong,5,1258,Sorong > Oransbari > Waren > Sarmi > Sorong
+S-5A,Kupang,4,283,Kupang > Rote > Sabu > Kupang
+S-5B,Kupang,5,988,Kupang > Larantuka > Lewoleba > Kalabahi > Kupang
+T-1,Tanjung Priok,6,2542,Tanjung Priok > Patimban > Lhokseumawe > Malahayati > Patimban > Tanjung Priok
+T-2,Tanjung Priok,12,1912,Tanjung Priok > Patimban > Kijang > Letung > Tarempa > Selat Lampa > Subi > Serasan > Midai > Kijang > Patimban > Tanjung Priok
+T-3,Makassar,5,1658,Makassar > Anggrek > Nunukan > Tarakan > Makassar
+T-4,Bitung,7,751,Bitung > Pagimana > Bunta > Mantangisi > Ampana > Parigi > Bitung
+T-5,Tanjung Perak,5,3639,Tanjung Perak > Wasior > Nabire > Serui > Tanjung Perak
+T-6,Tanjung Perak,6,2662,Tanjung Perak > Jailolo > Tidore > Gita > Weda > Tanjung Perak
+T-7,Tanjung Perak,5,3631,Tanjung Perak > Merauke > Agats > Pomako > Tanjung Perak
+T-8,Tanjung Perak,6,1954,Tanjung Perak > Kisar > Letti > Moa > Damer > Tanjung Perak
+T-9,Tanjung Perak,6,2833,Tanjung Perak > Makassar > Maba > Galela > Morotai > Tanjung Perak
+T-10,Tanjung Perak,4,1821,Tanjung Perak > Wanci > Namrole > Tanjung Perak
+T-11,Tanjung Perak,4,2677,Tanjung Perak > Saumlaki > Dobo > Tanjung Perak
+T-12,Tanjung Perak,4,867,Tanjung Perak > Badas > Bima > Tanjung Perak
+T-13,Tanjung Perak,3,1708,Tanjung Perak > Tarakan > Tanjung Perak
+T-14,Tanjung Perak,3,1984,Tanjung Perak > Namlea > Tanjung Perak
+T-15,Biak,9,492,Biak > Teba > Bagusa > Trimuris > Kasonaweja > Teba > Biak > Brumsi > Biak
+T-16,Merauke,6,1038,Merauke > Kimaam > Moor > Bade > Gantentiri > Merauke
+T-17,Merauke,7,1084,Merauke > Atsy > Agats > Atsy > Senggo > Atsy > Merauke
+T-18,Timika,9,1220,Pomako > Atsy > Eci > Atsy > Ewer > Agats > Sawaerma > Mamugu > Pomako
+T-19,Timika,12,614,Pomako > Agats > Warse > Yosakor > Agats > Ayam > Katew > Agats > Yurfi > Komor > Agats > Pomako
+T-20,Biak,4,252,Biak > Manokwari > Numfor > Biak
+T-21,Merauke,10,2819,Merauke > Dobo > Elat > Tual > Kaimana > Biak > Serui > Nabire > Elat > Merauke
+T-22,Kupang,6,2771,Kupang > Waingapu > Labuan Bajo > Merauke > Atapupu > Kupang
+T-23,Tanjung Perak,7,2510,Tanjung Perak > Wayaloar > Pulau Obi > Babang > Saketa > Gimea > Tanjung Perak
+T-24,Tanjung Perak,7,2850,Tanjung Perak > Piru > Bula > Elat > Larat > Tepa > Tanjung Perak
+T-25,Tanjung Perak,3,1014,Tanjung Perak > Reo > Tanjung Perak
+T-26,Tanjung Perak,5,2887,Tanjung Perak > Fakfak > Kaimana > Dobo > Tanjung Perak
+T-27,Tanjung Perak,3,1806,Tanjung Perak > Nunukan > Tanjung Perak

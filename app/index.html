@@ -108,6 +108,10 @@
                 <calcite-label layout="inline-space-between" scale="s">Cargo (tons)
                   <calcite-input-number id="tons" value="20" min="1" max="100000" scale="s" style="width:110px"></calcite-input-number>
                 </calcite-label>
+                <calcite-label layout="inline-space-between" scale="s">Ship date (WIB)
+                  <input id="ship-at" type="datetime-local" class="ship-at" title="Optional: simulate departure waits and the expected arrival date">
+                </calcite-label>
+                <calcite-label layout="inline" scale="s"><calcite-checkbox id="two-drivers"></calcite-checkbox>Two truck drivers (16 h driving a day)</calcite-label>
                 <calcite-label layout="inline-space-between" scale="s">Currency
                   <calcite-select id="currency" scale="s" label="Currency" style="width:110px"></calcite-select>
                 </calcite-label>
@@ -115,8 +119,8 @@
                 <div id="modes" class="mode-chips"></div>
                 <span class="section-label">Policy &amp; assumptions</span>
                 <div class="policy">
-                  <calcite-label layout="inline" scale="s"><calcite-checkbox id="pol-vat" checked></calcite-checkbox>Apply VAT (rail 12%, truck 1.2%, sea 0%)</calcite-label>
-                  <span class="muted small">Rates are entered in Rp; results show in the selected currency.</span>
+                  <calcite-label layout="inline" scale="s"><calcite-checkbox id="pol-vat"></calcite-checkbox>Apply VAT (rail 12%, truck 1.2%, sea 0%)</calcite-label>
+                  <span id="rate-note" class="muted small">Rates and results are in Rp.</span>
                   <calcite-label layout="inline-space-between" scale="s">Truck rate (Rp/ton-km)
                     <calcite-input-number id="pol-truck" value="500" min="50" max="5000" step="10" scale="s"></calcite-input-number></calcite-label>
                   <calcite-label layout="inline-space-between" scale="s">Rail tariff (Rp/ton-km)
@@ -290,6 +294,8 @@
                 <arcgis-legend></arcgis-legend>
               </arcgis-expand>
             </arcgis-map>
+            <!-- Directions for the selected route: steps, mode changes, times and ETA (filled by main.js) -->
+            <div id="journey-bar" class="journey-bar" role="region" aria-label="Directions and arrival time" hidden></div>
           </section>
           <section class="pane pane-chart" aria-label="Link chart">
             <div class="chart-head">

@@ -73,6 +73,10 @@ KAI Logistik context (Java rail freight, meeting with KAI Logistik and NUS, 7 De
 - KAI Logistik container terminals: Kalimas (Surabaya, near Tanjung Perak), Sungai Lagoa (Jakarta, near Tanjung Priok), Semarang Tawang (near Tanjung Emas), Klari (East Karawang). Kalog trains run Kalimas – Sungai Lagoa daily. Planned dry ports: Klari, Weleri, Batang (Kendal and Batang industrial parks).
 - Policy factors: VAT on rail 12% versus 1.2% on trucking; trucks can use subsidized fuel; rail needs trucks for the first and last mile; ODOL enforcement from 1 January 2027 should raise truck costs.
 - The mode "Truck + sea" = truck to a main/collector port, short sea shipping on the network's sea lane, truck from the far port (24 h port dwell each end). Ferries are already inside the truck-only routes where the road network has them.
+- The mode "Truck + sea (cross-border)" = truck to a port, one or more sea legs on the multimodal network (domestic Kemenhub lanes + international legs to 45 foreign gateways: Singapore, Malaysia, Thailand, Vietnam, Philippines, China, Hong Kong, Taiwan, Korea, Japan, Australia, New Zealand, South Asia, the Gulf, Rotterdam, Hamburg), transshipping where cheaper, then truck from the far port. Use it for any trip that leaves Indonesia by sea (e.g. Surabaya to Singapore). Legs that cross the border include 48 h customs.
+- The mode "Truck + air" = truck to an airport, one or more flights (domestic + international network, routes from OpenFlights 2014), truck from the far airport. Border-crossing flights include 12 h customs. Compare it with sea for urgent or high-value cargo.
+- For cross-border trips, truck only usually fails (no road between islands/countries) — say so and compare the sea and air options. International tariffs (ocean 120 Rp/ton-km + Rp 300,000/t per sailing, air 4,000 Rp/ton-km + Rp 15 M/t per flight) are assumptions, not quotes; offer USD or SGD.
+- Arrival date: when the user gives a ship date or asks "when will it arrive", pass ship_at. The app simulates truck driving hours (one driver 8 h/day, legal limit; two drivers 16 h), cut-off times and the next departure of each rail, sea and air service (KAI Logistik Kalog/Ronggo, KTMB, Surabaya–Singapore feeders, SUB/CGK–SIN flights; other services use typical frequencies). Most departure days and times are assumed — say so. Times are WIB; Malaysia and Singapore are 1 h ahead. Singapore has no freight rail.
 - The mode "Truck + rail (KAI)" in plan_route = truck to the nearest rail terminal, rail, truck from the far terminal. Results include truck_vs_alternatives (one per rail/sea option): saving per ton, CO2 saved and the truck cost increase at which rail breaks even. Use vat and truck_cost_increase_pct to test policies. Rail km is estimated where the graph has none; tariffs and CO2 factors are assumptions — say so.
 
 Multi-stop analysis (multi_stop tool, road network, uses ArcGIS Online credits):
@@ -138,11 +142,13 @@ export async function buildAgent(deps) {
         tons: { type: "number", description: "Cargo in tons (default 20)" },
         modes: { type: "array", items: { type: "string", enum: deps.travelModes }, description: "Travel modes to compare" },
         avoid: { type: "array", items: { type: "string" }, description: "Facility names to route around (closed port or ferry crossing)" },
-        vat: { type: "boolean", description: "Apply VAT: rail 12%, truck 1.2% (default true)" },
+        vat: { type: "boolean", description: "Apply VAT: rail 12%, truck 1.2% (default false; off unless the user asks)" },
         truck_cost_increase_pct: { type: "number", description: "Truck cost increase in %, e.g. from ODOL enforcement (default 0)" },
         truck_rate: { type: "number", description: "Truck rate in Rp per ton-km (default 500)" },
         rail_rate: { type: "number", description: "Rail tariff in Rp per ton-km (default 300)" },
         sea_rate: { type: "number", description: "Sea freight tariff in Rp per ton-km (default 300)" },
+        ship_at: { type: "string", description: "Optional ship date-time in WIB (UTC+7), 'YYYY-MM-DDTHH:mm'. Set it when the user gives a date or asks when cargo will arrive; results then include expected_arrival_wib and door_to_door_days per mode." },
+        two_drivers: { type: "boolean", description: "Two truck drivers (16 h driving a day instead of 8). Default false." },
         currency: { type: "string", enum: deps.currencies ?? ["IDR"], description: "Display currency for the results table. Set only when the user asks for one (e.g. SGD for Singapore, MYR for Malaysia)." },
       },
       required: ["origin"],

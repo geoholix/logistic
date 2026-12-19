@@ -331,8 +331,40 @@ function applyCurrency(code) {
   const sel = document.getElementById("currency");
   if (sel && sel.value !== code) sel.value = code;
   onCurrencyChange(currency);
+  showRates();
   return true;
 }
+
+// Tariff inputs are shown and typed in the selected currency but kept in Rp, since all costing is in IDR.
+const RATE_INPUTS = { "pol-truck": "Truck rate", "pol-rail": "Rail tariff", "pol-sea": "Sea tariff" };
+const rateRp = {}; // input id -> Rp per ton-km (index.html defaults are in Rp)
+const sig4 = (v) => Number(Number(v).toPrecision(4));
+function showRates() {
+  const k = currency.idrPerUnit, sym = currency.symbol;
+  for (const [id, label] of Object.entries(RATE_INPUTS)) {
+    const el = document.getElementById(id);
+    if (!el) continue;
+    rateRp[id] ??= Number(el.getAttribute("value")) || 0;
+    el.dataset.minRp ??= el.getAttribute("min");
+    el.dataset.maxRp ??= el.getAttribute("max");
+    el.min = String(sig4(el.dataset.minRp / k));
+    el.max = String(sig4(el.dataset.maxRp / k));
+    el.step = String(k === 1 ? 10 : 10 ** Math.floor(Math.log10(10 / k))); // about Rp 10 a step
+    el.value = String(k === 1 ? Math.round(rateRp[id]) : sig4(rateRp[id] / k));
+    const text = [...el.closest("calcite-label").childNodes].find((n) => n.nodeType === 3 && n.textContent.trim());
+    if (text) text.textContent = `${label} (${sym}/ton-km) `;
+  }
+  const note = document.getElementById("rate-note");
+  if (note) note.textContent = k === 1 ? "Rates and results are in Rp."
+    : `Rates and results are in ${currency.code}, converted at Rp ${Math.round(k).toLocaleString("en-US")} per ${currency.code} (indicative).`;
+}
+/** Set a tariff given in Rp per ton-km (the AI assistant passes Rp). */
+function setRateRp(id, rp) { rateRp[id] = Number(rp); showRates(); }
+for (const id of Object.keys(RATE_INPUTS)) document.getElementById(id)?.addEventListener("calciteInputNumberChange", (e) => {
+  const v = Number(e.target.value);
+  if (Number.isFinite(v) && v > 0) rateRp[id] = v * currency.idrPerUnit;
+});
+showRates();
 /** Plain number in the selected currency (for the AI assistant). */
 const toCurrency = (idr) => (idr == null ? null : Math.round((idr / currency.idrPerUnit) * 100) / 100);
 const statusEl = $("status-chip");
@@ -429,6 +461,7 @@ view.goTo({ center: CONFIG.center, zoom: CONFIG.zoom }).catch(() => {});
 const routesLayer = new GraphicsLayer({ title: "Compared routes" });
 const odLayer = new GraphicsLayer({ title: "Origin & destination", listMode: "hide" });
 const focusLayer = new GraphicsLayer({ title: "Selected from link chart", listMode: "hide" });
+const journeyLayer = new GraphicsLayer({ title: "Selected route: direction and mode changes", listMode: "hide" });
 const barrierLayer = new GraphicsLayer({ title: "Avoided facilities", listMode: "hide" });
 
 // ---------------------------------------------------------------------------
@@ -478,7 +511,7 @@ if (knowledgeGraph) {
   }
   mapEl.map.add(kgLayer);
 }
-mapEl.map.addMany([routesLayer, barrierLayer, odLayer, focusLayer]);
+mapEl.map.addMany([routesLayer, journeyLayer, barrierLayer, odLayer, focusLayer]);
 
 async function queryRows(openCypherQuery, bindParameters = {}) {
   if (!knowledgeGraph) throw new Error("Knowledge graph unavailable");
@@ -1394,6 +1427,25 @@ async function trackPath(a, b) {
   return { km: Math.round(dist[t] * 10) / 10, paths: [[[a.x, a.y], ...coords, [b.x, b.y]]] };
 }
 
+// ---- Malaysian rail (KTM): shortest OSM track paths between the graph's KTMB terminals --------------
+//      (app/data/rail_paths_my.json, OpenStreetMap via Overpass, 19 Dec 2026). Singapore has no freight rail.
+let myRailP;
+function myRailPaths() {
+  myRailP ??= fetch("./data/rail_paths_my.json").then((r) => (r.ok ? r.json() : { links: [] }))
+    .then((j) => j.links.map((l) => ({ km: l.km, pts: l.path.split(";").map((t) => t.split(",").map(Number)) })))
+    .catch(() => []);
+  return myRailP;
+}
+/** Track path between two terminals from the Malaysian set (both ends within 5 km), or null. */
+async function foreignTrackPath(a, b) {
+  for (const l of await myRailPaths()) {
+    const s = { x: l.pts[0][0], y: l.pts[0][1] }, e = { x: l.pts.at(-1)[0], y: l.pts.at(-1)[1] };
+    const fwd = straightKm(a, s) < 5 && straightKm(b, e) < 5, rev = straightKm(a, e) < 5 && straightKm(b, s) < 5;
+    if (fwd || rev) return { km: l.km, paths: [[[a.x, a.y], ...(fwd ? l.pts : [...l.pts].reverse()), [b.x, b.y]]] };
+  }
+  return null;
+}
+
 async function solveTruckRail(mode, stopList, tons, barriers = [], roadBarriers = barriers) {
   if (stopList.length !== 2) throw new Error("Truck + rail compares one origin with one destination — choose \"Separate trip to each\".");
   const [o, d] = stopList;
@@ -1408,7 +1460,7 @@ async function solveTruckRail(mode, stopList, tons, barriers = [], roadBarriers 
   if (!cands.length) throw new Error(`No rail link with terminals within ${max} km of both the origin and the destination.`);
   const c = cands[0];
   const truck = (from, to) => (straightKm(from, to) < 1 ? null : solveAgol("Trucking Time", [from, to], tons, roadBarriers));
-  const [fm, lm, track] = await Promise.all([truck(o, c.a), truck(c.b, d), trackPath(c.a, c.b)]);
+  const [fm, lm, track] = await Promise.all([truck(o, c.a), truck(c.b, d), trackPath(c.a, c.b).then((t) => t ?? foreignTrackPath(c.a, c.b))]);
   // Track distance when the rail network connects the terminals; else the relation's km; else an estimate
   const railKm = Math.round((track?.km ?? c.l.km ?? straightKm(c.a, c.b) * (CONFIG.rail?.circuity ?? 1.12)) * 10) / 10;
   const railMin = (railKm / (COSTS.railSpeedKmh ?? 45)) * 60;
@@ -1421,6 +1473,7 @@ async function solveTruckRail(mode, stopList, tons, barriers = [], roadBarriers 
   legs.push({ mode: "transfer@RAIL", minutes: tr, km: 0, from_name: `RAIL access ${c.b.name}`, to_name: c.b.name });
   roadLeg(lm, `${c.b.name} rail terminal`, d.name);
   legs.forEach((l, i) => (l.seq = i + 1));
+  attachLegGeometry(legs, { fm, lm, o, d, a: c.a, b: c.b, mains: [track?.paths ?? [[[c.a.x, c.a.y], [c.b.x, c.b.y]]]], xfers: [c.a, c.b] });
   const km = legs.reduce((s, l) => s + (l.km || 0), 0);
   const minutes = legs.reduce((s, l) => s + (l.minutes || 0), 0);
   const paths = [...(fm?.geometry?.paths ?? []), ...(lm?.geometry?.paths ?? [])];
@@ -1476,6 +1529,7 @@ async function solveTruckSea(mode, stopList, tons, roadBarriers = [], closed = [
   const minutes = legs.reduce((s, l) => s + (l.minutes || 0), 0);
   const paths = [...(fm?.geometry?.paths ?? []), ...(lm?.geometry?.paths ?? [])];
   const lane = linkPath({ rec: { properties: { net_term_id: c.a.term } }, x: c.a.x, y: c.a.y }, { rec: { properties: { net_term_id: c.b.term } }, x: c.b.x, y: c.b.y });
+  attachLegGeometry(legs, { fm, lm, o, d, a: c.a, b: c.b, mains: [[lane]], xfers: [c.a, c.b] });
   return {
     mode,
     attributes: { travel_mode: mode, mode_chain: `ROAD > SEA (${c.a.name} – ${c.b.name}) > ROAD`, sea_link: `${c.a.name} – ${c.b.name}`,
@@ -1486,15 +1540,278 @@ async function solveTruckSea(mode, stopList, tons, roadBarriers = [], closed = [
   };
 }
 
-const truckRate = () => Number($("pol-truck")?.value) || COSTS.truckRpPerTonKm || RS.roadCostRpPerTonKm || 500;
-const railRate = () => Number($("pol-rail")?.value) || COSTS.railRpPerTonKm || 300;
-const seaRate = () => Number($("pol-sea")?.value) || COSTS.seaRpPerTonKm || 300;
+// ---- Cross-border sea / air: truck → port or airport → one or more sea / air legs → truck ---------------
+// Network = domestic Kemenhub sea and air legs + the international legs of SupplyChain Phase 3 (45 foreign
+// gateways in Asia Pacific, South Asia, the Gulf and Europe), exported by tools/build_intl_network.py.
+// Leg costs and times are the network's own (SupplyChain config/cost_parameters.csv): international legs carry
+// a fixed part per port call / flight, and border-crossing legs carry customs time.
+const XB = COSTS.crossBorder ?? {};
+let xNetP;
+function crossNet() {
+  xNetP ??= fetch(XB.network ?? "./data/intl_network.json")
+    .then((r) => { if (!r.ok) throw new Error("Cross-border network not found (app/data/intl_network.json) — run tools/build_intl_network.py"); return r.json(); })
+    .then((j) => {
+      const adj = { SEA: new Map(), AIR: new Map() };
+      for (const [a, b, m, km, minutes, cost, detail] of j.edges) {
+        if (!adj[m]) continue;
+        for (const [u, v] of [[a, b], [b, a]]) {
+          if (!adj[m].has(u)) adj[m].set(u, []);
+          adj[m].get(u).push({ to: v, km, minutes, cost, detail });
+        }
+      }
+      return { ...j, adj };
+    })
+    .catch((e) => { xNetP = null; throw e; });
+  return xNetP;
+}
+const xbNodeName = (net, id) => {
+  const [name, mode, , , cty] = net.nodes[id];
+  return mode === "AIR" && cty === "ID" ? `${name} (${id.slice(4)})` : name;
+};
+/** [handling Rp/ton, dwell minutes] at a port or airport, Indonesian or foreign. */
+function xbTerminal(net, id) {
+  const [, mode, , , cty] = net.nodes[id];
+  const foreign = cty !== "ID";
+  if (mode === "SEA") return foreign ? [XB.foreignSeaHandlingRpPerTon ?? 150000, XB.foreignSeaTransferMin ?? 1440]
+    : [COSTS.seaHandlingRpPerTon ?? 75000, COSTS.seaTransferMin ?? 1440];
+  return foreign ? [XB.foreignAirHandlingRpPerTon ?? 1500000, XB.foreignAirTransferMin ?? 360]
+    : [XB.airHandlingRpPerTon ?? 1500000, XB.airTransferMin ?? 360];
+}
+async function solveCrossBorder(mode, stopList, tons, roadBarriers = [], closed = []) {
+  const kind = modeInfo(mode).kind;
+  const label = kind === "air" ? "Truck + air" : "Truck + sea (cross-border)";
+  if (stopList.length !== 2) throw new Error(`${label} compares one origin with one destination — choose "Separate trip to each".`);
+  const [o, d] = stopList;
+  const net = await crossNet();
+  const M = kind === "air" ? "AIR" : "SEA";
+  const adj = net.adj[M];
+  const max = XB.maxAccessKm ?? 150, detour = XB.roadDetour ?? 1.3, rateT = truckRate();
+  const P = (id) => ({ x: net.nodes[id][2], y: net.nodes[id][3] });
+  const isClosed = (id) => closed.some((x) => straightKm(x, P(id)) < 3);
+  // A truck only reaches ports/airports in the stop's own country or one joined to it by road (e.g. Singapore –
+  // Malaysia): Batam is 30 km from Singapore but across the strait. The stop's country = that of the nearest terminal.
+  const groups = XB.roadLinkedCountries ?? [["SG", "MY", "TH"], ["CN", "HK"], ["NL", "DE"], ["AE", "QA", "SA"], ["IN", "PK", "BD"]];
+  const reachable = (a, b) => a === b || groups.some((g) => g.includes(a) && g.includes(b));
+  const countryOf = (pt) => {
+    let best = null, bd = XB.countryMatchKm ?? 100;
+    for (const [, , x, y, cty] of Object.values(net.nodes)) { const k = straightKm(pt, { x, y }); if (k < bd) { bd = k; best = cty; } }
+    return best;
+  };
+  const near = (pt) => {
+    const cty = countryOf(pt);
+    return [...adj.keys()].filter((id) => !isClosed(id) && (!cty || reachable(cty, net.nodes[id][4])))
+      .map((id) => ({ id, km: straightKm(pt, P(id)) })).filter((c) => c.km <= max)
+      .sort((a, b) => a.km - b.km);
+  };
+  const os = near(o), ds = near(d);
+  const what = M === "SEA" ? "sea port" : "airport";
+  if (!os.length) throw new Error(`No ${what} in the network within ${max} km of the origin.`);
+  if (!ds.length) throw new Error(`No ${what} in the network within ${max} km of the destination (covered abroad: 45 gateway cities in Asia Pacific, South Asia, the Gulf and Europe).`);
+  // Dijkstra from a virtual source: truck access (straight line × detour) + handling at the first terminal.
+  // State = terminal + whether the cargo arrived on a domestic sea leg: sailing on from there is a transshipment
+  // and pays handling at that port (international legs already include a port-call charge).
+  const dist = new Map(), prev = new Map(), heap = [];
+  const push = (c, k) => { heap.push([c, k]); let i = heap.length - 1; while (i) { const p = (i - 1) >> 1; if (heap[p][0] <= heap[i][0]) break; [heap[p], heap[i]] = [heap[i], heap[p]]; i = p; } };
+  const pop = () => { const top = heap[0], last = heap.pop(); if (heap.length) { heap[0] = last; let i = 0; for (;;) { const l = 2 * i + 1, r = l + 1; let m = i; if (l < heap.length && heap[l][0] < heap[m][0]) m = l; if (r < heap.length && heap[r][0] < heap[m][0]) m = r; if (m === i) break; [heap[m], heap[i]] = [heap[i], heap[m]]; i = m; } } return top; };
+  const domesticSea = (e) => M === "SEA" && !/^INTL/.test(e.detail);
+  for (const c of os) {
+    const k = `${c.id}|0`, cost = c.km * detour * rateT + xbTerminal(net, c.id)[0];
+    if (cost < (dist.get(k) ?? Infinity)) { dist.set(k, cost); prev.set(k, null); push(cost, k); }
+  }
+  while (heap.length) {
+    const [c, k] = pop();
+    if (c > dist.get(k)) continue;
+    const [u, f] = k.split("|");
+    const tranship = f === "1" ? xbTerminal(net, u)[0] : 0;
+    for (const e of adj.get(u) ?? []) {
+      if (isClosed(e.to)) continue;
+      const nk = `${e.to}|${domesticSea(e) ? 1 : 0}`, nc = c + e.cost + tranship;
+      if (nc < (dist.get(nk) ?? Infinity)) { dist.set(nk, nc); prev.set(nk, { key: k, from: u, e }); push(nc, nk); }
+    }
+  }
+  const end = ds.flatMap((c) => ["0", "1"].map((f) => ({ ...c, key: `${c.id}|${f}`, total: (dist.get(`${c.id}|${f}`) ?? Infinity) + c.km * detour * rateT + xbTerminal(net, c.id)[0] })))
+    .filter((c) => Number.isFinite(c.total)).sort((a, b) => a.total - b.total)[0];
+  if (!end) throw new Error(`No ${M === "SEA" ? "sea" : "air"} connection in the network between the origin and the destination.`);
+  const hops = [];
+  for (let k = end.key; prev.get(k); k = prev.get(k).key) hops.unshift({ from: prev.get(k).from, to: k.split("|")[0], e: prev.get(k).e });
+  if (!hops.length) throw new Error(`The origin and the destination use the same ${what} (${xbNodeName(net, end.id)}) — use a truck-only mode.`);
+  const first = hops[0].from, last = hops.at(-1).to;
+  const stopOf = (id) => ({ name: xbNodeName(net, id), ...P(id) });
+  // First and last mile by truck on the ArcGIS Online road network; a straight-line estimate where it has no road
+  const truck = async (from, to) => {
+    if (straightKm(from, to) < 1) return null;
+    try { return await solveAgol("Trucking Time", [from, to], tons, roadBarriers); }
+    catch (e) {
+      const km = Math.round(straightKm(from, to) * detour * 10) / 10;
+      return { estimated: true, attributes: { total_km: km, total_minutes: Math.round((km / 40) * 60) }, geometry: null };
+    }
+  };
+  const [fm, lm] = await Promise.all([truck(o, stopOf(first)), truck(stopOf(last), d)]);
+  const legs = [];
+  const roadLeg = (r, from, to) => r && legs.push({ mode: "ROAD", km: r.attributes.total_km, minutes: r.attributes.total_minutes, from_name: from, to_name: to, estimated: r.estimated || undefined });
+  const xfer = (id) => {
+    const [rp, minutes] = xbTerminal(net, id);
+    legs.push({ mode: `transfer@${M}`, minutes, km: 0, from_name: `${M} access ${xbNodeName(net, id)}`, to_name: xbNodeName(net, id), fixed_rp_ton: rp, at: [P(id).x, P(id).y] });
+  };
+  roadLeg(fm, o.name, xbNodeName(net, first));
+  xfer(first);
+  for (const [i, h] of hops.entries()) {
+    if (i && domesticSea(hops[i - 1].e)) xfer(h.from);
+    legs.push({ mode: M, km: h.e.km, minutes: h.e.minutes, from_name: xbNodeName(net, h.from), to_name: xbNodeName(net, h.to),
+    fixed_rp_ton: h.e.cost, detail: h.e.detail, cross_border: /import\/export/.test(h.e.detail) || undefined });
+  }
+  xfer(last);
+  roadLeg(lm, xbNodeName(net, last), d.name);
+  legs.forEach((l, i) => (l.seq = i + 1));
+  const km = legs.reduce((s, l) => s + (l.km || 0), 0);
+  const minutes = legs.reduce((s, l) => s + (l.minutes || 0), 0);
+  const paths = [...(fm?.geometry?.paths ?? []), ...(lm?.geometry?.paths ?? [])];
+  const legPaths = hops.map((h) => {
+    const p = net.paths[h.from < h.to ? `${h.from}|${h.to}` : `${h.to}|${h.from}`];
+    return p ? (h.from < h.to ? p : [...p].reverse()) : [[P(h.from).x, P(h.from).y], [P(h.to).x, P(h.to).y]];
+  });
+  attachLegGeometry(legs, { fm, lm, o, d, a: stopOf(first), b: stopOf(last), mains: legPaths.map((p) => [p]), xfers: [] });
+  const chain = hops.map((h) => `${xbNodeName(net, h.from)} – ${xbNodeName(net, h.to)}`);
+  const countries = [...new Set([first, ...hops.map((h) => h.to)].map((id) => net.nodes[id][4]))];
+  return {
+    mode,
+    attributes: { travel_mode: mode, mode_chain: `ROAD > ${hops.map((h, i) => `${M} (${chain[i]})`).join(" > ")} > ROAD`,
+      [M === "SEA" ? "sea_link" : "air_link"]: chain.join(" > "), countries: countries.join(" > "), cross_border: countries.length > 1,
+      total_km: Math.round(km * 10) / 10, total_minutes: Math.round(minutes), hours: Math.round(minutes / 6) / 10, tons },
+    geometry: paths.length ? { type: "polyline", paths, spatialReference: { wkid: 4326 } } : null,
+    legLine: { mode: M, geometry: { type: "polyline", paths: legPaths, spatialReference: { wkid: 4326 } },
+      title: `${M === "SEA" ? "Sea" : "Air"}: ${chain.join(" > ")}`, onPath: true },
+    legs,
+  };
+}
+
+/** Give each leg its own line (geom: paths in lon/lat) and each transfer its point (at: [x, y]), in travel order,
+ *  so the selected route can show direction, mode changes and times. */
+function attachLegGeometry(legs, { fm, lm, o, d, a, b, mains, xfers }) {
+  const line = (r, p, q) => r?.geometry?.paths ?? [[[p.x, p.y], [q.x, q.y]]];
+  const firstMain = legs.findIndex((l) => l.mode !== "ROAD");
+  let m = 0, x = 0;
+  legs.forEach((l, i) => {
+    if (l.mode === "ROAD") l.geom = i < firstMain ? line(fm, o, a) : line(lm, b, d);
+    else if (String(l.mode).startsWith("transfer")) { if (!l.at && xfers[x]) l.at = [xfers[x].x, xfers[x].y]; x++; }
+    else l.geom = mains[m++];
+  });
+}
+
+// ---- Arrival-date simulation: departure schedules + truck driving hours (app/data/schedules.json) -------
+// Time is local wall-clock WIB (UTC+7) held in a Date's UTC fields; Malaysia/Singapore clocks are +1 h.
+let schedP;
+function schedules() {
+  schedP ??= fetch("./data/schedules.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  return schedP;
+}
+const H = 3600e3, DAY = 24 * H;
+const parseShipAt = (v) => { const m = /^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/.exec(v || ""); return m ? Date.UTC(+m[1], m[2] - 1, +m[3], +m[4], +m[5]) : null; };
+const hm = (s) => { const [h, m] = String(s).split(":").map(Number); return (h * 60 + (m || 0)) * 60e3; };
+const fmtWhen = (t) => { const d = new Date(t); return `${["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][d.getUTCDay()]} ${d.getUTCDate()} ${["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][d.getUTCMonth()]} ${String(d.getUTCHours()).padStart(2, "0")}:${String(d.getUTCMinutes()).padStart(2, "0")}`; };
+const isoWhen = (t) => new Date(t).toISOString().slice(0, 16);
+/** First departure of a service at or after t. */
+function nextDeparture(svc, t) {
+  const times = [...(svc.times ?? ["00:00"])].map(hm).sort((a, b) => a - b);
+  const day0 = Math.floor(t / DAY) * DAY;
+  const anchor = svc.anchor ? Date.UTC(...svc.anchor.split("-").map((x, i) => (i === 1 ? x - 1 : +x))) : 0;
+  for (let k = 0; k < 400; k++) {
+    const day = day0 + k * DAY;
+    const ok = svc.everyDays ? ((((day - anchor) / DAY) % svc.everyDays) + svc.everyDays) % svc.everyDays === 0
+      : (svc.days ?? [0, 1, 2, 3, 4, 5, 6]).includes(new Date(day).getUTCDay());
+    if (!ok) continue;
+    for (const tm of times) if (day + tm >= t) return day + tm;
+  }
+  return t;
+}
+/** Truck driving: at most 8 h (one driver) or 16 h (two drivers) of driving a day, between dayStart and dayEnd. */
+function driveUntil(t, minutes, S, twoDrivers) {
+  const T = S?.truck ?? {};
+  const budget = (twoDrivers ? T.twoDriverHoursPerDay ?? 16 : T.driveHoursPerDay ?? 8) * H;
+  const ds = hm(T.dayStart ?? "06:00"), de = hm(T.dayEnd ?? "22:00");
+  let rem = minutes * 60e3, rest = 0, day = -1, used = 0;
+  while (rem > 0) {
+    const d0 = Math.floor(t / DAY) * DAY;
+    if (d0 !== day) { day = d0; used = 0; }
+    const ws = d0 + ds, we = d0 + de;
+    if (t < ws) { rest += ws - t; t = ws; }
+    if (t >= we || used >= budget) { rest += d0 + DAY + ds - t; t = d0 + DAY + ds; continue; }
+    const d = Math.min(rem, we - t, budget - used); t += d; rem -= d; used += d;
+  }
+  return { t, rest };
+}
+const ID_TZ_NOTE = "WIB (UTC+7)";
+function legService(S, leg) {
+  const m = String(leg.mode);
+  const names = `${leg.from_name} | ${leg.to_name}`.toLowerCase();
+  const hit = (S?.services ?? []).find((s) => s.mode === m && s.match.every((alt) => alt.split("|").some((w) => names.includes(w))));
+  if (hit) return hit;
+  const intl = isIntlLeg(leg);
+  const hub = /singapore|klang|pelepas|johor|penang/i.test(names);
+  const key = m === "SEA" ? (intl ? (hub ? "SEA_HUB" : "SEA_INTL") : "SEA_DOM") : m === "AIR" ? (intl ? "AIR_INTL" : "AIR") : m;
+  return { ...(S?.defaults?.[key] ?? { times: ["00:00"], cutoffH: 0, arrivalH: 0 }), id: `default-${key}`, name: `typical ${key.replace("_", " ").toLowerCase()} service` };
+}
+const isIntlLeg = (leg) => /intl/i.test(leg.detail ?? "") || /– (Malaysia|Singapore)|\([A-Z]{5}\)/.test(`${leg.from_name}|${leg.to_name}`);
+const crossBorder = (leg) => leg.cross_border || /import\/export/i.test(leg.detail ?? "") || (/– (Malaysia|Singapore)/.test(`${leg.from_name}|${leg.to_name}`) && !/– (Malaysia|Singapore)/.test(leg.from_name) !== !/– (Malaysia|Singapore)/.test(leg.to_name));
+/** Leg time in the simulation: international legs use pure sailing / flight time (their network time also holds
+ *  a port-call charge and customs, which the simulation applies once, at the arrival terminal). */
+function legHours(leg, S) {
+  const T = S?.transit ?? {};
+  if (!isIntlLeg(leg) || !leg.km) return (leg.minutes || 0) / 60;
+  return String(leg.mode) === "AIR" ? leg.km / (T.airKmh ?? 750) + (T.airTaxiH ?? 0.75) : leg.km / (T.seaKmh ?? 30);
+}
+/** Walk the legs from the ship time: truck driving hours, cut-off and next departure of each scheduled leg. */
+function simulateSchedule(r, shipAt, S, twoDrivers = false) {
+  if (r.error || !r.legs?.length || shipAt == null) return null;
+  const MAIN = new Set(["SEA", "AIR", "RAIL", "FERRY"]);
+  let t = shipAt, svc = null, customsH = 0;
+  const ev = [];
+  r.legs.forEach((leg, i) => {
+    const m = String(leg.mode), start = t;
+    if (m === "ROAD") {
+      const d = driveUntil(t, leg.minutes || 0, S, twoDrivers);
+      t = d.t; ev.push({ seq: leg.seq, start, end: t, rest_h: Math.round(d.rest / H * 10) / 10 });
+    } else if (m.startsWith("transfer")) {
+      const base = m.split("@")[1], next = r.legs[i + 1];
+      if (next && String(next.mode) === base) {          // departure side: cut-off, then wait for the next departure
+        svc = legService(S, next);
+        const dep = nextDeparture(svc, t + (svc.cutoffH ?? 0) * H);
+        t = dep; ev.push({ seq: leg.seq, start, end: t, wait_h: Math.round((t - start) / H * 10) / 10, service: svc.name, departs: dep });
+      } else {                                           // arrival side: discharge / unloading
+        const h = Math.max(svc?.arrivalH ?? (leg.minutes || 0) / 60, customsH);
+        t += h * H; ev.push({ seq: leg.seq, start, end: t, ...(customsH ? { customs_h: customsH } : {}) }); customsH = 0;
+      }
+    } else if (MAIN.has(m)) {
+      const prev = r.legs[i - 1];
+      if (prev && MAIN.has(String(prev.mode))) {         // transshipment without a terminal leg in between
+        svc = legService(S, leg);
+        t = nextDeparture(svc, t + (svc.transshipH ?? 12) * H);
+      }
+      const dep = t; t += legHours(leg, S) * H;
+      customsH = crossBorder(leg) ? (S?.transit?.[m === "AIR" ? "customsAirH" : "customsSeaH"] ?? (m === "AIR" ? 12 : 48)) : 0;
+      ev.push({ seq: leg.seq, start: dep, end: t, service: svc?.name, assumed: svc?.assumed, wait_h: dep > start ? Math.round((dep - start) / H * 10) / 10 : 0 });
+    } else {
+      t += (leg.minutes || 0) * 60e3; ev.push({ seq: leg.seq, start, end: t });
+    }
+  });
+  return { ship: shipAt, arrive: t, days: Math.round((t - shipAt) / DAY * 10) / 10, events: ev, twoDrivers };
+}
+const shipAtValue = () => parseShipAt($("ship-at")?.value);
+async function scheduleResults() {
+  const shipAt = shipAtValue();
+  const S = shipAt != null ? await schedules() : null;
+  for (const r of lastResults) r.schedule = shipAt != null ? simulateSchedule(r, shipAt, S, $("two-drivers")?.checked) : null;
+}
+
+const truckRate = () => rateRp["pol-truck"] || COSTS.truckRpPerTonKm || RS.roadCostRpPerTonKm || 500;
+const railRate = () => rateRp["pol-rail"] || COSTS.railRpPerTonKm || 300;
+const seaRate = () => rateRp["pol-sea"] || COSTS.seaRpPerTonKm || 300;
 /** Cost per ton with the policy settings (VAT, ODOL uplift on trucking) and CO2 per ton, from the segments. */
 function priceResult(r, tons) {
   if (r.error || !r.legs) return r;
-  const vatOn = $("pol-vat")?.checked ?? true;
+  const vatOn = $("pol-vat")?.checked ?? false;
   const odol = (Number($("pol-odol")?.value) || 0) / 100;
-  const vat = { rail: 0.12, truck: 0.012, sea: 0, ...(COSTS.vat ?? {}) };
+  const vat = { rail: 0.12, truck: 0.012, sea: 0, air: 0, ...(COSTS.vat ?? {}) };
   const co2f = COSTS.co2KgPerTonKm ?? {};
   const agol = RS.provider === "agol";
   // cost before VAT: truck (ROAD legs, incl. ODOL) and the main-haul mode (RAIL or SEA, incl. terminal handling)
@@ -1502,6 +1819,15 @@ function priceResult(r, tons) {
   const altCost = { RAIL: [railRate, COSTS.railHandlingRpPerTon ?? 50000, vat.rail], SEA: [seaRate, COSTS.seaHandlingRpPerTon ?? 75000, vat.sea] };
   for (const l of r.legs) {
     const m = String(l.mode);
+    if (agol && l.fixed_rp_ton != null) {
+      // cross-border sea / air legs and terminals: the network's own cost per ton (international tariffs)
+      const vr = vat[m.split("@").pop().toLowerCase()] ?? 0;
+      alt += l.fixed_rp_ton; altVat = vr;
+      l.cost_rp_ton = Math.round(l.fixed_rp_ton * (vatOn ? 1 + vr : 1));
+      if (!m.startsWith("transfer")) co2 += (l.km || 0) * (co2f[m] ?? 0);
+      l.cost_rp_total = l.cost_rp_ton * tons;
+      continue;
+    }
     if (m.startsWith("transfer")) {
       const ac = altCost[m.split("@")[1]];
       if (agol && ac) {
@@ -1536,7 +1862,7 @@ function modeVerdicts(results) {
   const ok = results.filter((r) => !r.error && r.destIndex == null);
   const truckR = ok.find((r) => r.mode === "Trucking Time") ?? ok.find((r) => !modeInfo(r.mode).kind);
   if (!truckR) return [];
-  const vatOn = $("pol-vat")?.checked ?? true;
+  const vatOn = $("pol-vat")?.checked ?? false;
   const vt = vatOn ? (COSTS.vat?.truck ?? 0.012) : 0;
   const T = truckR.attributes;
   return ok.filter((r) => modeInfo(r.mode).kind).map((altR) => {
@@ -1547,7 +1873,7 @@ function modeVerdicts(results) {
     // (1+u)(1+vt)(Tb - Ab) = Alt(1+va)  →  u, relative to truck costs without ODOL
     const gap = (T._truckBase ?? 0) - (R._truckBase ?? 0);
     const breakEven = gap > 0 ? Math.round(((R._altBase * (1 + va)) / ((1 + vt) * gap) - 1) * 100) : null;
-    return { mode: altR.mode, label: modeInfo(altR.mode).kind === "rail" ? "Rail" : "Sea", cheaper: diff > 0,
+    return { mode: altR.mode, label: { rail: "Rail", air: "Air" }[modeInfo(altR.mode).kind] ?? "Sea", cheaper: diff > 0,
       saving_rp_ton: Math.round(diff), saving_pct: Math.round((diff / T.cost_rp_ton) * 100),
       co2_saved_kg_ton: Math.round(co2Saved * 10) / 10, co2_saved_t_shipment: Math.round((co2Saved * (T.tons ?? 20)) / 100) / 10,
       extra_hours: Math.round((R.hours - T.hours) * 10) / 10, break_even_truck_cost_increase_pct: breakEven };
@@ -1560,6 +1886,7 @@ async function solveOne(mode, stopList, tons, barriers = [], optimize = false) {
     const road = barriers.filter((b) => b.type !== "RailStation");
     if (modeInfo(mode).kind === "rail") return solveTruckRail(mode, stopList, tons, barriers, road);
     if (modeInfo(mode).kind === "sea") return solveTruckSea(mode, stopList, tons, road, barriers);
+    if (["xsea", "air"].includes(modeInfo(mode).kind)) return solveCrossBorder(mode, stopList, tons, road, barriers);
     return solveAgol(mode, stopList, tons, road, optimize);
   }
   const stops = {
@@ -1603,6 +1930,7 @@ async function compareRoutes({ origin = od.origin, destinations, modes, tons, av
   $("solve").loading = true;
   $("route-msg").textContent = `Solving ${jobs.length} route(s)…`;
   routesLayer.removeAll();
+  clearJourney();
   const settled = await Promise.allSettled(jobs.map((j) => solveOne(j.mode, j.stops, tons, avoid, j.optimize)));
   barrierLayer.removeAll();
   for (const b of avoid) barrierLayer.add(new Graphic({
@@ -1613,12 +1941,13 @@ async function compareRoutes({ origin = od.origin, destinations, modes, tons, av
   }));
   $("solve").loading = false;
   lastResults = settled.map((s, i) => ({
-    ...(s.status === "fulfilled" ? s.value : { error: s.reason?.message ?? String(s.reason) }),
+    ...(s.status === "fulfilled" ? s.value : { error: friendlyRouteError(s.reason?.message ?? String(s.reason), jobs[i]) }),
     mode: jobs[i].mode, key: jobs[i].key, dest: jobs[i].dest, destIndex: jobs[i].destIndex,
   }));
   lastTrip = { trip: jobs[0]?.destIndex != null ? "separate" : trip, stops: destinations.length };
   lastTons = tons;
   lastResults.forEach((r) => priceResult(r, tons));
+  await scheduleResults();
   const ok = lastResults.filter((r) => !r.error);
   setSvc("svc-route", ok.length > 0, ok.length ? "Route service OK" : `Route service: ${lastResults[0]?.error}`);
   $("route-msg").textContent = ok.length ? "" : `Route service error: ${lastResults[0]?.error}`;
@@ -1633,7 +1962,7 @@ async function compareRoutes({ origin = od.origin, destinations, modes, tons, av
       geometry: r.legLine.geometry,
       symbol: { type: "simple-line", color: MODE_COLOR[r.legLine.mode], width: 4, style: "dash" },
       attributes: { mode: r.mode, key: r.key, part: r.legLine.mode },
-      popupTemplate: { title: r.legLine.title, content: `${r.legs.find((l) => l.mode === r.legLine.mode)?.km} km — ${r.legLine.onPath ? (r.legLine.mode === "RAIL" ? "along the track (Kemenhub railway lines)" : "along the sea lane (multimodal network)") : "drawn as a straight line between the terminals"}` },
+      popupTemplate: { title: r.legLine.title, content: `${fmtInt.format(Math.round(r.legs.filter((l) => l.mode === r.legLine.mode).reduce((s, l) => s + (l.km || 0), 0)))} km — ${r.legLine.onPath ? ({ RAIL: "along the track (Kemenhub railway lines)", AIR: "great-circle flight path (multimodal network)" }[r.legLine.mode] ?? "along the sea lane (multimodal network)") : "drawn as a straight line between the terminals"}` },
     }));
   }
   renderResults(tons);
@@ -1650,6 +1979,8 @@ async function compareRoutes({ origin = od.origin, destinations, modes, tons, av
     mode: r.mode, ...(r.dest ? { destination: r.dest } : {}), chain: r.attributes.mode_chain, km: r.attributes.total_km, hours: r.attributes.hours,
     cost_rp_per_ton: r.attributes.cost_rp_ton, cost_rp_total: r.attributes.cost_rp_total, tons,
     co2_kg_per_ton: r.attributes.co2_kg_ton, vat_rp_per_ton: r.attributes.vat_rp_ton,
+    ...(r.schedule ? { ship_at_wib: isoWhen(r.schedule.ship), expected_arrival_wib: isoWhen(r.schedule.arrive), door_to_door_days: r.schedule.days,
+      waits: r.schedule.events.filter((e) => e.wait_h).map((e) => `${e.service ?? ""} wait ${e.wait_h} h`.trim()) } : {}),
     ...(currency.code !== "IDR" ? { [`cost_${currency.code.toLowerCase()}_per_ton`]: toCurrency(r.attributes.cost_rp_ton), [`cost_${currency.code.toLowerCase()}_total`]: toCurrency(r.attributes.cost_rp_total) } : {}),
     ...(avoid.length ? { avoided: avoid.map((b) => b.name) } : {}),
     segments: r.legs.filter((l) => !String(l.mode).startsWith("transfer")).map((l) => `${l.mode} ${l.km} km (${l.from_name} → ${l.to_name})`),
@@ -1681,6 +2012,14 @@ function repricePolicy() {
   if (selectedMode) selectRoute(selectedMode);
 }
 $("pol-vat").addEventListener("calciteCheckboxChange", repricePolicy);
+async function reschedule() {
+  if (!lastResults.length) return;
+  await scheduleResults();
+  renderResults(lastTons);
+  if (selectedMode) selectRoute(selectedMode);
+}
+$("ship-at").addEventListener("change", reschedule);
+$("two-drivers").addEventListener("calciteCheckboxChange", reschedule);
 // Currency selector: re-renders the results, legs and link-chart labels in the new currency
 {
   const sel = $("currency");
@@ -1700,6 +2039,14 @@ $("pol-vat").addEventListener("calciteCheckboxChange", repricePolicy);
   });
 }
 for (const id of ["pol-odol", "pol-truck", "pol-rail", "pol-sea"]) $(id).addEventListener("calciteInputNumberChange", repricePolicy);
+// World Route answers "Unable to complete operation" when no road joins the stops (e.g. Surabaya -> Singapore).
+function friendlyRouteError(msg, job) {
+  if (!/Unable to complete operation/i.test(msg)) return msg;
+  return /sea|ferry|rail/i.test(job?.mode ?? "")
+    ? "No route for this mode between these places (no road links the stops to its terminals). Try the cross-border sea or air mode."
+    : "No road route between these places (they are separated by sea). Try a sea or air mode.";
+}
+
 $("solve").addEventListener("click", () => compareRoutes().catch((e) => ($("route-msg").textContent = e.message)));
 
 function renderResults(tons) {
@@ -1711,9 +2058,11 @@ function renderResults(tons) {
     if (!groups.has(g)) groups.set(g, []);
     groups.get(g).push(r);
   }
+  const shipCol = lastResults.some((r) => r.schedule);
+  let earliest = null;
   const rowHtml = (r, cheapest, fastest) => {
     const m = modeInfo(r.mode);
-    if (r.error) return `<tr class="err"><td><span class="dot" style="background:${m.color}"></span>${esc(m.label)}</td><td colspan="5">${esc(r.error)}</td></tr>`;
+    if (r.error) return `<tr class="err"><td><span class="dot" style="background:${m.color}"></span>${esc(m.label)}</td><td colspan="${shipCol ? 6 : 5}">${esc(r.error)}</td></tr>`;
     const a = r.attributes;
     return `<tr data-key="${esc(r.key)}" tabindex="0">
       <td><span class="dot" style="background:${m.color}"></span>${esc(m.label)}<br><small>${esc(a.mode_chain)}</small></td>
@@ -1721,13 +2070,14 @@ function renderResults(tons) {
       <td class="${a.hours === fastest ? "best" : ""}">${a.hours}</td>
       <td class="${a.cost_rp_ton === cheapest ? "best" : ""}">${fmtRp(a.cost_rp_ton)}</td>
       <td>${fmtRp(a.cost_rp_total)}</td>
-      <td>${a.co2_kg_ton ?? "–"}</td></tr>`;
+      <td>${a.co2_kg_ton ?? "–"}</td>${shipCol ? `<td class="${r.schedule?.arrive === earliest ? "best" : ""}" title="${r.schedule ? `${r.schedule.days} days door to door` : ""}">${r.schedule ? esc(fmtWhen(r.schedule.arrive)) : "–"}</td>` : ""}</tr>`;
   };
   const body = [...groups].map(([g, rows]) => {
     const ok = rows.filter((r) => !r.error);
     const cheapest = Math.min(...ok.map((r) => r.attributes.cost_rp_ton));
     const fastest = Math.min(...ok.map((r) => r.attributes.hours));
-    const head = g >= 0 ? `<tr class="grp"><td colspan="6"><span class="dest-n">${g + 1}</span> To ${esc(rows[0].dest)}</td></tr>` : "";
+    earliest = Math.min(...ok.map((r) => r.schedule?.arrive ?? Infinity));
+    const head = g >= 0 ? `<tr class="grp"><td colspan="${shipCol ? 7 : 6}"><span class="dest-n">${g + 1}</span> To ${esc(rows[0].dest)}</td></tr>` : "";
     return head + rows.map((r) => rowHtml(r, cheapest, fastest)).join("");
   }).join("");
   const tripNote = lastTrip.trip === "separate" ? `Separate trip from the origin to each of the ${lastTrip.stops} destinations.`
@@ -1739,8 +2089,9 @@ function renderResults(tons) {
       ${v.break_even_truck_cost_increase_pct == null ? `${v.label} cannot break even by raising truck costs (the truck legs to and from the terminals are as long as the trucking route).`
         : v.cheaper ? (v.break_even_truck_cost_increase_pct < 0 ? `${v.label} stays cheaper unless truck costs fall by more than ${-v.break_even_truck_cost_increase_pct}%.` : `Break-even is a ${v.break_even_truck_cost_increase_pct}% truck cost increase; the ODOL setting is above that.`)
         : `${v.label} breaks even if truck costs rise by ${v.break_even_truck_cost_increase_pct}% (e.g. ODOL enforcement).`}</div>`).join("");
-  $("results").innerHTML = `${verdict}<table class="res-table"><thead><tr><th>Mode</th><th>km</th><th>Hours</th><th>${esc(currency.symbol)}/ton</th><th>Total (${fmtInt.format(tons)} t)</th><th>CO₂ kg/t</th></tr></thead><tbody>${body}</tbody></table>
-    <span class="muted small">${tripNote} ${RS.provider === "agol" ? `Truck ${fmtRp(truckRate())}/ton-km${odol ? ` +${odol}% (ODOL)` : ""}; rail ${fmtRp(railRate())}/ton-km + ${fmtRp(COSTS.railHandlingRpPerTon ?? 50000)}/t per terminal; sea ${fmtRp(seaRate())}/ton-km + ${fmtRp(COSTS.seaHandlingRpPerTon ?? 75000)}/t per port, 24 h port dwell; ${vatOn ? "VAT rail 12%, truck 1.2%, sea 0%" : "no VAT"}. Rail follows the Kemenhub track; sea follows the network's sea lanes.${currency.code !== "IDR" ? ` Converted at Rp ${fmtInt.format(currency.idrPerUnit)} per ${currency.code} (indicative).` : ""} Assumptions, not quotes.` : "Costs use the assumed tariffs in config/cost_parameters.csv (not calibrated)."}</span>`;
+  $("results").innerHTML = `${verdict}<table class="res-table"><thead><tr><th>Mode</th><th>km</th><th>Hours</th><th>${esc(currency.symbol)}/ton</th><th>Total (${fmtInt.format(tons)} t)</th><th>CO₂ kg/t</th>${shipCol ? `<th>Arrives (${ID_TZ_NOTE.split(" ")[0]})</th>` : ""}</tr></thead><tbody>${body}</tbody></table>
+    <span class="muted small">${tripNote} ${RS.provider === "agol" ? `Truck ${fmtRp(truckRate())}/ton-km${odol ? ` +${odol}% (ODOL)` : ""}; rail ${fmtRp(railRate())}/ton-km + ${fmtRp(COSTS.railHandlingRpPerTon ?? 50000)}/t per terminal; sea ${fmtRp(seaRate())}/ton-km + ${fmtRp(COSTS.seaHandlingRpPerTon ?? 75000)}/t per port, 24 h port dwell; ${vatOn ? "VAT rail 12%, truck 1.2%, sea 0%" : "no VAT"}. Rail follows the Kemenhub track; sea follows the network's sea lanes.${lastResults.some((x) => !x.error && ["xsea", "air"].includes(modeInfo(x.mode).kind)) ? ` Cross-border sea and air use the network's leg costs: ocean ${fmtRp(XB.seaRpPerTonKm ?? 120)}/ton-km + ${fmtRp(XB.seaLegFixedRpPerTon ?? 300000)}/t per sailing, air ${fmtRp(XB.airRpPerTonKm ?? 4000)}/ton-km + ${fmtRp(XB.airLegFixedRpPerTon ?? 15000000)}/t per flight, customs ${Math.round((XB.borderSeaMin ?? 2880) / 60)} h sea / ${Math.round((XB.borderAirMin ?? 720) / 60)} h air; air routes from OpenFlights (2014).` : ""}${currency.code !== "IDR" ? ` Converted at Rp ${fmtInt.format(currency.idrPerUnit)} per ${currency.code} (indicative).` : ""} Assumptions, not quotes.` : "Costs use the assumed tariffs in config/cost_parameters.csv (not calibrated)."}</span>`;
+  if (shipCol) $("results").insertAdjacentHTML("beforeend", `<span class="muted small">Arrival simulated from ${esc(fmtWhen(shipAtValue()))} ${ID_TZ_NOTE}: truck ${$("two-drivers")?.checked ? "two drivers, 16" : "one driver, 8"} h driving a day from 06:00; rail, sea and air wait for the next departure after the cut-off (app/data/schedules.json — most departure days and times are assumed, see each leg). Malaysia and Singapore clocks are 1 h ahead.</span>`);
   $("results").querySelectorAll("tr[data-key]").forEach((tr) => {
     tr.addEventListener("click", () => selectRoute(tr.dataset.key));
     tr.addEventListener("keydown", (e) => e.key === "Enter" && selectRoute(tr.dataset.key));
@@ -1748,6 +2099,170 @@ function renderResults(tons) {
 }
 
 /** Highlight one compared route, list its segments, and show its terminals + connections in the knowledge graph. */
+// ---- Selected route on the map: direction arrows, numbered mode changes and the time at each ----------------
+const MODE_WORD = { ROAD: "Truck", RAIL: "Rail", SEA: "Ship", AIR: "Air", FERRY: "Ferry" };
+const kmBetween = (p, q) => Math.hypot((q[0] - p[0]) * Math.cos(((p[1] + q[1]) / 2) * Math.PI / 180), q[1] - p[1]) * 111.32;
+/** Points [x, y, angle] spaced along a polyline; angle is clockwise from north on the Web Mercator map. */
+function arrowsAlong(paths, every = 120) {
+  const pts = paths.flat();
+  if (pts.length < 2) return [];
+  const cum = [0];
+  for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + kmBetween(pts[i - 1], pts[i]));
+  const total = cum.at(-1);
+  if (!total) return [];
+  const n = Math.max(1, Math.min(8, Math.round(total / every)));
+  const out = [];
+  for (let k = 0; k < n; k++) {
+    const t = ((k + 0.5) / n) * total;
+    let i = cum.findIndex((c) => c >= t);
+    i = Math.max(1, i);
+    const [p, q] = [pts[i - 1], pts[i]], f = (t - cum[i - 1]) / ((cum[i] - cum[i - 1]) || 1);
+    const lat = p[1] + (q[1] - p[1]) * f;
+    const ang = (Math.atan2(q[0] - p[0], (q[1] - p[1]) / Math.cos(lat * Math.PI / 180)) * 180) / Math.PI;
+    out.push([p[0] + (q[0] - p[0]) * f, lat, ang]);
+  }
+  return out;
+}
+function drawJourney(r) {
+  journeyLayer.removeAll();
+  if (!r?.legs?.length) return hideJourneyBar();
+  const wgs = { wkid: 4326 };
+  const legs = r.legs.map((l) => ({ ...l }));
+  // Truck-only routes have no per-leg lines: use the whole route
+  if (!legs.some((l) => l.geom) && r.geometry?.paths) legs[0].geom = r.geometry.paths;
+  const ev = (l) => r.schedule?.events.find((e) => e.seq === l.seq);
+  // Elapsed hours when there is no ship date
+  let acc = 0;
+  for (const l of legs) { l._t0 = acc; acc += l.minutes || 0; l._t1 = acc; }
+  const when = (l, end) => { const e = ev(l); return e ? fmtWhen(end ? e.end : e.start) : `+${((end ? l._t1 : l._t0) / 60).toFixed(1)} h`; };
+  // Direction arrows on every moving leg
+  for (const l of legs) {
+    if (!l.geom) continue;
+    const color = MODE_COLOR[l.mode] === "#bdbdbd" ? "#5f6368" : MODE_COLOR[l.mode] ?? "#5f6368";
+    for (const [x, y, angle] of arrowsAlong(l.geom, l.mode === "ROAD" ? 60 : 250)) journeyLayer.add(new Graphic({
+      geometry: { type: "point", x, y, spatialReference: wgs },
+      symbol: { type: "simple-marker", style: "triangle", size: 12, angle, color, outline: { color: "#fff", width: 1.2 } },
+      attributes: { key: r.key }, popupTemplate: { title: `${MODE_WORD[l.mode] ?? l.mode}: ${l.from_name} → ${l.to_name}`,
+        content: `${fmtInt.format(Math.round(l.km || 0))} km · ${((l.minutes || 0) / 60).toFixed(1)} h · ${when(l)} → ${when(l, true)}` },
+    }));
+  }
+  // Stops: start, every mode change (transfer), arrival
+  const moving = (i, dir) => { for (let j = i + dir; j >= 0 && j < legs.length; j += dir) if (!String(legs[j].mode).startsWith("transfer")) return legs[j]; return null; };
+  const firstPt = legs.find((l) => l.geom)?.geom.flat()[0], lastPt = [...legs].reverse().find((l) => l.geom)?.geom.flat().at(-1);
+  const stops = [];
+  if (firstPt) stops.push({ at: firstPt, title: `Start · ${legs[0].from_name}`, lines: [`Departs ${when(legs[0])}`, `by ${MODE_WORD[legs[0].mode] ?? legs[0].mode}`] });
+  legs.forEach((l, i) => {
+    if (!String(l.mode).startsWith("transfer") || !l.at) return;
+    const prev = moving(i, -1), next = moving(i, 1);
+    if (prev && next && prev.mode === next.mode && stops.at(-1)?.at === l.at) return;
+    const e = ev(l);
+    stops.push({ at: l.at, title: `${MODE_WORD[prev?.mode] ?? "Start"} → ${MODE_WORD[next?.mode] ?? "End"} · ${l.to_name}`,
+      lines: [`In ${when(l)}`, `Out ${when(l, true)}${e?.wait_h ? ` (waits ${e.wait_h} h${e.service ? ` for ${e.service}` : ""})` : ""}${e?.customs_h ? `, incl. ${e.customs_h} h customs` : ""}`] });
+  });
+  if (lastPt) stops.push({ at: lastPt, title: `Arrive · ${legs.at(-1).to_name}`, lines: [r.schedule ? `Arrives ${fmtWhen(r.schedule.arrive)} ${ID_TZ_NOTE}` : `Arrives ${when(legs.at(-1), true)} after departure`],
+    short: r.schedule ? `Arrives ${fmtWhen(r.schedule.arrive)}` : `Arrives ${when(legs.at(-1), true)}` });
+  renderJourneyBar(r, legs, ev, when);
+  stops.forEach((s, i) => {
+    const geometry = { type: "point", x: s.at[0], y: s.at[1], spatialReference: wgs };
+    const last = i === stops.length - 1, label = i === 0 ? "S" : last ? "E" : String(i);
+    const popupTemplate = { title: s.title, content: s.lines.map(esc).join("<br>") };
+    journeyLayer.addMany([
+      new Graphic({ geometry, symbol: { type: "simple-marker", style: "circle", size: 20, color: i === 0 ? "#1a7f37" : last ? "#d1242f" : "#1f2937", outline: { color: "#fff", width: 2 } }, attributes: { key: r.key }, popupTemplate }),
+      new Graphic({ geometry, symbol: { type: "text", text: label, color: "#fff", yoffset: -4, font: { size: 10, weight: "bold" } } }),
+      // Labels alternate right / left so a start and a nearby port (or a port and the end) do not overlap
+      new Graphic({ geometry, symbol: { type: "text", text: `${label === "S" || label === "E" ? s.title.split(" · ")[0] : `${label}. ${s.title.split(" · ")[0]}`}\n${s.short ?? s.lines[0]}`,
+        color: "#111", haloColor: "#fff", haloSize: 2, xoffset: i % 2 ? -14 : 14, yoffset: 2, horizontalAlignment: i % 2 ? "right" : "left", font: { size: 10, weight: "bold" } } }),
+    ]);
+  });
+}
+// ---- Directions bar under the map: the selected route step by step with times and the ETA ----------------
+const MODE_ICON = { ROAD: "🚚", RAIL: "🚆", SEA: "🚢", AIR: "✈️", FERRY: "⛴️" };
+const journeyBar = $("journey-bar");
+function hideJourneyBar() {
+  journeyBar?.setAttribute("hidden", "");
+  if (view.padding) view.padding = { ...view.padding, bottom: 0 };
+}
+function clearJourney() { journeyLayer.removeAll(); hideJourneyBar(); }
+function renderJourneyBar(r, legs, ev, when) {
+  if (!journeyBar) return;
+  const isX = (l) => String(l.mode).startsWith("transfer");
+  const moving = (i, dir) => { for (let j = i + dir; j >= 0 && j < legs.length; j += dir) if (!isX(legs[j])) return legs[j]; return null; };
+  const word = (m) => MODE_WORD[m] ?? m;
+  const items = [];
+  items.push({ kind: "stop", n: "S", cls: "start", title: legs[0].from_name, what: `Start by ${word(legs[0].mode)}`,
+    lines: [`Departs ${when(legs[0])}`], seq: legs[0].seq });
+  legs.forEach((l, i) => {
+    if (isX(l)) {
+      const prev = moving(i, -1), next = moving(i, 1), e = ev(l);
+      items.push({ kind: "stop", n: String(items.filter((x) => x.kind === "stop").length), cls: "", title: l.to_name,
+        what: prev?.mode === next?.mode ? `Transship (${word(next?.mode)})` : `${word(prev?.mode)} → ${word(next?.mode)}`,
+        // Customs (when it applies) already covers the port handling time, so show one or the other
+        lines: [`In ${when(l)}`, e?.wait_h ? `Waits ${e.wait_h} h${e.service ? ` · ${e.service}` : ""}` : e?.customs_h ? `Customs ${e.customs_h} h (incl. handling)` : `Handling ${((l.minutes || 0) / 60).toFixed(0)} h`,
+          ...(e?.wait_h && e?.customs_h ? [`Customs ${e.customs_h} h`] : []), `Out ${when(l, true)}`], seq: l.seq, assumed: e?.assumed });
+    } else {
+      const e = ev(l);
+      items.push({ kind: "move", mode: l.mode, seq: l.seq, km: l.km, h: (l.minutes || 0) / 60,
+        note: [e?.rest_h ? `${e.rest_h} h driver rest` : "", l.estimated ? "estimated" : ""].filter(Boolean).join(" · "),
+        span: `${when(l)} → ${when(l, true)}` });
+    }
+  });
+  const end = legs.at(-1);
+  items.push({ kind: "stop", n: "E", cls: "end", title: end.to_name, what: "Arrival",
+    lines: [r.schedule ? `ETA ${fmtWhen(r.schedule.arrive)}` : `ETA ${when(end, true)} after departure`], seq: end.seq });
+  const a = r.attributes, info = modeInfo(r.mode);
+  const eta = r.schedule ? `<strong>ETA ${esc(fmtWhen(r.schedule.arrive))}</strong> ${esc(ID_TZ_NOTE)} · ${r.schedule.days} days door to door`
+    : `<strong>${(a.total_minutes / 60).toFixed(1)} h</strong> in transit <span class="muted">(set a ship date for calendar times and departure waits)</span>`;
+  journeyBar.innerHTML = `
+    <div class="jb-head">
+      <span class="jb-swatch" style="background:${info.color}"></span>
+      <span class="jb-title">${esc(info.label)}${r.dest ? ` → ${esc(r.dest)}` : ""}</span>
+      <span class="jb-eta">${eta}</span>
+      <span class="jb-sum muted">${fmtInt.format(Math.round(a.total_km))} km · ${fmtRp(a.cost_rp_ton)}/t</span>
+      <calcite-action class="jb-toggle" icon="chevron-down" text="Collapse" scale="s"></calcite-action>
+      <calcite-action class="jb-close" icon="x" text="Close directions" scale="s"></calcite-action>
+    </div>
+    <div class="jb-steps">${items.map((it) => it.kind === "stop"
+      ? `<button class="jb-stop ${it.cls}" data-seq="${it.seq}" title="Zoom to ${esc(it.title)}">
+           <span class="jb-n">${esc(it.n)}</span>
+           <span class="jb-what">${esc(it.what)}${it.assumed ? ' <span class="jb-tag">assumed timetable</span>' : ""}</span>
+           <span class="jb-place">${esc(it.title)}</span>
+           ${it.lines.map((t) => `<span class="jb-line">${esc(t)}</span>`).join("")}
+         </button>`
+      : `<button class="jb-move" data-seq="${it.seq}" style="--mc:${MODE_COLOR[it.mode] === "#bdbdbd" ? "#5f6368" : MODE_COLOR[it.mode] ?? "#5f6368"}" title="Zoom to this ${esc(word(it.mode)).toLowerCase()} leg">
+           <span class="jb-mode">${MODE_ICON[it.mode] ?? ""} ${esc(word(it.mode))}</span>
+           <span class="jb-arrow"></span>
+           <span class="jb-line">${fmtInt.format(Math.round(it.km || 0))} km · ${it.h.toFixed(1)} h</span>
+           <span class="jb-line muted">${esc(it.span)}</span>
+           ${it.note ? `<span class="jb-line muted">${esc(it.note)}</span>` : ""}
+         </button>`).join("")}</div>`;
+  journeyBar.removeAttribute("hidden");
+  journeyBar.classList.remove("collapsed");
+  journeyBar.querySelectorAll("[data-seq]").forEach((b) => b.addEventListener("click", () => zoomToLeg(r, Number(b.dataset.seq))));
+  const toggle = journeyBar.querySelector(".jb-toggle");
+  toggle.addEventListener("click", () => {
+    const c = journeyBar.classList.toggle("collapsed");
+    toggle.icon = c ? "chevron-up" : "chevron-down"; toggle.text = c ? "Expand" : "Collapse";
+    padForBar();
+  });
+  journeyBar.querySelector(".jb-close").addEventListener("click", hideJourneyBar);
+  padForBar();
+}
+// Keep goTo / zoom-to-route clear of the bar
+function padForBar() {
+  requestAnimationFrame(() => { if (view.padding) view.padding = { ...view.padding, bottom: journeyBar.hasAttribute("hidden") ? 0 : journeyBar.offsetHeight + 12 }; });
+}
+
+/** Zoom to one leg of the selected route. */
+function zoomToLeg(r, seq) {
+  const l = r?.legs.find((x) => x.seq === seq);
+  if (!l) return;
+  const target = l.geom ? { type: "polyline", paths: l.geom, spatialReference: { wkid: 4326 } }
+    : l.at ? { type: "point", x: l.at[0], y: l.at[1], spatialReference: { wkid: 4326 } } : null;
+  if (!target) return;
+  const g = new Graphic({ geometry: target }); // a Graphic autocasts the plain geometry for goTo
+  view.goTo(l.geom ? g : { target: g, zoom: 12 }).catch((e) => console.warn("[zoomToLeg]", e));
+}
+
 async function selectRoute(key) {
   const r = lastResults.find((x) => x.key === key && !x.error);
   if (!r) return;
@@ -1762,15 +2277,20 @@ async function selectRoute(key) {
     }
     g.symbol = { type: "simple-line", color: modeInfo(g.attributes.mode).color, width: sel ? 5 : 2, style: sel ? "solid" : "short-dash" };
   }
+  drawJourney(r);
   $("legs").innerHTML = `<span class="section-label">Route segments — ${esc(modeInfo(mode).label)}${r.dest ? ` → ${esc(r.dest)}` : ""}</span>` + r.legs.map((l) => {
     const transfer = String(l.mode).startsWith("transfer");
     const base = transfer ? l.mode.split("@")[1] : l.mode;
-    return `<div class="leg ${transfer ? "transfer" : ""}">
+    return `<div class="leg ${transfer ? "transfer" : ""}" data-seq="${l.seq}" title="Zoom to this segment">
       <span class="leg-mode" style="background:${MODE_COLOR[base] ?? "#888"}">${transfer ? "⇄" : esc(l.mode)}</span>
       <span class="leg-text">${transfer ? `Transfer at ${esc(hubName(l.from_name))}` : `${esc(l.from_name)} → ${esc(l.to_name)}`}</span>
       <span class="leg-num">${transfer ? `${Math.round(l.minutes / 60)} h` : `${fmtInt.format(Math.round(l.km))} km · ${(l.minutes / 60).toFixed(1)} h`}<br>${fmtRp(l.cost_rp_ton)}/t</span>
+      ${(() => { const e = r.schedule?.events.find((x) => x.seq === l.seq); if (!e) return "";
+        const notes = [e.wait_h ? `waits ${e.wait_h} h${e.service ? ` for ${esc(e.service)}` : ""}` : (e.service && !transfer ? esc(e.service) : ""), e.rest_h ? `${e.rest_h} h driver rest` : "", e.customs_h ? `incl. ${e.customs_h} h customs` : "", e.assumed && !transfer ? "assumed timetable" : ""].filter(Boolean).join(" · ");
+        return `<span class="leg-time">${esc(fmtWhen(e.start))} → ${esc(fmtWhen(e.end))}${notes ? `<br><small>${notes}</small>` : ""}</span>`; })()}
     </div>`;
-  }).join("");
+  }).join("") + (r.schedule ? `<div class="leg eta"><strong>Expected arrival: ${esc(fmtWhen(r.schedule.arrive))} ${ID_TZ_NOTE}</strong> · ${r.schedule.days} days after ${esc(fmtWhen(r.schedule.ship))}</div>` : "");
+  $("legs").querySelectorAll(".leg[data-seq]").forEach((el) => el.addEventListener("click", () => zoomToLeg(r, Number(el.dataset.seq))));
   if (knowledgeGraph) {
     const routeGraphic = routesLayer.graphics.find((g) => g.attributes.key === key && !g.attributes.part);
     r.corridor ??= await corridorFacilities(routeGraphic?.geometry).catch((e) => (console.warn("[corridor]", e), []));
@@ -1928,7 +2448,7 @@ function chainQueries(legs) {
 }
 
 // Example trip on first load (no solve until the user clicks — the route service may be asleep)
-if (CONFIG.exampleTrip) {
+if (CONFIG.exampleTrip?.origin) {
   setStop("origin", CONFIG.exampleTrip.origin);
   setStop("destination", CONFIG.exampleTrip.destination);
   $("tons").value = String(CONFIG.exampleTrip.tons);
@@ -1942,9 +2462,10 @@ if (RS.provider === "agol") {
     .then(({ data }) => setSvc("svc-route", !data.error, data.error ? `Route service: ${data.error.message}` : "Route service reachable"))
     .catch((e) => setSvc("svc-route", false, `Route service: ${e.message}`));
 }
-if (knowledgeGraph) {
-  const first = PRESETS.find((p) => p.id === "scenarios");
-  executeQuery({ queries: [first.q(first.values)] }).then(() => renderPattern(first.pattern));
+// Start empty: no example trip and no knowledge-graph query until the user asks (CONFIG.startupQuery to opt in)
+if (knowledgeGraph && CONFIG.startupQuery) {
+  const first = PRESETS.find((p) => p.id === CONFIG.startupQuery);
+  if (first) executeQuery({ queries: [first.q(first.values)] }).then(() => renderPattern(first.pattern));
 }
 
 // ===========================================================================
@@ -1991,11 +2512,13 @@ const agent = await buildAgent({
       return { error: err.message };
     }
   },
-  planRoute: async ({ origin, destination, destinations, trip, modes, tons, avoid, vat, truck_cost_increase_pct, truck_rate, rail_rate, sea_rate, currency: cur }) => {
+  planRoute: async ({ origin, destination, destinations, trip, modes, tons, avoid, vat, truck_cost_increase_pct, truck_rate, rail_rate, sea_rate, currency: cur, ship_at, two_drivers }) => {
     if (cur) applyCurrency(String(cur).toUpperCase());
-    if (sea_rate) $("pol-sea").value = String(sea_rate);
-    if (truck_rate) $("pol-truck").value = String(truck_rate);
-    if (rail_rate) $("pol-rail").value = String(rail_rate);
+    if (ship_at) $("ship-at").value = String(ship_at).slice(0, 16);
+    if (two_drivers != null) $("two-drivers").checked = !!two_drivers;
+    if (sea_rate) setRateRp("pol-sea", sea_rate);
+    if (truck_rate) setRateRp("pol-truck", truck_rate);
+    if (rail_rate) setRateRp("pol-rail", rail_rate);
     if (vat != null) $("pol-vat").checked = !!vat;
     if (truck_cost_increase_pct != null) $("pol-odol").value = String(truck_cost_increase_pct);
     const names = destinations?.length ? destinations : [destination].filter(Boolean);
@@ -2101,7 +2624,8 @@ IdentityManager.on("credential-create", ({ credential }) => {
 // Header menus: Clear · Report (PDF) · Theme
 // ---------------------------------------------------------------------------
 function clearRoutes() {
-  for (const l of [routesLayer, barrierLayer, corridorLayer, focusLayer]) l.removeAll();
+  for (const l of [routesLayer, journeyLayer, barrierLayer, corridorLayer, focusLayer]) l.removeAll();
+  hideJourneyBar();
   lastResults = [];
   selectedMode = null;
   $("results").innerHTML = "";
@@ -2306,3 +2830,10 @@ loading.hide();
 
 // Debug handle for the browser console
 window.logisticsApp = { queryRows, corridorFacilities, lastResults: () => lastResults };
+
+// Clicking a compared route (or its arrows / stops) on the map selects it
+view.on("click", async (e) => {
+  const hit = (await view.hitTest(e, { include: [routesLayer, journeyLayer] })).results.find((x) => x.graphic?.attributes?.key);
+  const key = hit?.graphic.attributes.key;
+  if (key && key !== selectedMode) selectRoute(key);
+});

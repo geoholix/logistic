@@ -27,10 +27,13 @@ window.APP_CONFIG = {
       { id: "Trucking Time", label: "Truck only", color: "#34ac46", icon: "car" },
       { id: "Truck + rail (KAI)", label: "Truck + rail (KAI Logistik)", color: "#a066d3", icon: "train", kind: "rail" },
       { id: "Truck + sea", label: "Truck + sea (short sea shipping)", color: "#0079c2", icon: "sea", kind: "sea" },
+      // Cross-border (and multi-leg domestic) sea / air on the multimodal network incl. 45 foreign gateways
+      { id: "Truck + sea (cross-border)", label: "Truck + sea (cross-border, via hubs)", color: "#00a3a3", icon: "sea", kind: "xsea" },
+      { id: "Truck + air", label: "Truck + air cargo", color: "#f2b134", icon: "plane", kind: "air" },
       { id: "Trucking Distance", label: "Truck — shortest", color: "#50a7da", icon: "measure" },
       { id: "Driving Time", label: "Van — fastest", color: "#f2b134", icon: "car" },
     ],
-    defaultModes: ["Trucking Time", "Truck + rail (KAI)", "Truck + sea"],
+    defaultModes: ["Trucking Time", "Truck + rail (KAI)", "Truck + sea", "Truck + sea (cross-border)", "Truck + air"],
   },
 
   // Rail option for the ArcGIS Online provider: truck first mile → KAI rail → truck last mile.
@@ -59,7 +62,23 @@ window.APP_CONFIG = {
     seaMaxAccessKm: 150, // max straight-line truck distance to/from a port
     seaPorts: "n.hierarchy IN ['Main','Collector']", // ports considered for the sea option
     // Policy factors raised by KAI Logistik: VAT on rail 12%, on trucking 1.2% (yellow-plate trucks 0%)
-    vat: { rail: 0.12, truck: 0.012, sea: 0 }, // sea: not discussed with KAI Logistik — set when known
+    vat: { rail: 0.12, truck: 0.012, sea: 0, air: 0 }, // sea: not discussed with KAI Logistik — set when known
+    // Cross-border sea / air (modes "Truck + sea (cross-border)" and "Truck + air"): legs, costs and times come from
+    // app/data/intl_network.json (tools/build_intl_network.py ← SupplyChain multimodal.gpkg, scripts 16–17).
+    // The rates below only label the results; change them in SupplyChain/config/intl_params.csv and rebuild.
+    crossBorder: {
+      network: "./data/intl_network.json",
+      maxAccessKm: 150, // max straight-line truck distance to/from a port or airport
+      roadDetour: 1.3, // straight line → road km, for ranking terminals and where no road route exists
+      airHandlingRpPerTon: 1500000, airTransferMin: 360, // Indonesian airport (cut-off + handling + RA screening)
+      foreignSeaHandlingRpPerTon: 150000, foreignSeaTransferMin: 1440,
+      foreignAirHandlingRpPerTon: 1500000, foreignAirTransferMin: 360,
+      seaRpPerTonKm: 120, seaLegFixedRpPerTon: 300000, airRpPerTonKm: 4000, airLegFixedRpPerTon: 15000000,
+      borderSeaMin: 2880, borderAirMin: 720,
+      // a truck reaches terminals in the stop's country, or in a country joined to it by road
+      roadLinkedCountries: [["SG", "MY", "TH"], ["CN", "HK"], ["NL", "DE"], ["AE", "QA", "SA"], ["IN", "PK", "BD"]],
+      countryMatchKm: 100, // the stop takes the country of the nearest terminal within this distance
+    },
     // kg CO2 per ton-km (typical values, to be replaced with KAI / GLEC factors)
     co2KgPerTonKm: { ROAD: 0.062, RAIL: 0.022, SEA: 0.016, FERRY: 0.03, AIR: 0.6 },
   },
@@ -72,6 +91,7 @@ window.APP_CONFIG = {
       { code: "IDR", symbol: "Rp", label: "IDR — Indonesian rupiah", idrPerUnit: 1 },
       { code: "SGD", symbol: "S$", label: "SGD — Singapore dollar", idrPerUnit: 13000 },
       { code: "MYR", symbol: "RM", label: "MYR — Malaysian ringgit", idrPerUnit: 4300 },
+      { code: "USD", symbol: "US$", label: "USD — US dollar", idrPerUnit: 16500 },
     ],
   },
 
@@ -97,15 +117,13 @@ window.APP_CONFIG = {
   // Geocoder for origin/destination search (uses the signed-in ArcGIS Online user, non-stored = no credits)
   geocodeUrl: "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer",
   // Countries the place search covers (ISO 3166-1 alpha-3, comma separated)
-  geocodeCountries: "IDN,MYS,SGP",
+  // Indonesia + the countries with gateways in the cross-border network
+  geocodeCountries: "IDN,MYS,SGP,BRN,THA,VNM,PHL,TLS,PNG,CHN,HKG,TWN,KOR,JPN,AUS,NZL,LKA,BGD,IND,PAK,ARE,QAT,SAU,NLD,DEU",
 
-  // Example trip shown on first load
-  // Surabaya exporter shipping through a Tanjung Priok sailing (KAI Logistik's container imbalance question)
-  exampleTrip: {
-    origin: { name: "SIER Rungkut industrial estate, Surabaya", x: 112.772, y: -7.33 },
-    destination: { name: "Tg. Priok (Sea port)", x: 106.8882, y: -6.1017 },
-    tons: 20,
-  },
+  // The app opens empty. To preload an example trip, set exampleTrip: { origin: {name,x,y}, destination: {name,x,y}, tons }
+  exampleTrip: null,
+  // Optional preset id (e.g. "scenarios") to run in the link chart on load; null = nothing
+  startupQuery: null,
 
   // Live Kemenhub GISHub layers (WFS) for context — optional, toggled off by default
   contextLayers: [],
